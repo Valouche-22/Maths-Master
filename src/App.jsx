@@ -123,8 +123,81 @@ import {
 // Exercices repris des documents de cours et d’évaluation du semestre 1,
 // adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
 // ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
 
 const NATURES_SHEETS = [
+{
+    "id": "femmes_maths",
+    "name": "Les femmes dans les mathématiques",
+    "shortName": "Femmes et maths",
+    "category": "variable",
+    "summary": "Effet Matilda, huit explications, absence de modèles.",
+    "pitfalls": "Ce n'est pas une question de capacité, mais d'accès, de reconnaissance et de modèles.",
+    "items": [
+      {
+        "title": "Effet Matilda",
+        "desc": "Travail des femmes attribué à des hommes",
+        "words": "invisibilisation",
+        "example": "Découvertes passées sous silence."
+      },
+      {
+        "title": "Huit explications",
+        "desc": "Appropriation, reconnaissance, stéréotypes, éducation, obstacles, invisibilisation, modèles, socialisation",
+        "words": "à réciter",
+        "example": "Dans l'ordre du cours."
+      }
+    ],
+    "cours": "Le constat. Les femmes sont très peu présentes dans les listes de mathématiciens célèbres. Le cours cherche ce qui explique cette présence très limitée, et ce n'est pas une question de capacité.\n\nLes huit explications. Appropriation de leur travail par des hommes ; manque de reconnaissance de leurs apports ; barrières sociales, rôles imposés et stéréotypes de genre ; accès refusé ou limité aux connaissances et à l'éducation ; obstacles pour s'engager en mathématiques ; invisibilisation ; absence de modèles pour se projeter ; différences d'éducation et de socialisation.\n\nL'effet Matilda. Le travail et les découvertes des femmes scientifiques sont attribués à des hommes, ou passés sous silence. Sans modèles visibles, les filles se projettent moins, donc moins de vocations, c'est un cercle vicieux. À retenir : accès, reconnaissance, modèles."
+  },
+  {
+    "id": "geometrie",
+    "name": "Géométrie : quadrilatères et angles",
+    "shortName": "Géométrie",
+    "category": "variable",
+    "summary": "Parallélogramme, rectangle, losange, carré ; diagonales ; angles ; démonstrations.",
+    "pitfalls": "Milieu pour tous, diagonales égales pour le rectangle, perpendiculaires pour le losange, les deux pour le carré.",
+    "items": [
+      {
+        "title": "Parallélogramme",
+        "desc": "Côtés opposés parallèles, diagonales se coupant en leur milieu",
+        "words": "angles opposés égaux",
+        "example": "Angles consécutifs supplémentaires."
+      },
+      {
+        "title": "Angles",
+        "desc": "Supplémentaires 180, complémentaires 90, opposés par le sommet égaux",
+        "words": "alternes-internes",
+        "example": "Égaux si droites parallèles."
+      }
+    ],
+    "cours": "La famille. Parallélogramme : côtés opposés parallèles deux à deux, côtés opposés de même longueur, angles opposés égaux, angles consécutifs supplémentaires, diagonales qui se coupent en leur milieu. Rectangle : parallélogramme avec un angle droit, diagonales de même longueur. Losange : parallélogramme avec deux côtés consécutifs égaux, diagonales perpendiculaires. Carré : rectangle et losange à la fois. Trapèze : deux côtés parallèles.\n\nLes angles. Supplémentaires : somme 180 degrés. Complémentaires : somme 90 degrés. Opposés par le sommet : égaux. Alternes-internes et correspondants : égaux si les droites sont parallèles, réciproque vraie. Somme des angles d'un triangle : 180 degrés. D'un quadrilatère : 360 degrés. Angle au centre : double de l'angle inscrit qui intercepte le même arc.\n\nDémontrer. Sait, propriété, conclut. Diagonales se coupant en leur milieu : parallélogramme. Plus égales : rectangle. Plus perpendiculaires : losange. Les deux : carré."
+  },
+  {
+    "id": "didactique",
+    "name": "Didactique des mathématiques",
+    "shortName": "Didactique",
+    "category": "variable",
+    "summary": "Brun, Charnay, programmes et cycles.",
+    "pitfalls": "Brun définit le problème, Charnay décrit les fausses représentations. Ne pas inverser.",
+    "items": [
+      {
+        "title": "Jean Brun",
+        "desc": "But, solution non immédiate mais constructible",
+        "words": "problème",
+        "example": "Suite d'actions ou d'opérations."
+      },
+      {
+        "title": "Roland Charnay",
+        "desc": "Quatre fausses représentations",
+        "words": "numérique, solution, nombres, démarche",
+        "example": "Utiliser tous les nombres."
+      }
+    ],
+    "cours": "Les quatre attendus. Associer une activité à l'objectif du programme, extrait fourni. Définir le problème selon Jean Brun. Citer les fausses représentations selon Roland Charnay. Citer les spécificités des programmes par cycle.\n\nJean Brun. Un problème est une situation initiale avec un but à atteindre, qui demande une suite d'actions ou d'opérations, dont la solution n'est pas immédiate mais constructible par la réflexion et l'action.\n\nRoland Charnay. Quatre fausses représentations : un problème est forcément numérique ; il y a toujours une solution connue du maître ; il faut utiliser tous les nombres de l'énoncé ; il n'y a qu'une seule démarche possible.\n\nLes cycles. Cycle 1 : manipuler, découvrir les nombres, explorer formes et grandeurs. Cycle 2 : calculer, nombres entiers, résolution de problèmes. Cycle 3 : abstraire, fractions et décimaux, proportionnalité, géométrie formelle."
+  },
   {
     "id": "numeration",
     "name": "Numération historique et décimale",
@@ -715,7 +788,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "femmes_maths",
         "sentence": "Constat",
         "prompt": "Quel est le constat de départ du cours ?",
         "options": [
@@ -729,7 +802,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "femmes_maths",
         "sentence": "Capacité",
         "prompt": "Selon le cours, l'absence des femmes s'explique par…",
         "options": [
@@ -750,7 +823,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "femmes_maths",
         "title": "Exercice 1 — Réciter",
         "prompt": "Réciter de mémoire, sur ardoise, les huit explications du cours, dans l'ordre.",
         "checklist": [
@@ -767,7 +840,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "femmes_maths",
         "sentence": "Appropriation",
         "prompt": "L'appropriation du travail des femmes, c'est…",
         "options": [
@@ -781,7 +854,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "femmes_maths",
         "sentence": "Éducation",
         "prompt": "L'accès limité à l'éducation explique…",
         "options": [
@@ -802,7 +875,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "femmes_maths",
         "sentence": "Effet Matilda",
         "prompt": "L'effet Matilda désigne…",
         "options": [
@@ -816,7 +889,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "femmes_maths",
         "sentence": "Matilda et invisibilisation",
         "prompt": "L'effet Matilda produit surtout…",
         "options": [
@@ -837,7 +910,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "femmes_maths",
         "title": "Exercice 2 — Argumenter",
         "prompt": "Expliquer en trois phrases, sur ardoise, le cercle vicieux de l'absence de modèles, et comment le rompre.",
         "checklist": [
@@ -849,7 +922,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "femmes_maths",
         "sentence": "Stéréotypes",
         "prompt": "Les stéréotypes de genre en mathématiques, c'est par exemple…",
         "options": [
@@ -863,7 +936,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "femmes_maths",
         "sentence": "Socialisation",
         "prompt": "Les différences de socialisation signifient…",
         "options": [
@@ -877,7 +950,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "femmes_maths",
         "title": "Exercice 3 — Bilan dur",
         "prompt": "Question type évaluation : « Expliquer pourquoi les femmes sont si peu présentes dans l'histoire des mathématiques. » Rédiger une réponse structurée sur ardoise : constat, trois causes développées, effet Matilda, conclusion.",
         "checklist": [
@@ -905,7 +978,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "developpement",
         "title": "Exercice 1 — Rappel",
         "prompt": "Développer puis réduire : A = (2x − 1)(3x + 5) ; B = (3x + 4)².",
         "checklist": [
@@ -916,7 +989,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "developpement",
         "title": "Exercice 2 — Rappel",
         "prompt": "Factoriser : A = 4(x + 5) + (x + 5)(3x − 2) ; B = (x − 3)² − 36.",
         "checklist": [
@@ -941,7 +1014,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "geometrie",
         "sentence": "Famille",
         "prompt": "Un carré est…",
         "options": [
@@ -955,7 +1028,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "geometrie",
         "sentence": "Trapèze",
         "prompt": "Un trapèze a…",
         "options": [
@@ -976,7 +1049,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "geometrie",
         "title": "Exercice 1 — Parallélogramme",
         "prompt": "ABCD est un parallélogramme, AB = 7 cm, BC = 4 cm, angle A = 110°. Donner CD, DA et les angles B, C, D, en justifiant.",
         "checklist": [
@@ -996,7 +1069,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "geometrie",
         "sentence": "Diagonales",
         "prompt": "Les diagonales d'un losange sont…",
         "options": [
@@ -1010,7 +1083,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "geometrie",
         "sentence": "Diagonales",
         "prompt": "Un parallélogramme dont les diagonales sont de même longueur est…",
         "options": [
@@ -1024,7 +1097,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "geometrie",
         "title": "Exercice 2 — Reconnaître",
         "prompt": "Un quadrilatère a ses diagonales perpendiculaires qui se coupent en leur milieu, mais de longueurs différentes. Que peut-on affirmer ? Et si en plus elles étaient égales ?",
         "checklist": [
@@ -1044,7 +1117,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "geometrie",
         "title": "Exercice 3 — Angles",
         "prompt": "Deux droites parallèles sont coupées par une sécante. Un angle vaut 48°. Donner son opposé par le sommet, son alterne-interne, son supplémentaire, en justifiant.",
         "checklist": [
@@ -1056,7 +1129,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "geometrie",
         "sentence": "Alternes-internes",
         "prompt": "Deux angles alternes-internes égaux permettent de conclure…",
         "options": [
@@ -1077,7 +1150,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "geometrie",
         "title": "Exercice 4 — Cercle",
         "prompt": "Dans un cercle de centre O, l'angle inscrit BAC vaut 35° et intercepte le même arc que l'angle au centre BOC. Calculer BOC. Que vaut un angle inscrit interceptant un diamètre ?",
         "checklist": [
@@ -1095,7 +1168,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "geometrie",
         "title": "Exercice 5 — Démontrer dur",
         "prompt": "ABCD est un quadrilatère, [AC] et [BD] se coupent en leur milieu, AC = BD et (AC) perpendiculaire à (BD). Démontrer que ABCD est un carré, en trois étapes.",
         "checklist": [
@@ -1107,7 +1180,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "geometrie",
         "title": "Exercice 6 — Contre-exemple",
         "prompt": "Vrai ou faux, justifier ou donner un contre-exemple : a) Tout rectangle est un carré. b) Tout carré est un rectangle. c) Un quadrilatère avec deux angles droits est un rectangle.",
         "checklist": [
@@ -1133,7 +1206,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "didactique",
         "sentence": "Attendus",
         "prompt": "À l'évaluation de didactique, on peut demander…",
         "options": [
@@ -1154,7 +1227,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "didactique",
         "title": "Exercice 1 — Brun",
         "prompt": "Réciter la définition de Jean Brun sur ardoise, puis dire ce qui distingue un problème d'un exercice d'application.",
         "checklist": [
@@ -1166,7 +1239,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "didactique",
         "sentence": "Brun",
         "prompt": "Dans un problème selon Brun, la solution est…",
         "options": [
@@ -1187,7 +1260,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "didactique",
         "title": "Exercice 2 — Charnay",
         "prompt": "Réciter les quatre fausses représentations de Charnay sur ardoise, sans regarder le mémo.",
         "checklist": [
@@ -1200,7 +1273,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "didactique",
         "sentence": "Charnay",
         "prompt": "Un élève qui additionne tous les nombres de l'énoncé illustre…",
         "options": [
@@ -1214,7 +1287,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "didactique",
         "sentence": "Charnay",
         "prompt": "Un élève qui dit « il n'y a pas de solution, c'est impossible » casse quelle représentation ?",
         "options": [
@@ -1235,7 +1308,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "didactique",
         "title": "Exercice 3 — Cycles",
         "prompt": "Donner, sur ardoise, deux caractéristiques mathématiques de chaque cycle.",
         "checklist": [
@@ -1247,7 +1320,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "didactique",
         "sentence": "Cycles",
         "prompt": "Les fractions et les nombres décimaux arrivent surtout…",
         "options": [
@@ -1261,7 +1334,7 @@ const STEPS_DATA = [
       },
       {
         "type": "qcm",
-        "natureId": "numeration",
+        "natureId": "didactique",
         "sentence": "Cycles",
         "prompt": "En cycle 1, les mathématiques passent surtout par…",
         "options": [
@@ -1282,7 +1355,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "didactique",
         "title": "Exercice 4 — Objectif",
         "prompt": "Activité : en CM1, les élèves partagent une bande de papier en quarts pour comparer des fractions. Domaine, cycle, objectif probable ? Justifier.",
         "checklist": [
@@ -1294,7 +1367,7 @@ const STEPS_DATA = [
       },
       {
         "type": "ardoise",
-        "natureId": "numeration",
+        "natureId": "didactique",
         "title": "Exercice 5 — Bilan dur",
         "prompt": "Question type évaluation : « Définir le problème selon Jean Brun, citer deux fausses représentations de Charnay avec un exemple d'élève pour chacune, et donner deux spécificités du cycle 2. » Rédiger sur ardoise.",
         "checklist": [
