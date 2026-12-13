@@ -75,6 +75,10 @@ import {
 // Exercices repris des documents de cours et d’évaluation du semestre 1,
 // adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
 // ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -412,125 +416,68 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 1",
         "title": "Méthode numération",
-        "body": "• ROMAIN : découper en milliers, centaines, dizaines, unités. IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900.\n• DÉCIMAL : la position donne la valeur. 10 unités d’un rang = 1 unité du rang supérieur.\n• CHIFFRE d’un rang : entre 0 et 9. NOMBRE d’unités d’un rang : peut être grand.\n• Décomposer : 3 708,42 = 3 000 + 700 + 8 + 4/10 + 2/100.",
+        "body": "• ROMAIN : découper en milliers, centaines, dizaines, unités. IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900.\n• DÉCIMAL : la position donne la valeur. 10 unités d’un rang = 1 unité du rang supérieur.\n• CHIFFRE d’un rang : entre 0 et 9. NOMBRE d’unités d’un rang : peut être grand.\n• Décomposer : 3 708,42 = 3 000 + 700 + 8 + 4/10 + 2/100.\n\nInformations données : I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1 000. Un symbole plus petit placé avant un plus grand se soustrait : IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900.",
         "tip": "Décompose d’abord, calcule ensuite."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "numeration",
+        "title": "Exercice — Numération",
         "prompt": "Écris 47 en chiffres romains.",
-        "options": [
-          "XLVII",
-          "XXXXVII",
-          "ILVII"
+        "checklist": [
+          "Exact : XL = 40 et VII = 7, donc XLVII."
         ],
-        "answer": 0,
-        "hint": "47 = 40 + 7.",
-        "explanationRight": "Exact : XL = 40 et VII = 7, donc XLVII.",
-        "explanationWrong": "40 s’écrit XL, pas XXXX. 47 = XLVII.",
-        "testTip": "40 + 7 = XL + VII."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "numeration",
+        "title": "Exercice — Numération",
         "prompt": "Que vaut CDXLIV ?",
-        "options": [
-          "444",
-          "644",
-          "464"
+        "checklist": [
+          "Exact : 400 + 40 + 4 = 444."
         ],
-        "answer": 0,
-        "hint": "CD = 400, XL = 40, IV = 4.",
-        "explanationRight": "Exact : 400 + 40 + 4 = 444.",
-        "explanationWrong": "CD = 400, XL = 40, IV = 4 : total 444.",
-        "testTip": "Découper par rangs."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "clickword",
+        "type": "ardoise",
         "natureId": "numeration",
+        "title": "Exercice — Numération",
         "prompt": "Clique sur l’écriture romaine de 2 024 :",
-        "tokens": [
-          "MMXXIV",
-          "MMXIV",
-          "MCMXXIV",
-          "MMXXVI"
+        "checklist": [
+          "Bien vu : MM = 2 000, XX = 20, IV = 4."
         ],
-        "correctIndex": 0,
-        "hint": "2 024 = 2 000 + 20 + 4.",
-        "explanationRight": "Bien vu : MM = 2 000, XX = 20, IV = 4.",
-        "explanationWrong": "MMXXIV = 2 000 + 20 + 4 = 2 024.",
-        "testTip": "Milliers, dizaines, unités."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "duel",
+        "type": "ardoise",
         "natureId": "numeration",
-        "word": "49",
-        "sentenceA": "XVII + XXIII",
-        "sentenceB": "XL + IX",
-        "prompt": "Quelle phrase donne 49 ?",
-        "options": [
-          "Phrase A",
-          "Phrase B"
+        "title": "Exercice — Numération",
+        "prompt": "Deux affirmations :\nA. XVII + XXIII\nB. XL + IX\nQuelle phrase donne 49 ? Justifie.",
+        "checklist": [
+          "Exact : XL + IX = 40 + 9 = 49. Phrase A donne 40."
         ],
-        "answer": 1,
-        "hint": "Calcule chaque somme.",
-        "explanationRight": "Exact : XL + IX = 40 + 9 = 49. Phrase A donne 40.",
-        "explanationWrong": "Phrase A vaut 17 + 23 = 40. Phrase B vaut 49.",
-        "testTip": "XL = 40, IX = 9."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "numeration",
+        "title": "Exercice — Numération",
         "prompt": "Dans 305,8, quel est le nombre de dixièmes ?",
-        "options": [
-          "8",
-          "305",
-          "3 058"
+        "checklist": [
+          "Exact : 3 050 + 8 = 3 058 dixièmes."
         ],
-        "answer": 2,
-        "hint": "305 unités valent 3 050 dixièmes.",
-        "explanationRight": "Exact : 3 050 + 8 = 3 058 dixièmes.",
-        "explanationWrong": "8 est le chiffre des dixièmes. Le nombre de dixièmes est 3 058.",
-        "testTip": "Chiffre ≠ nombre de."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "axes",
+        "type": "ardoise",
         "natureId": "numeration",
-        "sentence": "3 708,42",
-        "prompt": "Donne le chiffre de chaque rang.",
-        "axes": [
-          {
-            "label": "Centaines",
-            "options": [
-              "7",
-              "0",
-              "8"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "Centièmes",
-            "options": [
-              "4",
-              "2",
-              "8"
-            ],
-            "answer": 1
-          },
-          {
-            "label": "Dizaines",
-            "options": [
-              "7",
-              "0",
-              "3"
-            ],
-            "answer": 1
-          }
+        "title": "Exercice — Numération",
+        "prompt": "3 708,42 — Donne le chiffre de chaque rang. (centaines, centièmes, dizaines).",
+        "checklist": [
+          "Parfait : centaines 7, centièmes 2, dizaines 0."
         ],
-        "hint": "Lis les rangs de gauche à droite.",
-        "explanationRight": "Parfait : centaines 7, centièmes 2, dizaines 0.",
-        "explanationWrong": "3 708,42 : 3 milliers, 7 centaines, 0 dizaine, 8 unités, 4 dixièmes, 2 centièmes.",
-        "testTip": "Le zéro garde le rang des dizaines."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
@@ -557,130 +504,68 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 2",
         "title": "Classer un nombre",
-        "body": "• ℕ : entiers naturels. ℤ : entiers relatifs. 𝔻 : décimaux, écriture finie. ℚ : quotients d’entiers. ℝ : tous les réels.\n• Inclusions : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n• Simplifie d’abord : √81 = 9, √4 = 2.\n• 1/3 ∈ ℚ mais ∉ 𝔻 ; √7 ∈ ℝ mais ∉ ℚ.",
+        "body": "• ℕ : entiers naturels. ℤ : entiers relatifs. 𝔻 : décimaux, écriture finie. ℚ : quotients d’entiers. ℝ : tous les réels.\n• Inclusions : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n• Simplifie d’abord : √81 = 9, √4 = 2.\n• 1/3 ∈ ℚ mais ∉ 𝔻 ; √7 ∈ ℝ mais ∉ ℚ.\n\nInformations données : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. Un nombre est décimal s'il s'écrit avec un nombre fini de chiffres après la virgule.",
         "tip": "Tester dans l’ordre ℕ, ℤ, 𝔻, ℚ, ℝ."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "ensembles",
+        "title": "Exercice — Ensembles de nombres",
         "prompt": "Quel est le plus petit ensemble de −7 ?",
-        "options": [
-          "ℕ",
-          "ℤ",
-          "𝔻"
+        "checklist": [
+          "Exact : −7 est un entier relatif, donc ℤ."
         ],
-        "answer": 1,
-        "hint": "Entier négatif.",
-        "explanationRight": "Exact : −7 est un entier relatif, donc ℤ.",
-        "explanationWrong": "−7 n’est pas naturel. Le plus petit ensemble est ℤ.",
-        "testTip": "Négatif entier : ℤ."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "ensembles",
+        "title": "Exercice — Ensembles de nombres",
         "prompt": "Quel est le plus petit ensemble de 3/4 ?",
-        "options": [
-          "ℤ",
-          "𝔻",
-          "ℚ"
+        "checklist": [
+          "Exact : écriture décimale finie, donc 𝔻."
         ],
-        "answer": 1,
-        "hint": "3/4 = 0,75.",
-        "explanationRight": "Exact : écriture décimale finie, donc 𝔻.",
-        "explanationWrong": "3/4 = 0,75, donc décimal : 𝔻, plus petit que ℚ.",
-        "testTip": "Fini après la virgule : 𝔻."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "clickword",
+        "type": "ardoise",
         "natureId": "ensembles",
+        "title": "Exercice — Ensembles de nombres",
         "prompt": "Clique sur le nombre qui appartient à ℕ après simplification :",
-        "tokens": [
-          "√7",
-          "1/3",
-          "√81",
-          "−7"
+        "checklist": [
+          "Bien vu : √81 = 9 ∈ ℕ."
         ],
-        "correctIndex": 2,
-        "hint": "√81 est un carré parfait.",
-        "explanationRight": "Bien vu : √81 = 9 ∈ ℕ.",
-        "explanationWrong": "√81 = 9, entier naturel. Les autres n’y sont pas.",
-        "testTip": "Simplifier avant de classer."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "duel",
+        "type": "ardoise",
         "natureId": "ensembles",
-        "word": "√4",
-        "sentenceA": "√4 est irrationnel.",
-        "sentenceB": "√4 = 2, donc √4 ∈ ℕ.",
-        "prompt": "Quelle phrase est vraie ?",
-        "options": [
-          "Phrase A",
-          "Phrase B"
+        "title": "Exercice — Ensembles de nombres",
+        "prompt": "Deux affirmations :\nA. √4 est irrationnel.\nB. √4 = 2, donc √4 ∈ ℕ.\nQuelle phrase est vraie ? Justifie.",
+        "checklist": [
+          "Exact : √4 = 2, entier naturel. Phrase B."
         ],
-        "answer": 1,
-        "hint": "Calcule √4.",
-        "explanationRight": "Exact : √4 = 2, entier naturel. Phrase B.",
-        "explanationWrong": "√4 = 2, donc il est rationnel et même naturel. Phrase B.",
-        "testTip": "Racine d’un carré parfait."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "ensembles",
+        "title": "Exercice — Ensembles de nombres",
         "prompt": "Quelle inclusion est vraie ?",
-        "options": [
-          "ℚ ⊂ 𝔻",
-          "𝔻 ⊂ ℚ",
-          "ℝ ⊂ ℚ"
+        "checklist": [
+          "Exact : 𝔻 ⊂ ℚ, car un décimal s’écrit en fraction décimale."
         ],
-        "answer": 1,
-        "hint": "Tout décimal est un quotient.",
-        "explanationRight": "Exact : 𝔻 ⊂ ℚ, car un décimal s’écrit en fraction décimale.",
-        "explanationWrong": "1/3 est rationnel mais non décimal, donc ℚ n’est pas inclus dans 𝔻.",
-        "testTip": "ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "axes",
+        "type": "ardoise",
         "natureId": "ensembles",
-        "sentence": "0,25 ; −56 ; 0,222… ; √2",
-        "prompt": "Chaque nombre appartient-il à ℚ ?",
-        "axes": [
-          {
-            "label": "0,25",
-            "options": [
-              "Oui",
-              "Non"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "−56",
-            "options": [
-              "Oui",
-              "Non"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "0,222…",
-            "options": [
-              "Oui",
-              "Non"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "√2",
-            "options": [
-              "Oui",
-              "Non"
-            ],
-            "answer": 1
-          }
+        "title": "Exercice — Ensembles de nombres",
+        "prompt": "0,25 ; −56 ; 0,222… ; √2 — Chaque nombre appartient-il à ℚ ? (0,25, −56, 0,222…, √2).",
+        "checklist": [
+          "Parfait : seul √2 n’est pas rationnel."
         ],
-        "hint": "Rationnel = quotient de deux entiers.",
-        "explanationRight": "Parfait : seul √2 n’est pas rationnel.",
-        "explanationWrong": "0,25 = 1/4, −56 = −56/1, 0,222… = 2/9 ; √2 est irrationnel.",
-        "testTip": "Périodique = rationnel."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
@@ -707,122 +592,68 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 3",
         "title": "Méthode fractions",
-        "body": "• ÉGALITÉ : multiplier ou diviser haut et bas par le même nombre non nul.\n• ADDITION : même dénominateur, puis numérateurs.\n• MULTIPLICATION : numérateurs entre eux, dénominateurs entre eux.\n• DIVISION : multiplier par l’inverse.\n• Prendre a/b de Q : (Q ÷ b) × a.",
+        "body": "• ÉGALITÉ : multiplier ou diviser haut et bas par le même nombre non nul.\n• ADDITION : même dénominateur, puis numérateurs.\n• MULTIPLICATION : numérateurs entre eux, dénominateurs entre eux.\n• DIVISION : multiplier par l’inverse.\n• Prendre a/b de Q : (Q ÷ b) × a.\n\nInformations données : pour additionner, on met au même dénominateur ; pour multiplier, on multiplie les numérateurs entre eux et les dénominateurs entre eux ; diviser par une fraction, c'est multiplier par son inverse.",
         "tip": "Même dénominateur pour additionner, inverse pour diviser."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "fractions",
+        "title": "Exercice — Fractions",
         "prompt": "Simplifie 18/24.",
-        "options": [
-          "3/4",
-          "6/8",
-          "9/12"
+        "checklist": [
+          "Exact : 18/24 = 3/4, fraction irréductible."
         ],
-        "answer": 0,
-        "hint": "Divise par le plus grand diviseur commun, 6.",
-        "explanationRight": "Exact : 18/24 = 3/4, fraction irréductible.",
-        "explanationWrong": "Diviser par 6 donne directement 3/4.",
-        "testTip": "Chercher le PGCD."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "fractions",
+        "title": "Exercice — Fractions",
         "prompt": "Calcule 2/3 + 1/6.",
-        "options": [
-          "3/9",
-          "5/6",
-          "1/2"
+        "checklist": [
+          "Exact : 4/6 + 1/6 = 5/6."
         ],
-        "answer": 1,
-        "hint": "2/3 = 4/6.",
-        "explanationRight": "Exact : 4/6 + 1/6 = 5/6.",
-        "explanationWrong": "On n’additionne pas les dénominateurs : 2/3 = 4/6, total 5/6.",
-        "testTip": "Même dénominateur d’abord."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "clickword",
+        "type": "ardoise",
         "natureId": "fractions",
+        "title": "Exercice — Fractions",
         "prompt": "Clique sur la fraction égale à 0,7 :",
-        "tokens": [
-          "7/100",
-          "70/10",
-          "7/10",
-          "1/7"
+        "checklist": [
+          "Bien vu : 0,7 = 7/10."
         ],
-        "correctIndex": 2,
-        "hint": "7 dixièmes.",
-        "explanationRight": "Bien vu : 0,7 = 7/10.",
-        "explanationWrong": "0,7 se lit 7 dixièmes, donc 7/10.",
-        "testTip": "Dixième : dénominateur 10."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "duel",
+        "type": "ardoise",
         "natureId": "fractions",
-        "word": "3/4 de 60",
-        "sentenceA": "3/4 de 60 vaut 45.",
-        "sentenceB": "3/4 de 60 vaut 80.",
-        "prompt": "Quelle phrase est vraie ?",
-        "options": [
-          "Phrase A",
-          "Phrase B"
+        "title": "Exercice — Fractions",
+        "prompt": "Deux affirmations :\nA. 3/4 de 60 vaut 45.\nB. 3/4 de 60 vaut 80.\nQuelle phrase est vraie ? Justifie.",
+        "checklist": [
+          "Exact : 60 ÷ 4 = 15, puis 15 × 3 = 45. Phrase A."
         ],
-        "answer": 0,
-        "hint": "60 ÷ 4 × 3.",
-        "explanationRight": "Exact : 60 ÷ 4 = 15, puis 15 × 3 = 45. Phrase A.",
-        "explanationWrong": "Prendre 3/4 de 60 donne 45, pas 80. Phrase A.",
-        "testTip": "Diviser par le dénominateur, multiplier par le numérateur."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "fractions",
+        "title": "Exercice — Fractions",
         "prompt": "Calcule 3/4 × 8/9.",
-        "options": [
-          "11/13",
-          "2/3",
-          "24/13"
+        "checklist": [
+          "Exact : 24/36 = 2/3."
         ],
-        "answer": 1,
-        "hint": "Simplifie 3 avec 9 et 8 avec 4.",
-        "explanationRight": "Exact : 24/36 = 2/3.",
-        "explanationWrong": "Produit en ligne : 3 × 8 / (4 × 9) = 24/36 = 2/3.",
-        "testTip": "Simplifier avant de multiplier."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "axes",
+        "type": "ardoise",
         "natureId": "fractions",
-        "sentence": "1/3 + 5/12 + 1/6",
-        "prompt": "Classe chaque fraction en douzièmes.",
-        "axes": [
-          {
-            "label": "1/3",
-            "options": [
-              "4/12",
-              "3/12"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "1/6",
-            "options": [
-              "1/12",
-              "2/12"
-            ],
-            "answer": 1
-          },
-          {
-            "label": "Somme",
-            "options": [
-              "7/12",
-              "11/12"
-            ],
-            "answer": 1
-          }
+        "title": "Exercice — Fractions",
+        "prompt": "1/3 + 5/12 + 1/6 — Classe chaque fraction en douzièmes. (1/3, 1/6, somme).",
+        "checklist": [
+          "Parfait : 4/12 + 5/12 + 2/12 = 11/12."
         ],
-        "hint": "Dénominateur commun 12.",
-        "explanationRight": "Parfait : 4/12 + 5/12 + 2/12 = 11/12.",
-        "explanationWrong": "1/3 = 4/12 et 1/6 = 2/12, donc somme 11/12.",
-        "testTip": "Tout en douzièmes."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
@@ -849,122 +680,68 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 4",
         "title": "Méthode racines carrées",
-        "body": "• Pour a ≥ 0, √a ≥ 0 et (√a)² = a. √49 = 7.\n• Sommes : seulement même racine, √5 + 7√5 = 8√5.\n• Produits : √a × √b = √(a × b).\n• Simplifier : extraire un carré parfait, √12 = 2√3.\n• Encadrer avec les carrés parfaits voisins.",
+        "body": "• Pour a ≥ 0, √a ≥ 0 et (√a)² = a. √49 = 7.\n• Sommes : seulement même racine, √5 + 7√5 = 8√5.\n• Produits : √a × √b = √(a × b).\n• Simplifier : extraire un carré parfait, √12 = 2√3.\n• Encadrer avec les carrés parfaits voisins.\n\nInformations données : √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b. On fait sortir les carrés parfaits : √12 = √(4 × 3) = 2√3.",
         "tip": "Extraire le carré parfait."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "racines",
+        "title": "Exercice — Racines carrées",
         "prompt": "Calcule (−3√5)².",
-        "options": [
-          "−45",
-          "45",
-          "15"
+        "checklist": [
+          "Exact : 9 × 5 = 45."
         ],
-        "answer": 1,
-        "hint": "(−3)² × (√5)².",
-        "explanationRight": "Exact : 9 × 5 = 45.",
-        "explanationWrong": "Le carré supprime le signe : (−3)² × 5 = 45.",
-        "testTip": "Coefficient aussi au carré."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "racines",
+        "title": "Exercice — Racines carrées",
         "prompt": "Simplifie √45.",
-        "options": [
-          "3√5",
-          "5√3",
-          "√15"
+        "checklist": [
+          "Exact : √45 = √(9 × 5) = 3√5."
         ],
-        "answer": 0,
-        "hint": "45 = 9 × 5.",
-        "explanationRight": "Exact : √45 = √(9 × 5) = 3√5.",
-        "explanationWrong": "Le carré parfait dans 45 est 9, donc 3√5.",
-        "testTip": "Chercher 4, 9, 16, 25…"
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "clickword",
+        "type": "ardoise",
         "natureId": "racines",
+        "title": "Exercice — Racines carrées",
         "prompt": "Clique sur le calcul qui vaut 5 :",
-        "tokens": [
-          "√9 + √16",
-          "√(9 + 16)",
-          "√25 + √25",
-          "√5 + √5"
+        "checklist": [
+          "Bien vu : √(9 + 16) = √25 = 5."
         ],
-        "correctIndex": 1,
-        "hint": "Additionne d’abord sous la racine.",
-        "explanationRight": "Bien vu : √(9 + 16) = √25 = 5.",
-        "explanationWrong": "√9 + √16 = 7. C’est √(9 + 16) qui vaut 5.",
-        "testTip": "Racine d’une somme ≠ somme des racines."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "duel",
+        "type": "ardoise",
         "natureId": "racines",
-        "word": "√49",
-        "sentenceA": "√49 = ±7.",
-        "sentenceB": "√49 = 7.",
-        "prompt": "Quelle phrase est vraie ?",
-        "options": [
-          "Phrase A",
-          "Phrase B"
+        "title": "Exercice — Racines carrées",
+        "prompt": "Deux affirmations :\nA. √49 = ±7.\nB. √49 = 7.\nQuelle phrase est vraie ? Justifie.",
+        "checklist": [
+          "Exact : √49 = 7. Phrase B."
         ],
-        "answer": 1,
-        "hint": "Une racine carrée est positive ou nulle.",
-        "explanationRight": "Exact : √49 = 7. Phrase B.",
-        "explanationWrong": "(−7)² = 49 aussi, mais √49 désigne le nombre positif 7. Phrase B.",
-        "testTip": "√a ≥ 0."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "racines",
+        "title": "Exercice — Racines carrées",
         "prompt": "Calcule √3 × √12.",
-        "options": [
-          "√15",
-          "6",
-          "3√4"
+        "checklist": [
+          "Exact : √(3 × 12) = √36 = 6."
         ],
-        "answer": 1,
-        "hint": "Regroupe sous une racine.",
-        "explanationRight": "Exact : √(3 × 12) = √36 = 6.",
-        "explanationWrong": "Produit des racines : √36 = 6.",
-        "testTip": "√a × √b = √(a × b)."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "axes",
+        "type": "ardoise",
         "natureId": "racines",
-        "sentence": "√37 et √14",
-        "prompt": "Encadre chaque racine entre deux entiers consécutifs.",
-        "axes": [
-          {
-            "label": "√37",
-            "options": [
-              "6 et 7",
-              "5 et 6"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "√14",
-            "options": [
-              "2 et 3",
-              "3 et 4"
-            ],
-            "answer": 1
-          },
-          {
-            "label": "√2 ≈ 1,41",
-            "options": [
-              "Valeur exacte",
-              "Valeur approchée"
-            ],
-            "answer": 1
-          }
+        "title": "Exercice — Racines carrées",
+        "prompt": "√37 et √14 — Encadre chaque racine entre deux entiers consécutifs. (√37, √14, √2 ≈ 1,41).",
+        "checklist": [
+          "Parfait : 36 < 37 < 49 et 9 < 14 < 16."
         ],
-        "hint": "Compare aux carrés parfaits.",
-        "explanationRight": "Parfait : 36 < 37 < 49 et 9 < 14 < 16.",
-        "explanationWrong": "6 < √37 < 7 ; 3 < √14 < 4 ; 1,41 est approché.",
-        "testTip": "Carrés parfaits voisins."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
@@ -991,122 +768,68 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 5",
         "title": "Méthode développement",
-        "body": "• k(a + b) = ka + kb.\n• (a + b)(c + d) = ac + ad + bc + bd.\n• (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b².\n• (a + b)(a − b) = a² − b².\n• Après : réduire par degrés, surveiller les signes.",
+        "body": "• k(a + b) = ka + kb.\n• (a + b)(c + d) = ac + ad + bc + bd.\n• (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b².\n• (a + b)(a − b) = a² − b².\n• Après : réduire par degrés, surveiller les signes.\n\nInformations données : k(a + b) = ka + kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b².",
         "tip": "Double produit dans un carré."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "developpement",
+        "title": "Exercice — Développement",
         "prompt": "Développe et réduis 3(x + 5) + 2x.",
-        "options": [
-          "5x + 15",
-          "5x + 5",
-          "3x + 15"
+        "checklist": [
+          "Exact : 3x + 15 + 2x = 5x + 15."
         ],
-        "answer": 0,
-        "hint": "3x + 15 + 2x.",
-        "explanationRight": "Exact : 3x + 15 + 2x = 5x + 15.",
-        "explanationWrong": "Distribuer 3, puis regrouper 3x et 2x : 5x + 15.",
-        "testTip": "Distribuer puis réduire."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "developpement",
+        "title": "Exercice — Développement",
         "prompt": "Développe et réduis −3(x + 4) + 5x − 2.",
-        "options": [
-          "2x − 14",
-          "8x − 14",
-          "2x + 10"
+        "checklist": [
+          "Exact : −3x − 12 + 5x − 2 = 2x − 14."
         ],
-        "answer": 0,
-        "hint": "−3 multiplie x et 4.",
-        "explanationRight": "Exact : −3x − 12 + 5x − 2 = 2x − 14.",
-        "explanationWrong": "−3(x + 4) = −3x − 12, donc total 2x − 14.",
-        "testTip": "Facteur négatif : tous les signes."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "clickword",
+        "type": "ardoise",
         "natureId": "developpement",
+        "title": "Exercice — Développement",
         "prompt": "Clique sur le développement de (x + 4)² :",
-        "tokens": [
-          "x² + 16",
-          "x² + 8x + 16",
-          "x² + 4x + 16",
-          "2x + 8"
+        "checklist": [
+          "Bien vu : x² + 8x + 16."
         ],
-        "correctIndex": 1,
-        "hint": "Double produit 2 × x × 4.",
-        "explanationRight": "Bien vu : x² + 8x + 16.",
-        "explanationWrong": "Il faut le double produit 8x : x² + 8x + 16.",
-        "testTip": "(a + b)² = a² + 2ab + b²."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "duel",
+        "type": "ardoise",
         "natureId": "developpement",
-        "word": "(x + 6)(x − 6)",
-        "sentenceA": "(x + 6)(x − 6) = x² − 36.",
-        "sentenceB": "(x + 6)(x − 6) = x² − 12x − 36.",
-        "prompt": "Quelle phrase est vraie ?",
-        "options": [
-          "Phrase A",
-          "Phrase B"
+        "title": "Exercice — Développement",
+        "prompt": "Deux affirmations :\nA. (x + 6)(x − 6) = x² − 36.\nB. (x + 6)(x − 6) = x² − 12x − 36.\nQuelle phrase est vraie ? Justifie.",
+        "checklist": [
+          "Exact : a² − b² = x² − 36. Phrase A."
         ],
-        "answer": 0,
-        "hint": "Produit conjugué.",
-        "explanationRight": "Exact : a² − b² = x² − 36. Phrase A.",
-        "explanationWrong": "Les termes en x se compensent : x² − 36. Phrase A.",
-        "testTip": "(a + b)(a − b) = a² − b²."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "developpement",
+        "title": "Exercice — Développement",
         "prompt": "Développe et réduis (2x − 1)(3x + 5).",
-        "options": [
-          "6x² + 7x − 5",
-          "6x² − 5",
-          "6x² + 13x − 5"
+        "checklist": [
+          "Exact : 6x² + 7x − 5."
         ],
-        "answer": 0,
-        "hint": "Quatre produits : 6x², 10x, −3x, −5.",
-        "explanationRight": "Exact : 6x² + 7x − 5.",
-        "explanationWrong": "6x² + 10x − 3x − 5 = 6x² + 7x − 5.",
-        "testTip": "Double distributivité complète."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "axes",
+        "type": "ardoise",
         "natureId": "developpement",
-        "sentence": "(3x + 4)² et (x − 5)²",
-        "prompt": "Identifie chaque identité et son double produit.",
-        "axes": [
-          {
-            "label": "(3x + 4)² : double produit",
-            "options": [
-              "24x",
-              "12x"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "(x − 5)² : double produit",
-            "options": [
-              "10x",
-              "−10x"
-            ],
-            "answer": 1
-          },
-          {
-            "label": "(3x + 4)² développé",
-            "options": [
-              "9x² + 16",
-              "9x² + 24x + 16"
-            ],
-            "answer": 1
-          }
+        "title": "Exercice — Développement",
+        "prompt": "(3x + 4)² et (x − 5)² — Identifie chaque identité et son double produit. ((3x + 4)² : double produit, (x − 5)² : double produit, (3x + 4)² développé).",
+        "checklist": [
+          "Parfait : 2 × 3x × 4 = 24x et 2 × x × (−5) = −10x."
         ],
-        "hint": "2ab, avec le signe de b.",
-        "explanationRight": "Parfait : 2 × 3x × 4 = 24x et 2 × x × (−5) = −10x.",
-        "explanationWrong": "Double produits : 24x pour le premier, −10x pour le second.",
-        "testTip": "Identifier a et b."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
@@ -1133,122 +856,68 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 6",
         "title": "Méthode factorisation",
-        "body": "• Chercher le facteur commun à tous les termes.\n• ka + kb = k(a + b).\n• Parenthèse commune : la traiter comme un bloc.\n• a² − b² = (a − b)(a + b).\n• Réduire dans la seconde parenthèse, vérifier en redéveloppant.",
+        "body": "• Chercher le facteur commun à tous les termes.\n• ka + kb = k(a + b).\n• Parenthèse commune : la traiter comme un bloc.\n• a² − b² = (a − b)(a + b).\n• Réduire dans la seconde parenthèse, vérifier en redéveloppant.\n\nInformations données : on cherche un facteur commun. a² + 2ab + b² = (a + b)². a² − 2ab + b² = (a − b)². a² − b² = (a + b)(a − b).",
         "tip": "Le résultat final est un produit."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "factorisation",
+        "title": "Exercice — Factorisation",
         "prompt": "Factorise 2x² − 6x.",
-        "options": [
-          "2x(x − 3)",
-          "2(x² − 3x)",
-          "x(2x − 6)"
+        "checklist": [
+          "Exact : 2x² − 6x = 2x(x − 3)."
         ],
-        "answer": 0,
-        "hint": "Plus grand facteur commun : 2x.",
-        "explanationRight": "Exact : 2x² − 6x = 2x(x − 3).",
-        "explanationWrong": "Le plus grand facteur commun est 2x, donc 2x(x − 3).",
-        "testTip": "Prendre le plus grand facteur."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "factorisation",
+        "title": "Exercice — Factorisation",
         "prompt": "Factorise 4x² − 20x.",
-        "options": [
-          "4x(x − 5)",
-          "4(x² − 5x)",
-          "x(4x − 20)"
+        "checklist": [
+          "Exact : 4x(x − 5)."
         ],
-        "answer": 0,
-        "hint": "Facteur commun 4x.",
-        "explanationRight": "Exact : 4x(x − 5).",
-        "explanationWrong": "4x² et 20x partagent 4x : 4x(x − 5).",
-        "testTip": "Diviser chaque terme par le facteur."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "clickword",
+        "type": "ardoise",
         "natureId": "factorisation",
+        "title": "Exercice — Factorisation",
         "prompt": "Clique sur le facteur commun de (x + 3)(x − 6) + 4x(x + 3) :",
-        "tokens": [
-          "x − 6",
-          "4x",
-          "x + 3",
-          "x"
+        "checklist": [
+          "Bien vu : le facteur commun est (x + 3)."
         ],
-        "correctIndex": 2,
-        "hint": "Parenthèse présente dans les deux termes.",
-        "explanationRight": "Bien vu : le facteur commun est (x + 3).",
-        "explanationWrong": "La parenthèse (x + 3) apparaît dans les deux termes.",
-        "testTip": "Parenthèse commune = bloc."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "duel",
+        "type": "ardoise",
         "natureId": "factorisation",
-        "word": "25x² − 49",
-        "sentenceA": "25x² − 49 = (5x − 7)(5x + 7).",
-        "sentenceB": "25x² − 49 = (5x − 7)².",
-        "prompt": "Quelle phrase est vraie ?",
-        "options": [
-          "Phrase A",
-          "Phrase B"
+        "title": "Exercice — Factorisation",
+        "prompt": "Deux affirmations :\nA. 25x² − 49 = (5x − 7)(5x + 7).\nB. 25x² − 49 = (5x − 7)².\nQuelle phrase est vraie ? Justifie.",
+        "checklist": [
+          "Exact : (5x)² − 7² = (5x − 7)(5x + 7). Phrase A."
         ],
-        "answer": 0,
-        "hint": "Différence de deux carrés.",
-        "explanationRight": "Exact : (5x)² − 7² = (5x − 7)(5x + 7). Phrase A.",
-        "explanationWrong": "a² − b² = (a − b)(a + b), pas un carré. Phrase A.",
-        "testTip": "Reconnaître a² − b²."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "factorisation",
+        "title": "Exercice — Factorisation",
         "prompt": "Factorise (x + 3)(x − 6) + 4x(x + 3).",
-        "options": [
-          "(x + 3)(5x − 6)",
-          "(x + 3)(4x − 6)",
-          "(x − 6)(5x + 3)"
+        "checklist": [
+          "Exact : (x + 3)(5x − 6)."
         ],
-        "answer": 0,
-        "hint": "(x + 3)[(x − 6) + 4x].",
-        "explanationRight": "Exact : (x + 3)(5x − 6).",
-        "explanationWrong": "Mettre (x + 3) en facteur, puis réduire : (x + 3)(5x − 6).",
-        "testTip": "Facteur, puis réduction."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "axes",
+        "type": "ardoise",
         "natureId": "factorisation",
-        "sentence": "3x² + 6x ; (3x − 2)² − (3x − 2)(x + 5)",
-        "prompt": "Choisis le bon facteur et le bon résultat.",
-        "axes": [
-          {
-            "label": "3x² + 6x : facteur",
-            "options": [
-              "3x",
-              "x"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "Seconde expression : facteur",
-            "options": [
-              "3x − 2",
-              "x + 5"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "Seconde expression factorisée",
-            "options": [
-              "(3x − 2)(2x − 7)",
-              "(3x − 2)(4x + 3)"
-            ],
-            "answer": 0
-          }
+        "title": "Exercice — Factorisation",
+        "prompt": "3x² + 6x ; (3x − 2)² − (3x − 2)(x + 5) — Choisis le bon facteur et le bon résultat. (3x² + 6x : facteur, seconde expression : facteur, seconde expression factorisée).",
+        "checklist": [
+          "Parfait : 3x(x + 2) et (3x − 2)(2x − 7)."
         ],
-        "hint": "Attention au signe moins entre les termes.",
-        "explanationRight": "Parfait : 3x(x + 2) et (3x − 2)(2x − 7).",
-        "explanationWrong": "Facteurs 3x et (3x − 2) ; seconde parenthèse : (3x − 2) − (x + 5) = 2x − 7.",
-        "testTip": "Soustraction : changer les signes."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
@@ -1275,122 +944,68 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 7",
         "title": "Méthode équations et inéquations",
-        "body": "• Mêmes opérations des deux côtés.\n• Regrouper les x d’un côté, les constantes de l’autre.\n• Inéquation : la réponse est souvent x < a, x ≤ a, x > a ou x ≥ a.\n• Multiplier ou diviser par un négatif inverse le sens.\n• Vérifier par substitution.",
+        "body": "• Mêmes opérations des deux côtés.\n• Regrouper les x d’un côté, les constantes de l’autre.\n• Inéquation : la réponse est souvent x < a, x ≤ a, x > a ou x ≥ a.\n• Multiplier ou diviser par un négatif inverse le sens.\n• Vérifier par substitution.\n\nInformations données : on isole l'inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif change le sens de l'inégalité.",
         "tip": "Inversion seulement avec un négatif."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "equations",
+        "title": "Exercice — Équations et inéquations",
         "prompt": "Résous 3x + 4 = 19.",
-        "options": [
-          "x = 5",
-          "x = 15",
-          "x = 23/3"
+        "checklist": [
+          "Exact : 3x = 15, donc x = 5."
         ],
-        "answer": 0,
-        "hint": "3x = 15.",
-        "explanationRight": "Exact : 3x = 15, donc x = 5.",
-        "explanationWrong": "Soustraire 4 : 3x = 15, donc x = 5.",
-        "testTip": "Isoler x pas à pas."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "equations",
+        "title": "Exercice — Équations et inéquations",
         "prompt": "Résous 2x + 3 = 5x − 6.",
-        "options": [
-          "x = −3",
-          "x = 3",
-          "x = 1"
+        "checklist": [
+          "Exact : −3x = −9, donc x = 3."
         ],
-        "answer": 1,
-        "hint": "Regroupe les x à gauche.",
-        "explanationRight": "Exact : −3x = −9, donc x = 3.",
-        "explanationWrong": "2x − 5x = −6 − 3, soit −3x = −9, donc x = 3.",
-        "testTip": "Mêmes opérations des deux côtés."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "clickword",
+        "type": "ardoise",
         "natureId": "equations",
+        "title": "Exercice — Équations et inéquations",
         "prompt": "Clique sur la solution de x + 4 = 8 − x :",
-        "tokens": [
-          "x = 2",
-          "x = 4",
-          "x = 6",
-          "x = 12"
+        "checklist": [
+          "Bien vu : 2x = 4, donc x = 2."
         ],
-        "correctIndex": 0,
-        "hint": "2x = 4.",
-        "explanationRight": "Bien vu : 2x = 4, donc x = 2.",
-        "explanationWrong": "x + x = 8 − 4, soit 2x = 4, donc x = 2.",
-        "testTip": "Regrouper les x."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "duel",
+        "type": "ardoise",
         "natureId": "equations",
-        "word": "x + 5 < 7",
-        "sentenceA": "Les solutions sont x < 2.",
-        "sentenceB": "Les solutions sont x > 2.",
-        "prompt": "Quelle phrase est vraie ?",
-        "options": [
-          "Phrase A",
-          "Phrase B"
+        "title": "Exercice — Équations et inéquations",
+        "prompt": "Deux affirmations :\nA. Les solutions sont x < 2.\nB. Les solutions sont x > 2.\nQuelle phrase est vraie ? Justifie.",
+        "checklist": [
+          "Exact : x < 2. Phrase A."
         ],
-        "answer": 0,
-        "hint": "Soustraire 5 des deux côtés.",
-        "explanationRight": "Exact : x < 2. Phrase A.",
-        "explanationWrong": "x + 5 < 7 donne x < 2, sans inversion. Phrase A.",
-        "testTip": "Pas d’inversion sans négatif."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "equations",
+        "title": "Exercice — Équations et inéquations",
         "prompt": "Résous −x + 4 ≥ 2x − 1.",
-        "options": [
-          "x ≥ 5/3",
-          "x ≤ 5/3",
-          "x ≤ −5/3"
+        "checklist": [
+          "Exact : x ≤ 5/3, sens inversé."
         ],
-        "answer": 1,
-        "hint": "−3x ≥ −5, puis diviser par −3.",
-        "explanationRight": "Exact : x ≤ 5/3, sens inversé.",
-        "explanationWrong": "−3x ≥ −5, division par −3 : x ≤ 5/3.",
-        "testTip": "Diviser par un négatif inverse."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "axes",
+        "type": "ardoise",
         "natureId": "equations",
-        "sentence": "2x + 4 < 7 − x ; 5 ≤ 3x − 7",
-        "prompt": "Donne l’ensemble des solutions.",
-        "axes": [
-          {
-            "label": "2x + 4 < 7 − x",
-            "options": [
-              "x < 1",
-              "x > 1"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "5 ≤ 3x − 7",
-            "options": [
-              "x ≤ 4",
-              "x ≥ 4"
-            ],
-            "answer": 1
-          },
-          {
-            "label": "Test x = 0 dans la première",
-            "options": [
-              "Faux",
-              "Vrai"
-            ],
-            "answer": 1
-          }
+        "title": "Exercice — Équations et inéquations",
+        "prompt": "2x + 4 < 7 − x ; 5 ≤ 3x − 7 — Donne l’ensemble des solutions. (2x + 4 < 7 − x, 5 ≤ 3x − 7, test x = 0 dans la première).",
+        "checklist": [
+          "Parfait : x < 1, x ≥ 4, et 0 vérifie la première."
         ],
-        "hint": "Isole x dans chaque cas.",
-        "explanationRight": "Parfait : x < 1, x ≥ 4, et 0 vérifie la première.",
-        "explanationWrong": "Première : 3x < 3 donc x < 1. Seconde : 12 ≤ 3x donc x ≥ 4.",
-        "testTip": "Vérifier avec une valeur simple."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
@@ -1417,122 +1032,68 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 8",
         "title": "Méthode produit nul",
-        "body": "• A × B = 0 équivaut à A = 0 ou B = 0.\n• Tout ramener à zéro, puis factoriser.\n• Ne jamais diviser par x : on perdrait x = 0.\n• Différence de carrés : a² − b² = (a − b)(a + b).\n• Donner toutes les solutions et vérifier.",
+        "body": "• A × B = 0 équivaut à A = 0 ou B = 0.\n• Tout ramener à zéro, puis factoriser.\n• Ne jamais diviser par x : on perdrait x = 0.\n• Différence de carrés : a² − b² = (a − b)(a + b).\n• Donner toutes les solutions et vérifier.\n\nInformations données : un produit est nul si et seulement si l'un de ses facteurs est nul. A × B = 0 équivaut à A = 0 ou B = 0.",
         "tip": "Produit nul : chaque facteur peut être nul."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "produit_nul",
+        "title": "Exercice — Équation produit nul",
         "prompt": "Résous (x − 4)(−2x + 7) = 0.",
-        "options": [
-          "x = 4 ou x = 7/2",
-          "x = −4 ou x = −7/2",
-          "x = 4 seulement"
+        "checklist": [
+          "Exact : x = 4 ou −2x = −7, donc x = 7/2."
         ],
-        "answer": 0,
-        "hint": "Chaque facteur égal à zéro.",
-        "explanationRight": "Exact : x = 4 ou −2x = −7, donc x = 7/2.",
-        "explanationWrong": "x − 4 = 0 donne 4 ; −2x + 7 = 0 donne 7/2.",
-        "testTip": "Deux facteurs, deux cas."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "produit_nul",
+        "title": "Exercice — Équation produit nul",
         "prompt": "Résous 4x² − 8x = 0.",
-        "options": [
-          "x = 2 seulement",
-          "x = 0 ou x = 2",
-          "x = 0 ou x = −2"
+        "checklist": [
+          "Exact : 4x(x − 2) = 0, donc x = 0 ou x = 2."
         ],
-        "answer": 1,
-        "hint": "Factorise par 4x.",
-        "explanationRight": "Exact : 4x(x − 2) = 0, donc x = 0 ou x = 2.",
-        "explanationWrong": "Factoriser : 4x(x − 2) = 0, solutions 0 et 2.",
-        "testTip": "Ne pas diviser par x."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "clickword",
+        "type": "ardoise",
         "natureId": "produit_nul",
+        "title": "Exercice — Équation produit nul",
         "prompt": "Clique sur les solutions de 3x(x − 4) = 0 :",
-        "tokens": [
-          "x = 3 ou x = 4",
-          "x = 0 ou x = 4",
-          "x = 0 ou x = −4",
-          "x = 4 seulement"
+        "checklist": [
+          "Bien vu : x = 0 ou x = 4."
         ],
-        "correctIndex": 1,
-        "hint": "3x = 0 ou x − 4 = 0.",
-        "explanationRight": "Bien vu : x = 0 ou x = 4.",
-        "explanationWrong": "Chaque facteur nul : 3x = 0 donne 0, x − 4 = 0 donne 4.",
-        "testTip": "Produit nul, deux cas."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "duel",
+        "type": "ardoise",
         "natureId": "produit_nul",
-        "word": "x² − 7x = 0",
-        "sentenceA": "x² − 7x = 0 donne x = 7 seulement.",
-        "sentenceB": "x² − 7x = 0 donne x = 0 ou x = 7.",
-        "prompt": "Quelle phrase est vraie ?",
-        "options": [
-          "Phrase A",
-          "Phrase B"
+        "title": "Exercice — Équation produit nul",
+        "prompt": "Deux affirmations :\nA. x² − 7x = 0 donne x = 7 seulement.\nB. x² − 7x = 0 donne x = 0 ou x = 7.\nQuelle phrase est vraie ? Justifie.",
+        "checklist": [
+          "Exact : x(x − 7) = 0, donc 0 ou 7. Phrase B."
         ],
-        "answer": 1,
-        "hint": "Factorise par x.",
-        "explanationRight": "Exact : x(x − 7) = 0, donc 0 ou 7. Phrase B.",
-        "explanationWrong": "Diviser par x perdrait 0. Solutions : 0 et 7. Phrase B.",
-        "testTip": "Factoriser, pas diviser."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "produit_nul",
+        "title": "Exercice — Équation produit nul",
         "prompt": "Résous 9x² − 25 = 0.",
-        "options": [
-          "x = 5/3 seulement",
-          "x = 5/3 ou x = −5/3",
-          "x = 25/9 ou x = −25/9"
+        "checklist": [
+          "Exact : (3x − 5)(3x + 5) = 0, donc x = 5/3 ou −5/3."
         ],
-        "answer": 1,
-        "hint": "Différence de deux carrés.",
-        "explanationRight": "Exact : (3x − 5)(3x + 5) = 0, donc x = 5/3 ou −5/3.",
-        "explanationWrong": "(3x)² − 5² = 0 donne deux solutions opposées, 5/3 et −5/3.",
-        "testTip": "Penser aux deux signes."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "axes",
+        "type": "ardoise",
         "natureId": "produit_nul",
-        "sentence": "(4x − 8)(x + 3) = 0 ; (3x + 1)² = 16",
-        "prompt": "Donne les solutions.",
-        "axes": [
-          {
-            "label": "Premier facteur nul",
-            "options": [
-              "x = 2",
-              "x = −2"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "Second facteur nul",
-            "options": [
-              "x = 3",
-              "x = −3"
-            ],
-            "answer": 1
-          },
-          {
-            "label": "(3x + 1)² = 16",
-            "options": [
-              "x = 1 seulement",
-              "x = 1 ou x = −5/3"
-            ],
-            "answer": 1
-          }
+        "title": "Exercice — Équation produit nul",
+        "prompt": "(4x − 8)(x + 3) = 0 ; (3x + 1)² = 16 — Donne les solutions. (premier facteur nul, second facteur nul, (3x + 1)² = 16).",
+        "checklist": [
+          "Parfait : 2 et −3 pour la première ; 1 et −5/3 pour la seconde."
         ],
-        "hint": "Chaque facteur, puis les deux cas du carré.",
-        "explanationRight": "Parfait : 2 et −3 pour la première ; 1 et −5/3 pour la seconde.",
-        "explanationWrong": "4x − 8 = 0 donne 2 ; x + 3 = 0 donne −3 ; 3x + 1 = ±4 donne 1 ou −5/3.",
-        "testTip": "Toutes les solutions."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
@@ -1563,118 +1124,64 @@ const STEPS_DATA = [
         "tip": "Forme demandée d’abord."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_litteral",
+        "title": "Exercice — Bilan calcul littéral",
         "prompt": "Une famille de 2 adultes et 5 enfants va au cinéma. Prix adulte a, prix enfant e. Prix total ?",
-        "options": [
-          "2a + 5e",
-          "7ae",
-          "5a + 2e"
+        "checklist": [
+          "Exact : 2a + 5e."
         ],
-        "answer": 0,
-        "hint": "2 places adultes et 5 places enfants.",
-        "explanationRight": "Exact : 2a + 5e.",
-        "explanationWrong": "2 adultes coûtent 2a, 5 enfants coûtent 5e : total 2a + 5e.",
-        "testTip": "Traduire chaque quantité."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_litteral",
+        "title": "Exercice — Bilan calcul littéral",
         "prompt": "Développe et réduis (x − 5)² − (x + 1)(3x − 2).",
-        "options": [
-          "−2x² − 11x + 27",
-          "−2x² − 9x + 23",
-          "4x² − 11x + 27"
+        "checklist": [
+          "Exact : x² − 10x + 25 − (3x² + x − 2) = −2x² − 11x + 27."
         ],
-        "answer": 0,
-        "hint": "Développe chaque partie séparément.",
-        "explanationRight": "Exact : x² − 10x + 25 − (3x² + x − 2) = −2x² − 11x + 27.",
-        "explanationWrong": "(x − 5)² = x² − 10x + 25 ; (x + 1)(3x − 2) = 3x² + x − 2 ; différence −2x² − 11x + 27.",
-        "testTip": "Parenthèse avant le moins."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "clickword",
+        "type": "ardoise",
         "natureId": "bilan_litteral",
+        "title": "Exercice — Bilan calcul littéral",
         "prompt": "Clique sur la factorisation de 4(x + 5) + (x + 5)(3x − 2) :",
-        "tokens": [
-          "(x + 5)(3x + 2)",
-          "(x + 5)(3x − 2)",
-          "4(3x + 2)",
-          "(x + 5)(7x − 2)"
+        "checklist": [
+          "Bien vu : (x + 5)[4 + 3x − 2] = (x + 5)(3x + 2)."
         ],
-        "correctIndex": 0,
-        "hint": "Facteur commun (x + 5).",
-        "explanationRight": "Bien vu : (x + 5)[4 + 3x − 2] = (x + 5)(3x + 2).",
-        "explanationWrong": "Facteur (x + 5), reste 4 + 3x − 2 = 3x + 2.",
-        "testTip": "Parenthèse commune."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "duel",
+        "type": "ardoise",
         "natureId": "bilan_litteral",
-        "word": "(3x + 4)²",
-        "sentenceA": "(3x + 4)² = 9x² + 16.",
-        "sentenceB": "(3x + 4)² = 9x² + 24x + 16.",
-        "prompt": "Quelle phrase est vraie ?",
-        "options": [
-          "Phrase A",
-          "Phrase B"
+        "title": "Exercice — Bilan calcul littéral",
+        "prompt": "Deux affirmations :\nA. (3x + 4)² = 9x² + 16.\nB. (3x + 4)² = 9x² + 24x + 16.\nQuelle phrase est vraie ? Justifie.",
+        "checklist": [
+          "Exact : 9x² + 24x + 16. Phrase B."
         ],
-        "answer": 1,
-        "hint": "Double produit 2 × 3x × 4.",
-        "explanationRight": "Exact : 9x² + 24x + 16. Phrase B.",
-        "explanationWrong": "Ne pas oublier le double produit 24x. Phrase B.",
-        "testTip": "Carré d’une somme."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_litteral",
+        "title": "Exercice — Bilan calcul littéral",
         "prompt": "Factorise (x − 3)² − 36.",
-        "options": [
-          "(x − 9)(x + 3)",
-          "(x − 3)(x + 3)",
-          "(x − 39)(x + 33)"
+        "checklist": [
+          "Exact : [(x − 3) − 6][(x − 3) + 6] = (x − 9)(x + 3)."
         ],
-        "answer": 0,
-        "hint": "36 = 6², différence de carrés.",
-        "explanationRight": "Exact : [(x − 3) − 6][(x − 3) + 6] = (x − 9)(x + 3).",
-        "explanationWrong": "Différence de carrés avec a = x − 3 et b = 6 : (x − 9)(x + 3).",
-        "testTip": "Identifier a et b."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "axes",
+        "type": "ardoise",
         "natureId": "bilan_litteral",
-        "sentence": "(2x − 1)(3x + 5) ; (x + 5)(3x + 2)",
-        "prompt": "Choisis le bon développement ou la bonne lecture.",
-        "axes": [
-          {
-            "label": "Développement du premier",
-            "options": [
-              "6x² + 7x − 5",
-              "6x² − 5"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "Valeur du second pour x = 0",
-            "options": [
-              "10",
-              "5"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "Nature du second",
-            "options": [
-              "Produit",
-              "Somme"
-            ],
-            "answer": 0
-          }
+        "title": "Exercice — Bilan calcul littéral",
+        "prompt": "(2x − 1)(3x + 5) ; (x + 5)(3x + 2) — Choisis le bon développement ou la bonne lecture. (développement du premier, valeur du second pour x = 0, nature du second).",
+        "checklist": [
+          "Parfait : 6x² + 7x − 5 ; pour x = 0, 5 × 2 = 10 ; c’est un produit."
         ],
-        "hint": "Contrôle avec x = 0 pour la valeur.",
-        "explanationRight": "Parfait : 6x² + 7x − 5 ; pour x = 0, 5 × 2 = 10 ; c’est un produit.",
-        "explanationWrong": "Premier : 6x² + 7x − 5. Second en 0 : 10, et c’est un produit de deux facteurs.",
-        "testTip": "Contrôle par substitution."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
@@ -1705,118 +1212,64 @@ const STEPS_DATA = [
         "tip": "Exact d’abord, approché seulement si demandé."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_nombres",
+        "title": "Exercice — Bilan nombres et racines",
         "prompt": "Quel est le plus petit ensemble de √81 ?",
-        "options": [
-          "ℕ",
-          "ℚ",
-          "ℝ"
+        "checklist": [
+          "Exact : √81 = 9 ∈ ℕ."
         ],
-        "answer": 0,
-        "hint": "√81 = 9.",
-        "explanationRight": "Exact : √81 = 9 ∈ ℕ.",
-        "explanationWrong": "Simplifier d’abord : √81 = 9, entier naturel.",
-        "testTip": "Carré parfait."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_racines",
+        "title": "Exercice — Bilan nombres et racines",
         "prompt": "Calcule (−3√2)².",
-        "options": [
-          "−18",
-          "18",
-          "6"
+        "checklist": [
+          "Exact : 9 × 2 = 18."
         ],
-        "answer": 1,
-        "hint": "(−3)² × (√2)².",
-        "explanationRight": "Exact : 9 × 2 = 18.",
-        "explanationWrong": "Coefficient au carré : 9 × 2 = 18.",
-        "testTip": "Signe supprimé par le carré."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "clickword",
+        "type": "ardoise",
         "natureId": "bilan_nombres",
+        "title": "Exercice — Bilan nombres et racines",
         "prompt": "Clique sur le nombre dont le plus petit ensemble est ℚ :",
-        "tokens": [
-          "3/4",
-          "1/3",
-          "−7",
-          "√81"
+        "checklist": [
+          "Bien vu : 1/3 ∈ ℚ mais ∉ 𝔻."
         ],
-        "correctIndex": 1,
-        "hint": "Écriture décimale infinie périodique.",
-        "explanationRight": "Bien vu : 1/3 ∈ ℚ mais ∉ 𝔻.",
-        "explanationWrong": "3/4 ∈ 𝔻, −7 ∈ ℤ, √81 = 9 ∈ ℕ, 1/3 ∈ ℚ.",
-        "testTip": "Tester dans l’ordre."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "duel",
+        "type": "ardoise",
         "natureId": "bilan_racines",
-        "word": "√(16 + 9)",
-        "sentenceA": "√(16 + 9) = √16 + √9 = 7.",
-        "sentenceB": "√(16 + 9) = √25 = 5.",
-        "prompt": "Quelle phrase est vraie ?",
-        "options": [
-          "Phrase A",
-          "Phrase B"
+        "title": "Exercice — Bilan nombres et racines",
+        "prompt": "Deux affirmations :\nA. √(16 + 9) = √16 + √9 = 7.\nB. √(16 + 9) = √25 = 5.\nQuelle phrase est vraie ? Justifie.",
+        "checklist": [
+          "Exact : √25 = 5. Phrase B."
         ],
-        "answer": 1,
-        "hint": "Additionne d’abord sous la racine.",
-        "explanationRight": "Exact : √25 = 5. Phrase B.",
-        "explanationWrong": "La racine ne se distribue pas sur l’addition : résultat 5. Phrase B.",
-        "testTip": "Somme sous la racine d’abord."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_racines",
+        "title": "Exercice — Bilan nombres et racines",
         "prompt": "Encadre √37 entre deux entiers consécutifs.",
-        "options": [
-          "5 < √37 < 6",
-          "6 < √37 < 7",
-          "7 < √37 < 8"
+        "checklist": [
+          "Exact : 6 < √37 < 7."
         ],
-        "answer": 1,
-        "hint": "36 < 37 < 49.",
-        "explanationRight": "Exact : 6 < √37 < 7.",
-        "explanationWrong": "36 < 37 < 49, donc 6 < √37 < 7.",
-        "testTip": "Carrés parfaits voisins."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "axes",
+        "type": "ardoise",
         "natureId": "bilan_nombres",
-        "sentence": "−7 ; 3/4 ; √7",
-        "prompt": "Donne le plus petit ensemble de chaque nombre.",
-        "axes": [
-          {
-            "label": "−7",
-            "options": [
-              "ℤ",
-              "ℕ"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "3/4",
-            "options": [
-              "𝔻",
-              "ℤ"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "√7",
-            "options": [
-              "ℚ",
-              "ℝ"
-            ],
-            "answer": 1
-          }
+        "title": "Exercice — Bilan nombres et racines",
+        "prompt": "−7 ; 3/4 ; √7 — Donne le plus petit ensemble de chaque nombre. (−7, 3/4, √7).",
+        "checklist": [
+          "Parfait : ℤ, 𝔻, ℝ."
         ],
-        "hint": "Simplifie et teste dans l’ordre.",
-        "explanationRight": "Parfait : ℤ, 𝔻, ℝ.",
-        "explanationWrong": "−7 ∈ ℤ, 3/4 = 0,75 ∈ 𝔻, √7 ∈ ℝ irrationnel.",
-        "testTip": "Plus petit ensemble."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
@@ -1843,122 +1296,68 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 11",
         "title": "Numération en évaluation",
-        "body": "• Identifier le système : additif, romain mixte, ou positionnel.\n• Romain : découper par rangs.\n• Décimal : position, échange par 10, zéro de rang.\n• Recomposer pour vérifier.",
+        "body": "• Identifier le système : additif, romain mixte, ou positionnel.\n• Romain : découper par rangs.\n• Décimal : position, échange par 10, zéro de rang.\n• Recomposer pour vérifier.\n\nInformations données : I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1 000. Un symbole plus petit placé avant un plus grand se soustrait : IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900.",
         "tip": "Système, rangs, décomposition."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_numeration",
+        "title": "Exercice — Bilan numération",
         "prompt": "Écris 99 en chiffres romains.",
-        "options": [
-          "XCIX",
-          "IC",
-          "LXXXXIX"
+        "checklist": [
+          "Exact : XC = 90, IX = 9, donc XCIX."
         ],
-        "answer": 0,
-        "hint": "99 = 90 + 9.",
-        "explanationRight": "Exact : XC = 90, IX = 9, donc XCIX.",
-        "explanationWrong": "99 = 90 + 9 = XCIX. IC n’est pas une écriture romaine correcte.",
-        "testTip": "Découper 90 + 9."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_numeration",
+        "title": "Exercice — Bilan numération",
         "prompt": "Que vaut MMXXIII ?",
-        "options": [
-          "2 023",
-          "2 123",
-          "1 023"
+        "checklist": [
+          "Exact : 2 023."
         ],
-        "answer": 0,
-        "hint": "MM = 2 000, XX = 20, III = 3.",
-        "explanationRight": "Exact : 2 023.",
-        "explanationWrong": "2 000 + 20 + 3 = 2 023.",
-        "testTip": "Milliers, dizaines, unités."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "clickword",
+        "type": "ardoise",
         "natureId": "bilan_numeration",
+        "title": "Exercice — Bilan numération",
         "prompt": "Clique sur la décomposition de 3 708,42 :",
-        "tokens": [
-          "3 000 + 700 + 8 + 4/10 + 2/100",
-          "3 000 + 70 + 8 + 42/10",
-          "37 + 8 + 42/100",
-          "3 708 + 42"
+        "checklist": [
+          "Bien vu : 3 milliers, 7 centaines, 8 unités, 4 dixièmes, 2 centièmes."
         ],
-        "correctIndex": 0,
-        "hint": "Chaque chiffre selon son rang.",
-        "explanationRight": "Bien vu : 3 milliers, 7 centaines, 8 unités, 4 dixièmes, 2 centièmes.",
-        "explanationWrong": "La bonne décomposition respecte chaque rang : 3 000 + 700 + 8 + 4/10 + 2/100.",
-        "testTip": "Valeur selon la position."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "duel",
+        "type": "ardoise",
         "natureId": "bilan_numeration",
-        "word": "305,8",
-        "sentenceA": "Dans 305,8, le nombre de dixièmes est 8.",
-        "sentenceB": "Dans 305,8, le nombre de dixièmes est 3 058.",
-        "prompt": "Quelle phrase est vraie ?",
-        "options": [
-          "Phrase A",
-          "Phrase B"
+        "title": "Exercice — Bilan numération",
+        "prompt": "Deux affirmations :\nA. Dans 305,8, le nombre de dixièmes est 8.\nB. Dans 305,8, le nombre de dixièmes est 3 058.\nQuelle phrase est vraie ? Justifie.",
+        "checklist": [
+          "Exact : 3 058 dixièmes. Phrase B."
         ],
-        "answer": 1,
-        "hint": "305 unités = 3 050 dixièmes.",
-        "explanationRight": "Exact : 3 058 dixièmes. Phrase B.",
-        "explanationWrong": "8 est le chiffre des dixièmes ; le nombre de dixièmes est 3 058. Phrase B.",
-        "testTip": "Chiffre ≠ nombre de."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_numeration",
+        "title": "Exercice — Bilan numération",
         "prompt": "Dans 47 005,008, quel est le chiffre des dixièmes ?",
-        "options": [
-          "0",
-          "5",
-          "8"
+        "checklist": [
+          "Exact : 47 005,008 a 0 dixième, 0 centième, 8 millièmes."
         ],
-        "answer": 0,
-        "hint": "Premier chiffre après la virgule.",
-        "explanationRight": "Exact : 47 005,008 a 0 dixième, 0 centième, 8 millièmes.",
-        "explanationWrong": "Après la virgule : 0 dixième, 0 centième, 8 millièmes.",
-        "testTip": "Lire les rangs après la virgule."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "axes",
+        "type": "ardoise",
         "natureId": "bilan_numeration",
-        "sentence": "Égyptien, romain, décimal, maya",
-        "prompt": "Caractérise chaque système.",
-        "axes": [
-          {
-            "label": "Égyptien",
-            "options": [
-              "Surtout additif",
-              "Positionnel base 10"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "Décimal",
-            "options": [
-              "Positionnel base 10",
-              "Additif"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "Maya",
-            "options": [
-              "Positionnel base 20",
-              "Romain mixte"
-            ],
-            "answer": 0
-          }
+        "title": "Exercice — Bilan numération",
+        "prompt": "Égyptien, romain, décimal, maya — Caractérise chaque système. (égyptien, décimal, maya).",
+        "checklist": [
+          "Parfait : égyptien additif, décimal positionnel base 10, maya positionnel base 20."
         ],
-        "hint": "Comment la valeur est-elle codée ?",
-        "explanationRight": "Parfait : égyptien additif, décimal positionnel base 10, maya positionnel base 20.",
-        "explanationWrong": "Égyptien surtout additif ; décimal positionnel base 10 ; maya positionnel base 20.",
-        "testTip": "Identifier le principe."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
@@ -1989,118 +1388,64 @@ const STEPS_DATA = [
         "tip": "Ne perdre aucune solution."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_equations",
+        "title": "Exercice — Bilan équations",
         "prompt": "Résous 5 + 4x = 3x − 7.",
-        "options": [
-          "x = −12",
-          "x = 12",
-          "x = −2"
+        "checklist": [
+          "Exact : x = −12."
         ],
-        "answer": 0,
-        "hint": "4x − 3x = −7 − 5.",
-        "explanationRight": "Exact : x = −12.",
-        "explanationWrong": "Regrouper : x = −12.",
-        "testTip": "Mêmes opérations des deux côtés."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_equations",
+        "title": "Exercice — Bilan équations",
         "prompt": "Résous (x − 6)(2x + 7) = 0.",
-        "options": [
-          "x = 6 ou x = −7/2",
-          "x = −6 ou x = 7/2",
-          "x = 6 seulement"
+        "checklist": [
+          "Exact : x = 6 ou x = −7/2."
         ],
-        "answer": 0,
-        "hint": "Chaque facteur nul.",
-        "explanationRight": "Exact : x = 6 ou x = −7/2.",
-        "explanationWrong": "x − 6 = 0 donne 6 ; 2x + 7 = 0 donne −7/2.",
-        "testTip": "Produit nul, deux cas."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "clickword",
+        "type": "ardoise",
         "natureId": "bilan_equations",
+        "title": "Exercice — Bilan équations",
         "prompt": "Clique sur les solutions de 4x² − 36 = 0 :",
-        "tokens": [
-          "x = 3 ou x = −3",
-          "x = 9 ou x = −9",
-          "x = 3 seulement",
-          "x = 6 ou x = −6"
+        "checklist": [
+          "Bien vu : x = 3 ou x = −3."
         ],
-        "correctIndex": 0,
-        "hint": "x² = 9.",
-        "explanationRight": "Bien vu : x = 3 ou x = −3.",
-        "explanationWrong": "4x² = 36, donc x² = 9, solutions 3 et −3.",
-        "testTip": "Deux signes pour un carré."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "duel",
+        "type": "ardoise",
         "natureId": "bilan_equations",
-        "word": "−3x ≥ −5",
-        "sentenceA": "−3x ≥ −5 donne x ≥ 5/3.",
-        "sentenceB": "−3x ≥ −5 donne x ≤ 5/3.",
-        "prompt": "Quelle phrase est vraie ?",
-        "options": [
-          "Phrase A",
-          "Phrase B"
+        "title": "Exercice — Bilan équations",
+        "prompt": "Deux affirmations :\nA. −3x ≥ −5 donne x ≥ 5/3.\nB. −3x ≥ −5 donne x ≤ 5/3.\nQuelle phrase est vraie ? Justifie.",
+        "checklist": [
+          "Exact : sens inversé, x ≤ 5/3. Phrase B."
         ],
-        "answer": 1,
-        "hint": "Division par un négatif.",
-        "explanationRight": "Exact : sens inversé, x ≤ 5/3. Phrase B.",
-        "explanationWrong": "Diviser par −3 inverse le sens : x ≤ 5/3. Phrase B.",
-        "testTip": "Inversion avec un négatif."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_equations",
+        "title": "Exercice — Bilan équations",
         "prompt": "Résous x² − 8x + 9 = 9.",
-        "options": [
-          "x = 0 ou x = 8",
-          "x = 8 seulement",
-          "x = 0 ou x = −8"
+        "checklist": [
+          "Exact : x² − 8x = x(x − 8) = 0, donc 0 ou 8."
         ],
-        "answer": 0,
-        "hint": "Tout ramener à zéro, factoriser par x.",
-        "explanationRight": "Exact : x² − 8x = x(x − 8) = 0, donc 0 ou 8.",
-        "explanationWrong": "Soustraire 9 : x(x − 8) = 0, solutions 0 et 8.",
-        "testTip": "Ramener à zéro d’abord."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "axes",
+        "type": "ardoise",
         "natureId": "bilan_equations",
-        "sentence": "2x + 4 < 7 − x ; 9x² − 20 = 5",
-        "prompt": "Donne les solutions.",
-        "axes": [
-          {
-            "label": "Inéquation",
-            "options": [
-              "x < 1",
-              "x > 1"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "9x² − 20 = 5 devient",
-            "options": [
-              "9x² = 25",
-              "9x² = 15"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "Solutions de la seconde",
-            "options": [
-              "5/3 ou −5/3",
-              "5/3 seulement"
-            ],
-            "answer": 0
-          }
+        "title": "Exercice — Bilan équations",
+        "prompt": "2x + 4 < 7 − x ; 9x² − 20 = 5 — Donne les solutions. (inéquation, 9x² − 20 = 5 devient, solutions de la seconde).",
+        "checklist": [
+          "Parfait : x < 1 ; 9x² = 25, donc x = 5/3 ou −5/3."
         ],
-        "hint": "Isole, puis pense aux deux signes.",
-        "explanationRight": "Parfait : x < 1 ; 9x² = 25, donc x = 5/3 ou −5/3.",
-        "explanationWrong": "Inéquation : 3x < 3. Équation : 9x² = 25, deux solutions opposées.",
-        "testTip": "Toutes les solutions."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
@@ -2131,118 +1476,64 @@ const STEPS_DATA = [
         "tip": "Consigne, calcul, contrôle, réponse."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_methode",
+        "title": "Exercice — Bilan complet",
         "prompt": "Développe et réduis (3x − 4)(x + 2) + 2(2x − 5).",
-        "options": [
-          "3x² + 6x − 18",
-          "3x² + 2x − 18",
-          "3x² + 6x − 8"
+        "checklist": [
+          "Exact : 3x² + 2x − 8 + 4x − 10 = 3x² + 6x − 18."
         ],
-        "answer": 0,
-        "hint": "Développe les deux parties.",
-        "explanationRight": "Exact : 3x² + 2x − 8 + 4x − 10 = 3x² + 6x − 18.",
-        "explanationWrong": "(3x − 4)(x + 2) = 3x² + 2x − 8 ; 2(2x − 5) = 4x − 10 ; total 3x² + 6x − 18.",
-        "testTip": "Parties séparées, puis réduction."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_methode",
+        "title": "Exercice — Bilan complet",
         "prompt": "Simplifie √27 puis calcule √27 ÷ √3.",
-        "options": [
-          "3",
-          "√24",
-          "9"
+        "checklist": [
+          "Exact : 3√3 ÷ √3 = 3."
         ],
-        "answer": 0,
-        "hint": "√27 = 3√3.",
-        "explanationRight": "Exact : 3√3 ÷ √3 = 3.",
-        "explanationWrong": "√27 = 3√3, divisé par √3 donne 3.",
-        "testTip": "Simplifier d’abord."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "clickword",
+        "type": "ardoise",
         "natureId": "bilan_methode",
+        "title": "Exercice — Bilan complet",
         "prompt": "Clique sur le contrôle correct de (x + 5)(3x + 2) pour x = 0 :",
-        "tokens": [
-          "10",
-          "5",
-          "2",
-          "15"
+        "checklist": [
+          "Bien vu : 5 × 2 = 10."
         ],
-        "correctIndex": 0,
-        "hint": "Remplace x par 0.",
-        "explanationRight": "Bien vu : 5 × 2 = 10.",
-        "explanationWrong": "Pour x = 0 : (0 + 5)(0 + 2) = 10.",
-        "testTip": "Substitution simple."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "duel",
+        "type": "ardoise",
         "natureId": "bilan_methode",
-        "word": "1/3 + 5/12 + 1/6",
-        "sentenceA": "1/3 + 5/12 + 1/6 = 11/12.",
-        "sentenceB": "1/3 + 5/12 + 1/6 = 7/12.",
-        "prompt": "Quelle phrase est vraie ?",
-        "options": [
-          "Phrase A",
-          "Phrase B"
+        "title": "Exercice — Bilan complet",
+        "prompt": "Deux affirmations :\nA. 1/3 + 5/12 + 1/6 = 11/12.\nB. 1/3 + 5/12 + 1/6 = 7/12.\nQuelle phrase est vraie ? Justifie.",
+        "checklist": [
+          "Exact : 4/12 + 5/12 + 2/12 = 11/12. Phrase A."
         ],
-        "answer": 0,
-        "hint": "Tout en douzièmes.",
-        "explanationRight": "Exact : 4/12 + 5/12 + 2/12 = 11/12. Phrase A.",
-        "explanationWrong": "En douzièmes : 4 + 5 + 2 = 11, donc 11/12. Phrase A.",
-        "testTip": "Dénominateur commun."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "bilan_methode",
+        "title": "Exercice — Bilan complet",
         "prompt": "Résous (2x + 10)(2x − 6) = 0.",
-        "options": [
-          "x = −5 ou x = 3",
-          "x = 5 ou x = −3",
-          "x = −5 seulement"
+        "checklist": [
+          "Exact : 2x = −10 ou 2x = 6, donc x = −5 ou x = 3."
         ],
-        "answer": 0,
-        "hint": "Chaque facteur nul.",
-        "explanationRight": "Exact : 2x = −10 ou 2x = 6, donc x = −5 ou x = 3.",
-        "explanationWrong": "2x + 10 = 0 donne −5 ; 2x − 6 = 0 donne 3.",
-        "testTip": "Produit nul."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
-        "type": "axes",
+        "type": "ardoise",
         "natureId": "bilan_methode",
-        "sentence": "√81 ; 1/3 ; (x + 4)²",
-        "prompt": "Choisis la bonne réponse pour chaque cas.",
-        "axes": [
-          {
-            "label": "√81, plus petit ensemble",
-            "options": [
-              "ℕ",
-              "ℝ seulement"
-            ],
-            "answer": 0
-          },
-          {
-            "label": "1/3, plus petit ensemble",
-            "options": [
-              "𝔻",
-              "ℚ"
-            ],
-            "answer": 1
-          },
-          {
-            "label": "(x + 4)² développé",
-            "options": [
-              "x² + 16",
-              "x² + 8x + 16"
-            ],
-            "answer": 1
-          }
+        "title": "Exercice — Bilan complet",
+        "prompt": "√81 ; 1/3 ; (x + 4)² — Choisis la bonne réponse pour chaque cas. (√81, plus petit ensemble, 1/3, plus petit ensemble, (x + 4)² développé).",
+        "checklist": [
+          "Parfait : ℕ, ℚ, x² + 8x + 16."
         ],
-        "hint": "Simplifier, classer, double produit.",
-        "explanationRight": "Parfait : ℕ, ℚ, x² + 8x + 16.",
-        "explanationWrong": "√81 = 9 ∈ ℕ ; 1/3 ∈ ℚ ; (x + 4)² = x² + 8x + 16.",
-        "testTip": "Réflexes d’évaluation."
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
