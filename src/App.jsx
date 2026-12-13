@@ -79,6 +79,10 @@ import {
 // Exercices repris des documents de cours et d’évaluation du semestre 1,
 // adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
 // ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -423,7 +427,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "numeration",
         "title": "Exercice — Numération",
-        "prompt": "Écris 47 en chiffres romains.",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 5 − 1 = 4 ; IX = 10 − 1 = 9 ; XL = 50 − 10 = 40 ; XC = 100 − 10 = 90 ; CD = 500 − 100 = 400 ; CM = 1 000 − 100 = 900.\nOn ne répète jamais un symbole plus de trois fois. Exemple : 47 = 40 + 7 = XL + VII = XLVII.\n\nExercice : Écris 47 en chiffres romains.",
         "checklist": [
           "Exact : XL = 40 et VII = 7, donc XLVII."
         ],
@@ -433,7 +437,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "numeration",
         "title": "Exercice — Numération",
-        "prompt": "Que vaut CDXLIV ?",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 5 − 1 = 4 ; IX = 10 − 1 = 9 ; XL = 50 − 10 = 40 ; XC = 100 − 10 = 90 ; CD = 500 − 100 = 400 ; CM = 1 000 − 100 = 900.\nOn ne répète jamais un symbole plus de trois fois. Exemple : 47 = 40 + 7 = XL + VII = XLVII.\n\nExercice : Que vaut CDXLIV ?",
         "checklist": [
           "Exact : 400 + 40 + 4 = 444."
         ],
@@ -443,7 +447,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "numeration",
         "title": "Exercice — Numération",
-        "prompt": "Clique sur l’écriture romaine de 2 024 :",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 5 − 1 = 4 ; IX = 10 − 1 = 9 ; XL = 50 − 10 = 40 ; XC = 100 − 10 = 90 ; CD = 500 − 100 = 400 ; CM = 1 000 − 100 = 900.\nOn ne répète jamais un symbole plus de trois fois. Exemple : 47 = 40 + 7 = XL + VII = XLVII.\n\nExercice : Clique sur l’écriture romaine de 2 024 :",
         "checklist": [
           "Bien vu : MM = 2 000, XX = 20, IV = 4."
         ],
@@ -453,7 +457,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "numeration",
         "title": "Exercice — Numération",
-        "prompt": "Deux affirmations :\nA. XVII + XXIII\nB. XL + IX\nQuelle phrase donne 49 ? Justifie.",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 5 − 1 = 4 ; IX = 10 − 1 = 9 ; XL = 50 − 10 = 40 ; XC = 100 − 10 = 90 ; CD = 500 − 100 = 400 ; CM = 1 000 − 100 = 900.\nOn ne répète jamais un symbole plus de trois fois. Exemple : 47 = 40 + 7 = XL + VII = XLVII.\n\nExercice : Deux affirmations :\nA. XVII + XXIII\nB. XL + IX\nQuelle phrase donne 49 ? Justifie.",
         "checklist": [
           "Exact : XL + IX = 40 + 9 = 49. Phrase A donne 40."
         ],
@@ -463,7 +467,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "numeration",
         "title": "Exercice — Numération",
-        "prompt": "Dans 305,8, quel est le nombre de dixièmes ?",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 5 − 1 = 4 ; IX = 10 − 1 = 9 ; XL = 50 − 10 = 40 ; XC = 100 − 10 = 90 ; CD = 500 − 100 = 400 ; CM = 1 000 − 100 = 900.\nOn ne répète jamais un symbole plus de trois fois. Exemple : 47 = 40 + 7 = XL + VII = XLVII.\n\nExercice : Dans 305,8, quel est le nombre de dixièmes ?",
         "checklist": [
           "Exact : 3 050 + 8 = 3 058 dixièmes."
         ],
@@ -473,7 +477,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "numeration",
         "title": "Exercice — Numération",
-        "prompt": "3 708,42 — Donne le chiffre de chaque rang. (centaines, centièmes, dizaines).",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 5 − 1 = 4 ; IX = 10 − 1 = 9 ; XL = 50 − 10 = 40 ; XC = 100 − 10 = 90 ; CD = 500 − 100 = 400 ; CM = 1 000 − 100 = 900.\nOn ne répète jamais un symbole plus de trois fois. Exemple : 47 = 40 + 7 = XL + VII = XLVII.\n\nExercice : 3 708,42 — Donne le chiffre de chaque rang. (centaines, centièmes, dizaines).",
         "checklist": [
           "Parfait : centaines 7, centièmes 2, dizaines 0."
         ],
@@ -483,7 +487,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "numeration",
         "title": "Exercices ardoise — Numération",
-        "prompt": "Fais les cinq exercices, puis compare à la correction.",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 5 − 1 = 4 ; IX = 10 − 1 = 9 ; XL = 50 − 10 = 40 ; XC = 100 − 10 = 90 ; CD = 500 − 100 = 400 ; CM = 1 000 − 100 = 900.\nOn ne répète jamais un symbole plus de trois fois. Exemple : 47 = 40 + 7 = XL + VII = XLVII.\n\nExercice : Fais les cinq exercices, puis compare à la correction.",
         "checklist": [
           "19 = XIX ; 99 = XCIX ; 2 024 = MMXXIV.",
           "XIV = 14 ; LIX = 59 ; MCMXCIX = 1 999.",
@@ -511,7 +515,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "ensembles",
         "title": "Exercice — Ensembles de nombres",
-        "prompt": "Quel est le plus petit ensemble de −7 ?",
+        "prompt": "Informations données : ℕ = entiers naturels (0, 1, 2…) ; ℤ = entiers relatifs (…, −2, −1, 0, 1, 2…) ; 𝔻 = nombres décimaux, écriture finie après la virgule ; ℚ = nombres rationnels, fractions d'entiers ; ℝ = tous les nombres réels. Inclusions : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n\nExercice : Quel est le plus petit ensemble de −7 ?",
         "checklist": [
           "Exact : −7 est un entier relatif, donc ℤ."
         ],
@@ -521,7 +525,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "ensembles",
         "title": "Exercice — Ensembles de nombres",
-        "prompt": "Quel est le plus petit ensemble de 3/4 ?",
+        "prompt": "Informations données : ℕ = entiers naturels (0, 1, 2…) ; ℤ = entiers relatifs (…, −2, −1, 0, 1, 2…) ; 𝔻 = nombres décimaux, écriture finie après la virgule ; ℚ = nombres rationnels, fractions d'entiers ; ℝ = tous les nombres réels. Inclusions : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n\nExercice : Quel est le plus petit ensemble de 3/4 ?",
         "checklist": [
           "Exact : écriture décimale finie, donc 𝔻."
         ],
@@ -531,7 +535,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "ensembles",
         "title": "Exercice — Ensembles de nombres",
-        "prompt": "Clique sur le nombre qui appartient à ℕ après simplification :",
+        "prompt": "Informations données : ℕ = entiers naturels (0, 1, 2…) ; ℤ = entiers relatifs (…, −2, −1, 0, 1, 2…) ; 𝔻 = nombres décimaux, écriture finie après la virgule ; ℚ = nombres rationnels, fractions d'entiers ; ℝ = tous les nombres réels. Inclusions : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n\nExercice : Clique sur le nombre qui appartient à ℕ après simplification :",
         "checklist": [
           "Bien vu : √81 = 9 ∈ ℕ."
         ],
@@ -541,7 +545,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "ensembles",
         "title": "Exercice — Ensembles de nombres",
-        "prompt": "Deux affirmations :\nA. √4 est irrationnel.\nB. √4 = 2, donc √4 ∈ ℕ.\nQuelle phrase est vraie ? Justifie.",
+        "prompt": "Informations données : ℕ = entiers naturels (0, 1, 2…) ; ℤ = entiers relatifs (…, −2, −1, 0, 1, 2…) ; 𝔻 = nombres décimaux, écriture finie après la virgule ; ℚ = nombres rationnels, fractions d'entiers ; ℝ = tous les nombres réels. Inclusions : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n\nExercice : Deux affirmations :\nA. √4 est irrationnel.\nB. √4 = 2, donc √4 ∈ ℕ.\nQuelle phrase est vraie ? Justifie.",
         "checklist": [
           "Exact : √4 = 2, entier naturel. Phrase B."
         ],
@@ -551,7 +555,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "ensembles",
         "title": "Exercice — Ensembles de nombres",
-        "prompt": "Quelle inclusion est vraie ?",
+        "prompt": "Informations données : ℕ = entiers naturels (0, 1, 2…) ; ℤ = entiers relatifs (…, −2, −1, 0, 1, 2…) ; 𝔻 = nombres décimaux, écriture finie après la virgule ; ℚ = nombres rationnels, fractions d'entiers ; ℝ = tous les nombres réels. Inclusions : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n\nExercice : Quelle inclusion est vraie ?",
         "checklist": [
           "Exact : 𝔻 ⊂ ℚ, car un décimal s’écrit en fraction décimale."
         ],
@@ -561,7 +565,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "ensembles",
         "title": "Exercice — Ensembles de nombres",
-        "prompt": "0,25 ; −56 ; 0,222… ; √2 — Chaque nombre appartient-il à ℚ ? (0,25, −56, 0,222…, √2).",
+        "prompt": "Informations données : ℕ = entiers naturels (0, 1, 2…) ; ℤ = entiers relatifs (…, −2, −1, 0, 1, 2…) ; 𝔻 = nombres décimaux, écriture finie après la virgule ; ℚ = nombres rationnels, fractions d'entiers ; ℝ = tous les nombres réels. Inclusions : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n\nExercice : 0,25 ; −56 ; 0,222… ; √2 — Chaque nombre appartient-il à ℚ ? (0,25, −56, 0,222…, √2).",
         "checklist": [
           "Parfait : seul √2 n’est pas rationnel."
         ],
@@ -571,7 +575,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "ensembles",
         "title": "Exercices ardoise — Ensembles",
-        "prompt": "Donne le plus petit ensemble de chaque nombre et justifie.",
+        "prompt": "Informations données : ℕ = entiers naturels (0, 1, 2…) ; ℤ = entiers relatifs (…, −2, −1, 0, 1, 2…) ; 𝔻 = nombres décimaux, écriture finie après la virgule ; ℚ = nombres rationnels, fractions d'entiers ; ℝ = tous les nombres réels. Inclusions : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n\nExercice : Donne le plus petit ensemble de chaque nombre et justifie.",
         "checklist": [
           "−7 ∈ ℤ : entier négatif.",
           "3/4 = 0,75 ∈ 𝔻 : écriture décimale finie.",
@@ -599,7 +603,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "fractions",
         "title": "Exercice — Fractions",
-        "prompt": "Simplifie 18/24.",
+        "prompt": "Informations données : pour additionner ou soustraire, on met les fractions au même dénominateur, puis on additionne les numérateurs. Pour multiplier, on multiplie les numérateurs entre eux et les dénominateurs entre eux. Diviser par une fraction, c'est multiplier par son inverse. On simplifie en divisant numérateur et dénominateur par un même nombre.\n\nExercice : Simplifie 18/24.",
         "checklist": [
           "Exact : 18/24 = 3/4, fraction irréductible."
         ],
@@ -609,7 +613,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "fractions",
         "title": "Exercice — Fractions",
-        "prompt": "Calcule 2/3 + 1/6.",
+        "prompt": "Informations données : pour additionner ou soustraire, on met les fractions au même dénominateur, puis on additionne les numérateurs. Pour multiplier, on multiplie les numérateurs entre eux et les dénominateurs entre eux. Diviser par une fraction, c'est multiplier par son inverse. On simplifie en divisant numérateur et dénominateur par un même nombre.\n\nExercice : Calcule 2/3 + 1/6.",
         "checklist": [
           "Exact : 4/6 + 1/6 = 5/6."
         ],
@@ -619,7 +623,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "fractions",
         "title": "Exercice — Fractions",
-        "prompt": "Clique sur la fraction égale à 0,7 :",
+        "prompt": "Informations données : pour additionner ou soustraire, on met les fractions au même dénominateur, puis on additionne les numérateurs. Pour multiplier, on multiplie les numérateurs entre eux et les dénominateurs entre eux. Diviser par une fraction, c'est multiplier par son inverse. On simplifie en divisant numérateur et dénominateur par un même nombre.\n\nExercice : Clique sur la fraction égale à 0,7 :",
         "checklist": [
           "Bien vu : 0,7 = 7/10."
         ],
@@ -629,7 +633,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "fractions",
         "title": "Exercice — Fractions",
-        "prompt": "Deux affirmations :\nA. 3/4 de 60 vaut 45.\nB. 3/4 de 60 vaut 80.\nQuelle phrase est vraie ? Justifie.",
+        "prompt": "Informations données : pour additionner ou soustraire, on met les fractions au même dénominateur, puis on additionne les numérateurs. Pour multiplier, on multiplie les numérateurs entre eux et les dénominateurs entre eux. Diviser par une fraction, c'est multiplier par son inverse. On simplifie en divisant numérateur et dénominateur par un même nombre.\n\nExercice : Deux affirmations :\nA. 3/4 de 60 vaut 45.\nB. 3/4 de 60 vaut 80.\nQuelle phrase est vraie ? Justifie.",
         "checklist": [
           "Exact : 60 ÷ 4 = 15, puis 15 × 3 = 45. Phrase A."
         ],
@@ -639,7 +643,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "fractions",
         "title": "Exercice — Fractions",
-        "prompt": "Calcule 3/4 × 8/9.",
+        "prompt": "Informations données : pour additionner ou soustraire, on met les fractions au même dénominateur, puis on additionne les numérateurs. Pour multiplier, on multiplie les numérateurs entre eux et les dénominateurs entre eux. Diviser par une fraction, c'est multiplier par son inverse. On simplifie en divisant numérateur et dénominateur par un même nombre.\n\nExercice : Calcule 3/4 × 8/9.",
         "checklist": [
           "Exact : 24/36 = 2/3."
         ],
@@ -649,7 +653,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "fractions",
         "title": "Exercice — Fractions",
-        "prompt": "1/3 + 5/12 + 1/6 — Classe chaque fraction en douzièmes. (1/3, 1/6, somme).",
+        "prompt": "Informations données : pour additionner ou soustraire, on met les fractions au même dénominateur, puis on additionne les numérateurs. Pour multiplier, on multiplie les numérateurs entre eux et les dénominateurs entre eux. Diviser par une fraction, c'est multiplier par son inverse. On simplifie en divisant numérateur et dénominateur par un même nombre.\n\nExercice : 1/3 + 5/12 + 1/6 — Classe chaque fraction en douzièmes. (1/3, 1/6, somme).",
         "checklist": [
           "Parfait : 4/12 + 5/12 + 2/12 = 11/12."
         ],
@@ -659,7 +663,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "fractions",
         "title": "Exercices ardoise — Fractions",
-        "prompt": "Calcule et simplifie chaque résultat.",
+        "prompt": "Informations données : pour additionner ou soustraire, on met les fractions au même dénominateur, puis on additionne les numérateurs. Pour multiplier, on multiplie les numérateurs entre eux et les dénominateurs entre eux. Diviser par une fraction, c'est multiplier par son inverse. On simplifie en divisant numérateur et dénominateur par un même nombre.\n\nExercice : Calcule et simplifie chaque résultat.",
         "checklist": [
           "0,7 = 7/10 ; 1,23 = 123/100 ; 0,98 = 98/100 = 49/50.",
           "2/3 + 1/6 = 4/6 + 1/6 = 5/6 ; 5/6 − 1/3 = 5/6 − 2/6 = 1/2.",
@@ -687,7 +691,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "racines",
         "title": "Exercice — Racines carrées",
-        "prompt": "Calcule (−3√5)².",
+        "prompt": "Informations données : √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b. Pour simplifier, on fait sortir les carrés parfaits : √12 = √(4 × 3) = √4 × √3 = 2√3. Carrés parfaits : 4, 9, 16, 25, 36, 49, 64, 81, 100.\n\nExercice : Calcule (−3√5)².",
         "checklist": [
           "Exact : 9 × 5 = 45."
         ],
@@ -697,7 +701,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "racines",
         "title": "Exercice — Racines carrées",
-        "prompt": "Simplifie √45.",
+        "prompt": "Informations données : √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b. Pour simplifier, on fait sortir les carrés parfaits : √12 = √(4 × 3) = √4 × √3 = 2√3. Carrés parfaits : 4, 9, 16, 25, 36, 49, 64, 81, 100.\n\nExercice : Simplifie √45.",
         "checklist": [
           "Exact : √45 = √(9 × 5) = 3√5."
         ],
@@ -707,7 +711,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "racines",
         "title": "Exercice — Racines carrées",
-        "prompt": "Clique sur le calcul qui vaut 5 :",
+        "prompt": "Informations données : √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b. Pour simplifier, on fait sortir les carrés parfaits : √12 = √(4 × 3) = √4 × √3 = 2√3. Carrés parfaits : 4, 9, 16, 25, 36, 49, 64, 81, 100.\n\nExercice : Clique sur le calcul qui vaut 5 :",
         "checklist": [
           "Bien vu : √(9 + 16) = √25 = 5."
         ],
@@ -717,7 +721,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "racines",
         "title": "Exercice — Racines carrées",
-        "prompt": "Deux affirmations :\nA. √49 = ±7.\nB. √49 = 7.\nQuelle phrase est vraie ? Justifie.",
+        "prompt": "Informations données : √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b. Pour simplifier, on fait sortir les carrés parfaits : √12 = √(4 × 3) = √4 × √3 = 2√3. Carrés parfaits : 4, 9, 16, 25, 36, 49, 64, 81, 100.\n\nExercice : Deux affirmations :\nA. √49 = ±7.\nB. √49 = 7.\nQuelle phrase est vraie ? Justifie.",
         "checklist": [
           "Exact : √49 = 7. Phrase B."
         ],
@@ -727,7 +731,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "racines",
         "title": "Exercice — Racines carrées",
-        "prompt": "Calcule √3 × √12.",
+        "prompt": "Informations données : √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b. Pour simplifier, on fait sortir les carrés parfaits : √12 = √(4 × 3) = √4 × √3 = 2√3. Carrés parfaits : 4, 9, 16, 25, 36, 49, 64, 81, 100.\n\nExercice : Calcule √3 × √12.",
         "checklist": [
           "Exact : √(3 × 12) = √36 = 6."
         ],
@@ -737,7 +741,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "racines",
         "title": "Exercice — Racines carrées",
-        "prompt": "√37 et √14 — Encadre chaque racine entre deux entiers consécutifs. (√37, √14, √2 ≈ 1,41).",
+        "prompt": "Informations données : √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b. Pour simplifier, on fait sortir les carrés parfaits : √12 = √(4 × 3) = √4 × √3 = 2√3. Carrés parfaits : 4, 9, 16, 25, 36, 49, 64, 81, 100.\n\nExercice : √37 et √14 — Encadre chaque racine entre deux entiers consécutifs. (√37, √14, √2 ≈ 1,41).",
         "checklist": [
           "Parfait : 36 < 37 < 49 et 9 < 14 < 16."
         ],
@@ -747,7 +751,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "racines",
         "title": "Exercices ardoise — Racines carrées",
-        "prompt": "Calcule sous forme exacte la plus simple.",
+        "prompt": "Informations données : √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b. Pour simplifier, on fait sortir les carrés parfaits : √12 = √(4 × 3) = √4 × √3 = 2√3. Carrés parfaits : 4, 9, 16, 25, 36, 49, 64, 81, 100.\n\nExercice : Calcule sous forme exacte la plus simple.",
         "checklist": [
           "(√5)² = 5 ; (3√2)² = 18 ; (−2√3)² = 12 ; −2(√11)² = −22.",
           "√5 + 7√5 = 8√5 ; √7 − 7√5 + 5√7 − 7√5 = 6√7 − 14√5.",
@@ -775,7 +779,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "developpement",
         "title": "Exercice — Développement",
-        "prompt": "Développe et réduis 3(x + 5) + 2x.",
+        "prompt": "Informations données : k(a + b) = ka + kb ; k(a − b) = ka − kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b².\n\nExercice : Développe et réduis 3(x + 5) + 2x.",
         "checklist": [
           "Exact : 3x + 15 + 2x = 5x + 15."
         ],
@@ -785,7 +789,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "developpement",
         "title": "Exercice — Développement",
-        "prompt": "Développe et réduis −3(x + 4) + 5x − 2.",
+        "prompt": "Informations données : k(a + b) = ka + kb ; k(a − b) = ka − kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b².\n\nExercice : Développe et réduis −3(x + 4) + 5x − 2.",
         "checklist": [
           "Exact : −3x − 12 + 5x − 2 = 2x − 14."
         ],
@@ -795,7 +799,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "developpement",
         "title": "Exercice — Développement",
-        "prompt": "Clique sur le développement de (x + 4)² :",
+        "prompt": "Informations données : k(a + b) = ka + kb ; k(a − b) = ka − kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b².\n\nExercice : Clique sur le développement de (x + 4)² :",
         "checklist": [
           "Bien vu : x² + 8x + 16."
         ],
@@ -805,7 +809,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "developpement",
         "title": "Exercice — Développement",
-        "prompt": "Deux affirmations :\nA. (x + 6)(x − 6) = x² − 36.\nB. (x + 6)(x − 6) = x² − 12x − 36.\nQuelle phrase est vraie ? Justifie.",
+        "prompt": "Informations données : k(a + b) = ka + kb ; k(a − b) = ka − kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b².\n\nExercice : Deux affirmations :\nA. (x + 6)(x − 6) = x² − 36.\nB. (x + 6)(x − 6) = x² − 12x − 36.\nQuelle phrase est vraie ? Justifie.",
         "checklist": [
           "Exact : a² − b² = x² − 36. Phrase A."
         ],
@@ -815,7 +819,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "developpement",
         "title": "Exercice — Développement",
-        "prompt": "Développe et réduis (2x − 1)(3x + 5).",
+        "prompt": "Informations données : k(a + b) = ka + kb ; k(a − b) = ka − kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b².\n\nExercice : Développe et réduis (2x − 1)(3x + 5).",
         "checklist": [
           "Exact : 6x² + 7x − 5."
         ],
@@ -825,7 +829,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "developpement",
         "title": "Exercice — Développement",
-        "prompt": "(3x + 4)² et (x − 5)² — Identifie chaque identité et son double produit. ((3x + 4)² : double produit, (x − 5)² : double produit, (3x + 4)² développé).",
+        "prompt": "Informations données : k(a + b) = ka + kb ; k(a − b) = ka − kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b².\n\nExercice : (3x + 4)² et (x − 5)² — Identifie chaque identité et son double produit. ((3x + 4)² : double produit, (x − 5)² : double produit, (3x + 4)² développé).",
         "checklist": [
           "Parfait : 2 × 3x × 4 = 24x et 2 × x × (−5) = −10x."
         ],
@@ -835,7 +839,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "developpement",
         "title": "Exercices ardoise — Développement",
-        "prompt": "Développe et réduis chaque expression.",
+        "prompt": "Informations données : k(a + b) = ka + kb ; k(a − b) = ka − kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b².\n\nExercice : Développe et réduis chaque expression.",
         "checklist": [
           "3(x + 5) + 2x = 5x + 15 ; 4(2x + 3) − x = 7x + 12.",
           "5(x − 2) + 3x + 4 = 8x − 6 ; 2(3x + 7) − 4x + 1 = 2x + 15.",
@@ -863,7 +867,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "factorisation",
         "title": "Exercice — Factorisation",
-        "prompt": "Factorise 2x² − 6x.",
+        "prompt": "Informations données : on cherche d'abord un facteur commun : ka + kb = k(a + b). a² + 2ab + b² = (a + b)². a² − 2ab + b² = (a − b)². a² − b² = (a + b)(a − b).\n\nExercice : Factorise 2x² − 6x.",
         "checklist": [
           "Exact : 2x² − 6x = 2x(x − 3)."
         ],
@@ -873,7 +877,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "factorisation",
         "title": "Exercice — Factorisation",
-        "prompt": "Factorise 4x² − 20x.",
+        "prompt": "Informations données : on cherche d'abord un facteur commun : ka + kb = k(a + b). a² + 2ab + b² = (a + b)². a² − 2ab + b² = (a − b)². a² − b² = (a + b)(a − b).\n\nExercice : Factorise 4x² − 20x.",
         "checklist": [
           "Exact : 4x(x − 5)."
         ],
@@ -883,7 +887,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "factorisation",
         "title": "Exercice — Factorisation",
-        "prompt": "Clique sur le facteur commun de (x + 3)(x − 6) + 4x(x + 3) :",
+        "prompt": "Informations données : on cherche d'abord un facteur commun : ka + kb = k(a + b). a² + 2ab + b² = (a + b)². a² − 2ab + b² = (a − b)². a² − b² = (a + b)(a − b).\n\nExercice : Clique sur le facteur commun de (x + 3)(x − 6) + 4x(x + 3) :",
         "checklist": [
           "Bien vu : le facteur commun est (x + 3)."
         ],
@@ -893,7 +897,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "factorisation",
         "title": "Exercice — Factorisation",
-        "prompt": "Deux affirmations :\nA. 25x² − 49 = (5x − 7)(5x + 7).\nB. 25x² − 49 = (5x − 7)².\nQuelle phrase est vraie ? Justifie.",
+        "prompt": "Informations données : on cherche d'abord un facteur commun : ka + kb = k(a + b). a² + 2ab + b² = (a + b)². a² − 2ab + b² = (a − b)². a² − b² = (a + b)(a − b).\n\nExercice : Deux affirmations :\nA. 25x² − 49 = (5x − 7)(5x + 7).\nB. 25x² − 49 = (5x − 7)².\nQuelle phrase est vraie ? Justifie.",
         "checklist": [
           "Exact : (5x)² − 7² = (5x − 7)(5x + 7). Phrase A."
         ],
@@ -903,7 +907,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "factorisation",
         "title": "Exercice — Factorisation",
-        "prompt": "Factorise (x + 3)(x − 6) + 4x(x + 3).",
+        "prompt": "Informations données : on cherche d'abord un facteur commun : ka + kb = k(a + b). a² + 2ab + b² = (a + b)². a² − 2ab + b² = (a − b)². a² − b² = (a + b)(a − b).\n\nExercice : Factorise (x + 3)(x − 6) + 4x(x + 3).",
         "checklist": [
           "Exact : (x + 3)(5x − 6)."
         ],
@@ -913,7 +917,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "factorisation",
         "title": "Exercice — Factorisation",
-        "prompt": "3x² + 6x ; (3x − 2)² − (3x − 2)(x + 5) — Choisis le bon facteur et le bon résultat. (3x² + 6x : facteur, seconde expression : facteur, seconde expression factorisée).",
+        "prompt": "Informations données : on cherche d'abord un facteur commun : ka + kb = k(a + b). a² + 2ab + b² = (a + b)². a² − 2ab + b² = (a − b)². a² − b² = (a + b)(a − b).\n\nExercice : 3x² + 6x ; (3x − 2)² − (3x − 2)(x + 5) — Choisis le bon facteur et le bon résultat. (3x² + 6x : facteur, seconde expression : facteur, seconde expression factorisée).",
         "checklist": [
           "Parfait : 3x(x + 2) et (3x − 2)(2x − 7)."
         ],
@@ -923,7 +927,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "factorisation",
         "title": "Exercices ardoise — Factorisation",
-        "prompt": "Factorise et réduis chaque expression.",
+        "prompt": "Informations données : on cherche d'abord un facteur commun : ka + kb = k(a + b). a² + 2ab + b² = (a + b)². a² − 2ab + b² = (a − b)². a² − b² = (a + b)(a − b).\n\nExercice : Factorise et réduis chaque expression.",
         "checklist": [
           "2x² − 6x = 2x(x − 3) ; 3x² + 6x = 3x(x + 2) ; 5x² + 15x = 5x(x + 3).",
           "(x + 3)(x − 6) + 4x(x + 3) = (x + 3)(5x − 6).",
@@ -951,7 +955,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "equations",
         "title": "Exercice — Équations et inéquations",
-        "prompt": "Résous 3x + 4 = 19.",
+        "prompt": "Informations données : pour résoudre, on fait la même opération des deux côtés pour isoler l'inconnue. Pour une inéquation, multiplier ou diviser par un nombre négatif change le sens de l'inégalité.\n\nExercice : Résous 3x + 4 = 19.",
         "checklist": [
           "Exact : 3x = 15, donc x = 5."
         ],
@@ -961,7 +965,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "equations",
         "title": "Exercice — Équations et inéquations",
-        "prompt": "Résous 2x + 3 = 5x − 6.",
+        "prompt": "Informations données : pour résoudre, on fait la même opération des deux côtés pour isoler l'inconnue. Pour une inéquation, multiplier ou diviser par un nombre négatif change le sens de l'inégalité.\n\nExercice : Résous 2x + 3 = 5x − 6.",
         "checklist": [
           "Exact : −3x = −9, donc x = 3."
         ],
@@ -971,7 +975,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "equations",
         "title": "Exercice — Équations et inéquations",
-        "prompt": "Clique sur la solution de x + 4 = 8 − x :",
+        "prompt": "Informations données : pour résoudre, on fait la même opération des deux côtés pour isoler l'inconnue. Pour une inéquation, multiplier ou diviser par un nombre négatif change le sens de l'inégalité.\n\nExercice : Clique sur la solution de x + 4 = 8 − x :",
         "checklist": [
           "Bien vu : 2x = 4, donc x = 2."
         ],
@@ -981,7 +985,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "equations",
         "title": "Exercice — Équations et inéquations",
-        "prompt": "Deux affirmations :\nA. Les solutions sont x < 2.\nB. Les solutions sont x > 2.\nQuelle phrase est vraie ? Justifie.",
+        "prompt": "Informations données : pour résoudre, on fait la même opération des deux côtés pour isoler l'inconnue. Pour une inéquation, multiplier ou diviser par un nombre négatif change le sens de l'inégalité.\n\nExercice : Deux affirmations :\nA. Les solutions sont x < 2.\nB. Les solutions sont x > 2.\nQuelle phrase est vraie ? Justifie.",
         "checklist": [
           "Exact : x < 2. Phrase A."
         ],
@@ -991,7 +995,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "equations",
         "title": "Exercice — Équations et inéquations",
-        "prompt": "Résous −x + 4 ≥ 2x − 1.",
+        "prompt": "Informations données : pour résoudre, on fait la même opération des deux côtés pour isoler l'inconnue. Pour une inéquation, multiplier ou diviser par un nombre négatif change le sens de l'inégalité.\n\nExercice : Résous −x + 4 ≥ 2x − 1.",
         "checklist": [
           "Exact : x ≤ 5/3, sens inversé."
         ],
@@ -1001,7 +1005,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "equations",
         "title": "Exercice — Équations et inéquations",
-        "prompt": "2x + 4 < 7 − x ; 5 ≤ 3x − 7 — Donne l’ensemble des solutions. (2x + 4 < 7 − x, 5 ≤ 3x − 7, test x = 0 dans la première).",
+        "prompt": "Informations données : pour résoudre, on fait la même opération des deux côtés pour isoler l'inconnue. Pour une inéquation, multiplier ou diviser par un nombre négatif change le sens de l'inégalité.\n\nExercice : 2x + 4 < 7 − x ; 5 ≤ 3x − 7 — Donne l’ensemble des solutions. (2x + 4 < 7 − x, 5 ≤ 3x − 7, test x = 0 dans la première).",
         "checklist": [
           "Parfait : x < 1, x ≥ 4, et 0 vérifie la première."
         ],
@@ -1011,7 +1015,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "equations",
         "title": "Exercices ardoise — Équations et inéquations",
-        "prompt": "Résous chaque équation ou inéquation.",
+        "prompt": "Informations données : pour résoudre, on fait la même opération des deux côtés pour isoler l'inconnue. Pour une inéquation, multiplier ou diviser par un nombre négatif change le sens de l'inégalité.\n\nExercice : Résous chaque équation ou inéquation.",
         "checklist": [
           "x + 4 = 8 − x donne 2x = 4, donc x = 2.",
           "5 + 4x = 3x − 7 donne x = −12 ; −x + 4 = 3x − 6 donne x = 5/2.",
@@ -1039,7 +1043,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "produit_nul",
         "title": "Exercice — Équation produit nul",
-        "prompt": "Résous (x − 4)(−2x + 7) = 0.",
+        "prompt": "Informations données : un produit est nul si et seulement si l'un de ses facteurs est nul. A × B = 0 équivaut à A = 0 ou B = 0. On résout ensuite chaque équation séparément.\n\nExercice : Résous (x − 4)(−2x + 7) = 0.",
         "checklist": [
           "Exact : x = 4 ou −2x = −7, donc x = 7/2."
         ],
@@ -1049,7 +1053,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "produit_nul",
         "title": "Exercice — Équation produit nul",
-        "prompt": "Résous 4x² − 8x = 0.",
+        "prompt": "Informations données : un produit est nul si et seulement si l'un de ses facteurs est nul. A × B = 0 équivaut à A = 0 ou B = 0. On résout ensuite chaque équation séparément.\n\nExercice : Résous 4x² − 8x = 0.",
         "checklist": [
           "Exact : 4x(x − 2) = 0, donc x = 0 ou x = 2."
         ],
@@ -1059,7 +1063,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "produit_nul",
         "title": "Exercice — Équation produit nul",
-        "prompt": "Clique sur les solutions de 3x(x − 4) = 0 :",
+        "prompt": "Informations données : un produit est nul si et seulement si l'un de ses facteurs est nul. A × B = 0 équivaut à A = 0 ou B = 0. On résout ensuite chaque équation séparément.\n\nExercice : Clique sur les solutions de 3x(x − 4) = 0 :",
         "checklist": [
           "Bien vu : x = 0 ou x = 4."
         ],
@@ -1069,7 +1073,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "produit_nul",
         "title": "Exercice — Équation produit nul",
-        "prompt": "Deux affirmations :\nA. x² − 7x = 0 donne x = 7 seulement.\nB. x² − 7x = 0 donne x = 0 ou x = 7.\nQuelle phrase est vraie ? Justifie.",
+        "prompt": "Informations données : un produit est nul si et seulement si l'un de ses facteurs est nul. A × B = 0 équivaut à A = 0 ou B = 0. On résout ensuite chaque équation séparément.\n\nExercice : Deux affirmations :\nA. x² − 7x = 0 donne x = 7 seulement.\nB. x² − 7x = 0 donne x = 0 ou x = 7.\nQuelle phrase est vraie ? Justifie.",
         "checklist": [
           "Exact : x(x − 7) = 0, donc 0 ou 7. Phrase B."
         ],
@@ -1079,7 +1083,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "produit_nul",
         "title": "Exercice — Équation produit nul",
-        "prompt": "Résous 9x² − 25 = 0.",
+        "prompt": "Informations données : un produit est nul si et seulement si l'un de ses facteurs est nul. A × B = 0 équivaut à A = 0 ou B = 0. On résout ensuite chaque équation séparément.\n\nExercice : Résous 9x² − 25 = 0.",
         "checklist": [
           "Exact : (3x − 5)(3x + 5) = 0, donc x = 5/3 ou −5/3."
         ],
@@ -1089,7 +1093,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "produit_nul",
         "title": "Exercice — Équation produit nul",
-        "prompt": "(4x − 8)(x + 3) = 0 ; (3x + 1)² = 16 — Donne les solutions. (premier facteur nul, second facteur nul, (3x + 1)² = 16).",
+        "prompt": "Informations données : un produit est nul si et seulement si l'un de ses facteurs est nul. A × B = 0 équivaut à A = 0 ou B = 0. On résout ensuite chaque équation séparément.\n\nExercice : (4x − 8)(x + 3) = 0 ; (3x + 1)² = 16 — Donne les solutions. (premier facteur nul, second facteur nul, (3x + 1)² = 16).",
         "checklist": [
           "Parfait : 2 et −3 pour la première ; 1 et −5/3 pour la seconde."
         ],
@@ -1099,7 +1103,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "produit_nul",
         "title": "Exercices ardoise — Produit nul et bilan",
-        "prompt": "Résous chaque équation, toutes les solutions.",
+        "prompt": "Informations données : un produit est nul si et seulement si l'un de ses facteurs est nul. A × B = 0 équivaut à A = 0 ou B = 0. On résout ensuite chaque équation séparément.\n\nExercice : Résous chaque équation, toutes les solutions.",
         "checklist": [
           "(4x − 8)(x + 3) = 0 donne x = 2 ou x = −3.",
           "(x − 6)(2x + 7) = 0 donne x = 6 ou x = −7/2 ; 3x(x − 4) = 0 donne x = 0 ou x = 4.",
@@ -1127,7 +1131,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_litteral",
         "title": "Exercice — Bilan calcul littéral",
-        "prompt": "Une famille de 2 adultes et 5 enfants va au cinéma. Prix adulte a, prix enfant e. Prix total ?",
+        "prompt": "Informations données : k(a + b) = ka + kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b². Factoriser : chercher un facteur commun, puis les identités ci-dessus à l'envers.\n\nExercice : Une famille de 2 adultes et 5 enfants va au cinéma. Prix adulte a, prix enfant e. Prix total ?",
         "checklist": [
           "Exact : 2a + 5e."
         ],
@@ -1137,7 +1141,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_litteral",
         "title": "Exercice — Bilan calcul littéral",
-        "prompt": "Développe et réduis (x − 5)² − (x + 1)(3x − 2).",
+        "prompt": "Informations données : k(a + b) = ka + kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b². Factoriser : chercher un facteur commun, puis les identités ci-dessus à l'envers.\n\nExercice : Développe et réduis (x − 5)² − (x + 1)(3x − 2).",
         "checklist": [
           "Exact : x² − 10x + 25 − (3x² + x − 2) = −2x² − 11x + 27."
         ],
@@ -1147,7 +1151,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_litteral",
         "title": "Exercice — Bilan calcul littéral",
-        "prompt": "Clique sur la factorisation de 4(x + 5) + (x + 5)(3x − 2) :",
+        "prompt": "Informations données : k(a + b) = ka + kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b². Factoriser : chercher un facteur commun, puis les identités ci-dessus à l'envers.\n\nExercice : Clique sur la factorisation de 4(x + 5) + (x + 5)(3x − 2) :",
         "checklist": [
           "Bien vu : (x + 5)[4 + 3x − 2] = (x + 5)(3x + 2)."
         ],
@@ -1157,7 +1161,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_litteral",
         "title": "Exercice — Bilan calcul littéral",
-        "prompt": "Deux affirmations :\nA. (3x + 4)² = 9x² + 16.\nB. (3x + 4)² = 9x² + 24x + 16.\nQuelle phrase est vraie ? Justifie.",
+        "prompt": "Informations données : k(a + b) = ka + kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b². Factoriser : chercher un facteur commun, puis les identités ci-dessus à l'envers.\n\nExercice : Deux affirmations :\nA. (3x + 4)² = 9x² + 16.\nB. (3x + 4)² = 9x² + 24x + 16.\nQuelle phrase est vraie ? Justifie.",
         "checklist": [
           "Exact : 9x² + 24x + 16. Phrase B."
         ],
@@ -1167,7 +1171,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_litteral",
         "title": "Exercice — Bilan calcul littéral",
-        "prompt": "Factorise (x − 3)² − 36.",
+        "prompt": "Informations données : k(a + b) = ka + kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b². Factoriser : chercher un facteur commun, puis les identités ci-dessus à l'envers.\n\nExercice : Factorise (x − 3)² − 36.",
         "checklist": [
           "Exact : [(x − 3) − 6][(x − 3) + 6] = (x − 9)(x + 3)."
         ],
@@ -1177,7 +1181,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_litteral",
         "title": "Exercice — Bilan calcul littéral",
-        "prompt": "(2x − 1)(3x + 5) ; (x + 5)(3x + 2) — Choisis le bon développement ou la bonne lecture. (développement du premier, valeur du second pour x = 0, nature du second).",
+        "prompt": "Informations données : k(a + b) = ka + kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b². Factoriser : chercher un facteur commun, puis les identités ci-dessus à l'envers.\n\nExercice : (2x − 1)(3x + 5) ; (x + 5)(3x + 2) — Choisis le bon développement ou la bonne lecture. (développement du premier, valeur du second pour x = 0, nature du second).",
         "checklist": [
           "Parfait : 6x² + 7x − 5 ; pour x = 0, 5 × 2 = 10 ; c’est un produit."
         ],
@@ -1187,7 +1191,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_litteral",
         "title": "Exercices ardoise — Bilan littéral",
-        "prompt": "Fais chaque calcul comme en évaluation.",
+        "prompt": "Informations données : k(a + b) = ka + kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b². Factoriser : chercher un facteur commun, puis les identités ci-dessus à l'envers.\n\nExercice : Fais chaque calcul comme en évaluation.",
         "checklist": [
           "Prix de 2 adultes et 5 enfants : 2a + 5e.",
           "(2x − 1)(3x + 5) = 6x² + 10x − 3x − 5 = 6x² + 7x − 5.",
@@ -1215,7 +1219,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_nombres",
         "title": "Exercice — Bilan nombres et racines",
-        "prompt": "Quel est le plus petit ensemble de √81 ?",
+        "prompt": "Informations données : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b, on fait sortir les carrés parfaits.\n\nExercice : Quel est le plus petit ensemble de √81 ?",
         "checklist": [
           "Exact : √81 = 9 ∈ ℕ."
         ],
@@ -1225,7 +1229,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_racines",
         "title": "Exercice — Bilan nombres et racines",
-        "prompt": "Calcule (−3√2)².",
+        "prompt": "Informations données : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b, on fait sortir les carrés parfaits.\n\nExercice : Calcule (−3√2)².",
         "checklist": [
           "Exact : 9 × 2 = 18."
         ],
@@ -1235,7 +1239,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_nombres",
         "title": "Exercice — Bilan nombres et racines",
-        "prompt": "Clique sur le nombre dont le plus petit ensemble est ℚ :",
+        "prompt": "Informations données : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b, on fait sortir les carrés parfaits.\n\nExercice : Clique sur le nombre dont le plus petit ensemble est ℚ :",
         "checklist": [
           "Bien vu : 1/3 ∈ ℚ mais ∉ 𝔻."
         ],
@@ -1245,7 +1249,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_racines",
         "title": "Exercice — Bilan nombres et racines",
-        "prompt": "Deux affirmations :\nA. √(16 + 9) = √16 + √9 = 7.\nB. √(16 + 9) = √25 = 5.\nQuelle phrase est vraie ? Justifie.",
+        "prompt": "Informations données : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b, on fait sortir les carrés parfaits.\n\nExercice : Deux affirmations :\nA. √(16 + 9) = √16 + √9 = 7.\nB. √(16 + 9) = √25 = 5.\nQuelle phrase est vraie ? Justifie.",
         "checklist": [
           "Exact : √25 = 5. Phrase B."
         ],
@@ -1255,7 +1259,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_racines",
         "title": "Exercice — Bilan nombres et racines",
-        "prompt": "Encadre √37 entre deux entiers consécutifs.",
+        "prompt": "Informations données : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b, on fait sortir les carrés parfaits.\n\nExercice : Encadre √37 entre deux entiers consécutifs.",
         "checklist": [
           "Exact : 6 < √37 < 7."
         ],
@@ -1265,7 +1269,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_nombres",
         "title": "Exercice — Bilan nombres et racines",
-        "prompt": "−7 ; 3/4 ; √7 — Donne le plus petit ensemble de chaque nombre. (−7, 3/4, √7).",
+        "prompt": "Informations données : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b, on fait sortir les carrés parfaits.\n\nExercice : −7 ; 3/4 ; √7 — Donne le plus petit ensemble de chaque nombre. (−7, 3/4, √7).",
         "checklist": [
           "Parfait : ℤ, 𝔻, ℝ."
         ],
@@ -1275,7 +1279,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_racines",
         "title": "Exercices ardoise — Nombres et racines",
-        "prompt": "Classe et calcule sous forme exacte.",
+        "prompt": "Informations données : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b, on fait sortir les carrés parfaits.\n\nExercice : Classe et calcule sous forme exacte.",
         "checklist": [
           "−7 ∈ ℤ ; 3/4 = 0,75 ∈ 𝔻 ; 1/3 ∈ ℚ ; √81 = 9 ∈ ℕ ; √7 ∈ ℝ.",
           "(−3√2)² = 18 ; √3 × √12 = √36 = 6 ; 2√3 − 5√3 = −3√3.",
@@ -1303,7 +1307,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_numeration",
         "title": "Exercice — Bilan numération",
-        "prompt": "Écris 99 en chiffres romains.",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 4 ; IX = 9 ; XL = 40 ; XC = 90 ; CD = 400 ; CM = 900.\nOn ne répète jamais un symbole plus de trois fois.\n\nExercice : Écris 99 en chiffres romains.",
         "checklist": [
           "Exact : XC = 90, IX = 9, donc XCIX."
         ],
@@ -1313,7 +1317,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_numeration",
         "title": "Exercice — Bilan numération",
-        "prompt": "Que vaut MMXXIII ?",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 4 ; IX = 9 ; XL = 40 ; XC = 90 ; CD = 400 ; CM = 900.\nOn ne répète jamais un symbole plus de trois fois.\n\nExercice : Que vaut MMXXIII ?",
         "checklist": [
           "Exact : 2 023."
         ],
@@ -1323,7 +1327,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_numeration",
         "title": "Exercice — Bilan numération",
-        "prompt": "Clique sur la décomposition de 3 708,42 :",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 4 ; IX = 9 ; XL = 40 ; XC = 90 ; CD = 400 ; CM = 900.\nOn ne répète jamais un symbole plus de trois fois.\n\nExercice : Clique sur la décomposition de 3 708,42 :",
         "checklist": [
           "Bien vu : 3 milliers, 7 centaines, 8 unités, 4 dixièmes, 2 centièmes."
         ],
@@ -1333,7 +1337,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_numeration",
         "title": "Exercice — Bilan numération",
-        "prompt": "Deux affirmations :\nA. Dans 305,8, le nombre de dixièmes est 8.\nB. Dans 305,8, le nombre de dixièmes est 3 058.\nQuelle phrase est vraie ? Justifie.",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 4 ; IX = 9 ; XL = 40 ; XC = 90 ; CD = 400 ; CM = 900.\nOn ne répète jamais un symbole plus de trois fois.\n\nExercice : Deux affirmations :\nA. Dans 305,8, le nombre de dixièmes est 8.\nB. Dans 305,8, le nombre de dixièmes est 3 058.\nQuelle phrase est vraie ? Justifie.",
         "checklist": [
           "Exact : 3 058 dixièmes. Phrase B."
         ],
@@ -1343,7 +1347,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_numeration",
         "title": "Exercice — Bilan numération",
-        "prompt": "Dans 47 005,008, quel est le chiffre des dixièmes ?",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 4 ; IX = 9 ; XL = 40 ; XC = 90 ; CD = 400 ; CM = 900.\nOn ne répète jamais un symbole plus de trois fois.\n\nExercice : Dans 47 005,008, quel est le chiffre des dixièmes ?",
         "checklist": [
           "Exact : 47 005,008 a 0 dixième, 0 centième, 8 millièmes."
         ],
@@ -1353,7 +1357,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_numeration",
         "title": "Exercice — Bilan numération",
-        "prompt": "Égyptien, romain, décimal, maya — Caractérise chaque système. (égyptien, décimal, maya).",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 4 ; IX = 9 ; XL = 40 ; XC = 90 ; CD = 400 ; CM = 900.\nOn ne répète jamais un symbole plus de trois fois.\n\nExercice : Égyptien, romain, décimal, maya — Caractérise chaque système. (égyptien, décimal, maya).",
         "checklist": [
           "Parfait : égyptien additif, décimal positionnel base 10, maya positionnel base 20."
         ],
@@ -1363,7 +1367,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_numeration",
         "title": "Exercices ardoise — Numération",
-        "prompt": "Convertis et décompose.",
+        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 4 ; IX = 9 ; XL = 40 ; XC = 90 ; CD = 400 ; CM = 900.\nOn ne répète jamais un symbole plus de trois fois.\n\nExercice : Convertis et décompose.",
         "checklist": [
           "4 = IV ; 19 = XIX ; 47 = XLVII ; 99 = XCIX ; 3 999 = MMMCMXCIX.",
           "XIV = 14 ; CDXLIV = 444 ; MMXXIII = 2 023 ; MCMXCIX = 1 999.",
@@ -1391,7 +1395,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_equations",
         "title": "Exercice — Bilan équations",
-        "prompt": "Résous 5 + 4x = 3x − 7.",
+        "prompt": "Informations données : on isole l'inconnue en faisant la même opération des deux côtés. Inéquation : multiplier ou diviser par un négatif change le sens. Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : Résous 5 + 4x = 3x − 7.",
         "checklist": [
           "Exact : x = −12."
         ],
@@ -1401,7 +1405,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_equations",
         "title": "Exercice — Bilan équations",
-        "prompt": "Résous (x − 6)(2x + 7) = 0.",
+        "prompt": "Informations données : on isole l'inconnue en faisant la même opération des deux côtés. Inéquation : multiplier ou diviser par un négatif change le sens. Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : Résous (x − 6)(2x + 7) = 0.",
         "checklist": [
           "Exact : x = 6 ou x = −7/2."
         ],
@@ -1411,7 +1415,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_equations",
         "title": "Exercice — Bilan équations",
-        "prompt": "Clique sur les solutions de 4x² − 36 = 0 :",
+        "prompt": "Informations données : on isole l'inconnue en faisant la même opération des deux côtés. Inéquation : multiplier ou diviser par un négatif change le sens. Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : Clique sur les solutions de 4x² − 36 = 0 :",
         "checklist": [
           "Bien vu : x = 3 ou x = −3."
         ],
@@ -1421,7 +1425,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_equations",
         "title": "Exercice — Bilan équations",
-        "prompt": "Deux affirmations :\nA. −3x ≥ −5 donne x ≥ 5/3.\nB. −3x ≥ −5 donne x ≤ 5/3.\nQuelle phrase est vraie ? Justifie.",
+        "prompt": "Informations données : on isole l'inconnue en faisant la même opération des deux côtés. Inéquation : multiplier ou diviser par un négatif change le sens. Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : Deux affirmations :\nA. −3x ≥ −5 donne x ≥ 5/3.\nB. −3x ≥ −5 donne x ≤ 5/3.\nQuelle phrase est vraie ? Justifie.",
         "checklist": [
           "Exact : sens inversé, x ≤ 5/3. Phrase B."
         ],
@@ -1431,7 +1435,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_equations",
         "title": "Exercice — Bilan équations",
-        "prompt": "Résous x² − 8x + 9 = 9.",
+        "prompt": "Informations données : on isole l'inconnue en faisant la même opération des deux côtés. Inéquation : multiplier ou diviser par un négatif change le sens. Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : Résous x² − 8x + 9 = 9.",
         "checklist": [
           "Exact : x² − 8x = x(x − 8) = 0, donc 0 ou 8."
         ],
@@ -1441,7 +1445,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_equations",
         "title": "Exercice — Bilan équations",
-        "prompt": "2x + 4 < 7 − x ; 9x² − 20 = 5 — Donne les solutions. (inéquation, 9x² − 20 = 5 devient, solutions de la seconde).",
+        "prompt": "Informations données : on isole l'inconnue en faisant la même opération des deux côtés. Inéquation : multiplier ou diviser par un négatif change le sens. Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : 2x + 4 < 7 − x ; 9x² − 20 = 5 — Donne les solutions. (inéquation, 9x² − 20 = 5 devient, solutions de la seconde).",
         "checklist": [
           "Parfait : x < 1 ; 9x² = 25, donc x = 5/3 ou −5/3."
         ],
@@ -1451,7 +1455,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_equations",
         "title": "Exercices ardoise — Équations bilan",
-        "prompt": "Résous chaque équation ou inéquation.",
+        "prompt": "Informations données : on isole l'inconnue en faisant la même opération des deux côtés. Inéquation : multiplier ou diviser par un négatif change le sens. Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : Résous chaque équation ou inéquation.",
         "checklist": [
           "x + 4 = 8 − x donne x = 2 ; 5 + 4x = 3x − 7 donne x = −12.",
           "2x + 4 < 7 − x donne x < 1 ; −x + 4 ≥ 2x − 1 donne x ≤ 5/3.",
@@ -1479,7 +1483,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_methode",
         "title": "Exercice — Bilan complet",
-        "prompt": "Développe et réduis (3x − 4)(x + 2) + 2(2x − 5).",
+        "prompt": "Informations données : I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1 000, soustraction quand un petit symbole précède un grand. ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b² ; (a + b)(a − b) = a² − b². Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : Développe et réduis (3x − 4)(x + 2) + 2(2x − 5).",
         "checklist": [
           "Exact : 3x² + 2x − 8 + 4x − 10 = 3x² + 6x − 18."
         ],
@@ -1489,7 +1493,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_methode",
         "title": "Exercice — Bilan complet",
-        "prompt": "Simplifie √27 puis calcule √27 ÷ √3.",
+        "prompt": "Informations données : I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1 000, soustraction quand un petit symbole précède un grand. ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b² ; (a + b)(a − b) = a² − b². Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : Simplifie √27 puis calcule √27 ÷ √3.",
         "checklist": [
           "Exact : 3√3 ÷ √3 = 3."
         ],
@@ -1499,7 +1503,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_methode",
         "title": "Exercice — Bilan complet",
-        "prompt": "Clique sur le contrôle correct de (x + 5)(3x + 2) pour x = 0 :",
+        "prompt": "Informations données : I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1 000, soustraction quand un petit symbole précède un grand. ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b² ; (a + b)(a − b) = a² − b². Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : Clique sur le contrôle correct de (x + 5)(3x + 2) pour x = 0 :",
         "checklist": [
           "Bien vu : 5 × 2 = 10."
         ],
@@ -1509,7 +1513,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_methode",
         "title": "Exercice — Bilan complet",
-        "prompt": "Deux affirmations :\nA. 1/3 + 5/12 + 1/6 = 11/12.\nB. 1/3 + 5/12 + 1/6 = 7/12.\nQuelle phrase est vraie ? Justifie.",
+        "prompt": "Informations données : I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1 000, soustraction quand un petit symbole précède un grand. ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b² ; (a + b)(a − b) = a² − b². Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : Deux affirmations :\nA. 1/3 + 5/12 + 1/6 = 11/12.\nB. 1/3 + 5/12 + 1/6 = 7/12.\nQuelle phrase est vraie ? Justifie.",
         "checklist": [
           "Exact : 4/12 + 5/12 + 2/12 = 11/12. Phrase A."
         ],
@@ -1519,7 +1523,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_methode",
         "title": "Exercice — Bilan complet",
-        "prompt": "Résous (2x + 10)(2x − 6) = 0.",
+        "prompt": "Informations données : I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1 000, soustraction quand un petit symbole précède un grand. ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b² ; (a + b)(a − b) = a² − b². Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : Résous (2x + 10)(2x − 6) = 0.",
         "checklist": [
           "Exact : 2x = −10 ou 2x = 6, donc x = −5 ou x = 3."
         ],
@@ -1529,7 +1533,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_methode",
         "title": "Exercice — Bilan complet",
-        "prompt": "√81 ; 1/3 ; (x + 4)² — Choisis la bonne réponse pour chaque cas. (√81, plus petit ensemble, 1/3, plus petit ensemble, (x + 4)² développé).",
+        "prompt": "Informations données : I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1 000, soustraction quand un petit symbole précède un grand. ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b² ; (a + b)(a − b) = a² − b². Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : √81 ; 1/3 ; (x + 4)² — Choisis la bonne réponse pour chaque cas. (√81, plus petit ensemble, 1/3, plus petit ensemble, (x + 4)² développé).",
         "checklist": [
           "Parfait : ℕ, ℚ, x² + 8x + 16."
         ],
@@ -1539,7 +1543,7 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_methode",
         "title": "Exercices ardoise — Bilan complet",
-        "prompt": "Enchaîne les cinq calculs sans regarder la correction.",
+        "prompt": "Informations données : I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1 000, soustraction quand un petit symbole précède un grand. ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b² ; (a + b)(a − b) = a² − b². Produit nul : A × B = 0 équivaut à A = 0 ou B = 0.\n\nExercice : Enchaîne les cinq calculs sans regarder la correction.",
         "checklist": [
           "(3x − 4)(x + 2) + 2(2x − 5) = 3x² + 6x − 18.",
           "(x + 3)(x − 6) + 4x(x + 3) = (x + 3)(5x − 6).",
