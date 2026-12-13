@@ -95,6 +95,10 @@ import {
 // Exercices repris des documents de cours et d’évaluation du semestre 1,
 // adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
 // ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -425,120 +429,12 @@ const CLASSIC_PITFALLS_MEMO = [
 const STEPS_DATA = [
   {
     "id": 1,
-    "title": "Numération",
-    "subtitle": "Romain, décimal, rangs et décompositions",
-    "cards": [
-      {
-        "type": "memo",
-        "tag": "Mémo — Étape 1",
-        "title": "Méthode numération",
-        "body": "• ROMAIN : découper en milliers, centaines, dizaines, unités. IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900.\n• DÉCIMAL : la position donne la valeur. 10 unités d’un rang = 1 unité du rang supérieur.\n• CHIFFRE d’un rang : entre 0 et 9. NOMBRE d’unités d’un rang : peut être grand.\n• Décomposer : 3 708,42 = 3 000 + 700 + 8 + 4/10 + 2/100.\n\nInformations données : I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1 000. Un symbole plus petit placé avant un plus grand se soustrait : IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900.",
-        "tip": "Décompose d’abord, calcule ensuite."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "numeration",
-        "title": "Exercice 1 — Numération",
-        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 4 ; IX = 9 ; XL = 40 ; XC = 90 ; CD = 400 ; CM = 900.\nOn ne répète jamais un symbole plus de trois fois.\n\nExercice : Écrire en chiffres romains :\n4\n19\n47\n99\n2 024\n3 999",
-        "checklist": [
-          "4 = IV ; 19 = XIX ; 47 = XLVII ; 99 = XCIX ; 2 024 = MMXXIV ; 3 999 = MMMCMXCIX."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "numeration",
-        "title": "Exercice 2 — Numération",
-        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 4 ; IX = 9 ; XL = 40 ; XC = 90 ; CD = 400 ; CM = 900.\nOn ne répète jamais un symbole plus de trois fois.\n\nExercice : Lire les nombres suivants, c'est-à-dire les écrire en chiffres arabes :\nXIV\nLIX\nCDXLIV\nMMXXIII\nMCMXCIX",
-        "checklist": [
-          "XIV = 14 ; LIX = 59 ; CDXLIV = 444 ; MMXXIII = 2 023 ; MCMXCIX = 1 999."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "numeration",
-        "title": "Exercice 3 — Numération",
-        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 4 ; IX = 9 ; XL = 40 ; XC = 90 ; CD = 400 ; CM = 900.\nOn ne répète jamais un symbole plus de trois fois.\n\nExercice : Additionner en romain :\nXVII + XXIII = ?\nXL + IX = ?\nCD + LX = ?",
-        "checklist": [
-          "XVII + XXIII = 17 + 23 = 40 = XL ; XL + IX = 40 + 9 = 49 = XLIX ; CD + LX = 400 + 60 = 460 = CDLX."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "numeration",
-        "title": "Exercice 4 — Numération",
-        "prompt": "Système de numération romain, informations données :\nI = 1 ; V = 5 ; X = 10 ; L = 50 ; C = 100 ; D = 500 ; M = 1 000.\nFonctionnement : on additionne les symboles de gauche à droite, du plus grand au plus petit. Un symbole plus petit placé juste avant un plus grand se soustrait : IV = 4 ; IX = 9 ; XL = 40 ; XC = 90 ; CD = 400 ; CM = 900.\nOn ne répète jamais un symbole plus de trois fois.\n\nExercice : Soustraction en romain :\nL − XIV = ?\nC − XLIX = ?",
-        "checklist": [
-          "L − XIV = 50 − 14 = 36 = XXXVI ; C − XLIX = 100 − 49 = 51 = LI."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      }
-    ]
-  },
-  {
-    "id": 2,
-    "title": "Épistémologie : histoire de la numération",
-    "subtitle": "Additif, positionnel, bases",
-    "cards": [
-      {
-        "type": "memo",
-        "tag": "Mémo — Étape 2",
-        "title": "Épistémologie : histoire de la numération",
-        "body": "L'essentiel : les systèmes de numération se distinguent par leur fonctionnement, additif ou positionnel.\n• Système ADDITIF : on additionne la valeur de chaque symbole. Exemple : le système égyptien, groupements par 10.\n• Système ROMAIN : amélioration de l'égyptien, avec la notation soustractive, IV = 4.\n• Système MAYA : base 20, positionnel.\n• Système SINO-JAPONAIS : mixte, multiplicatif et additif, positionnel.\n• Système INDO-ARABE, le nôtre : base 10, notation positionnelle, dix chiffres de 0 à 9, avec le zéro.\n• Positionnel veut dire : la valeur d'un chiffre dépend de sa place. Dans 305, le 3 vaut 300.\n• Dates du cours : premiers nombres écrits vers −3 400 en Mésopotamie ; numérotation romaine vers −500 ; nombres négatifs vers −150 en Chine ; nombres décimaux en 1 585.\nÀ retenir : additif on additionne les symboles, positionnel la place donne la valeur.",
-        "tip": "Additif : on additionne. Positionnel : la place compte."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "numeration",
-        "title": "Exercice 1 — Épistémologie",
-        "prompt": "Comment peut-on décrire le fonctionnement du système de numération égyptien ? Utiliser le vocabulaire vu en cours.",
-        "checklist": [
-          "Le système égyptien est purement additif : on additionne la valeur de chaque hiéroglyphe, avec des groupements par 10. Il n'est pas positionnel, la place des symboles ne change pas leur valeur."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "numeration",
-        "title": "Exercice 2 — Épistémologie",
-        "prompt": "En Mésopotamie, le système de numération cunéiforme est un système en base 60 composé de 2 principaux symboles, 1 et 10. Exemples : 121 = 2 × 60 + 1 × 1 ; 602 = 10 × 60 + 2 × 1.\n1. De quel système de numération étudié en cours ce système se rapproche-t-il ?\n2. Écrire les nombres suivants selon ce système : 63 et 672, en décomposant en base 60.",
-        "checklist": [
-          "1. Il se rapproche du système maya, car les deux sont positionnels et en base autre que 10, base 60 ici, base 20 chez les Mayas. 2. 63 = 1 × 60 + 3 × 1. 672 = 11 × 60 + 12 × 1, car 11 × 60 = 660 et 672 − 660 = 12."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "numeration",
-        "title": "Exercice 3 — Épistémologie",
-        "prompt": "Quelles sont les caractéristiques du système de numération indo-arabe, celui que nous utilisons ?",
-        "checklist": [
-          "C'est un système de base 10, à notation positionnelle, avec dix chiffres de 0 à 9. La valeur d'un chiffre dépend de sa position, et le zéro sert à marquer les rangs vides. Il nous est parvenu par l'intermédiaire de mathématiciens et comptables de langue arabe."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "numeration",
-        "title": "Exercice 4 — Épistémologie",
-        "prompt": "Placer dans l'ordre chronologique : invention des nombres décimaux, premiers nombres écrits, numérotation romaine, invention des nombres négatifs. Donner les dates vues en cours.",
-        "checklist": [
-          "Premiers nombres écrits vers −3 400 en Mésopotamie, puis numérotation romaine vers −500, puis nombres négatifs vers −150 en Chine, puis nombres décimaux en 1 585."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      }
-    ]
-  },
-  {
-    "id": 3,
     "title": "Ensembles de nombres",
     "subtitle": "ℕ, ℤ, 𝔻, ℚ, ℝ et plus petit ensemble",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 3",
+        "tag": "Mémo — Étape 1",
         "title": "Classer un nombre",
         "body": "• ℕ : entiers naturels. ℤ : entiers relatifs. 𝔻 : décimaux, écriture finie. ℚ : quotients d’entiers. ℝ : tous les réels.\n• Inclusions : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n• Simplifie d’abord : √81 = 9, √4 = 2.\n• 1/3 ∈ ℚ mais ∉ 𝔻 ; √7 ∈ ℝ mais ∉ ℚ.\n\nInformations données : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. Un nombre est décimal s'il s'écrit avec un nombre fini de chiffres après la virgule.",
         "tip": "Tester dans l’ordre ℕ, ℤ, 𝔻, ℚ, ℝ."
@@ -586,13 +482,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 4,
+    "id": 2,
     "title": "Fractions",
     "subtitle": "Égalité, simplification et opérations",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 4",
+        "tag": "Mémo — Étape 2",
         "title": "Méthode fractions",
         "body": "• ÉGALITÉ : multiplier ou diviser haut et bas par le même nombre non nul.\n• ADDITION : même dénominateur, puis numérateurs.\n• MULTIPLICATION : numérateurs entre eux, dénominateurs entre eux.\n• DIVISION : multiplier par l’inverse.\n• Prendre a/b de Q : (Q ÷ b) × a.\n\nInformations données : pour additionner, on met au même dénominateur ; pour multiplier, on multiplie les numérateurs entre eux et les dénominateurs entre eux ; diviser par une fraction, c'est multiplier par son inverse.",
         "tip": "Même dénominateur pour additionner, inverse pour diviser."
@@ -640,13 +536,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 5,
+    "id": 3,
     "title": "Racines carrées",
     "subtitle": "Définition, simplification, produits, encadrements",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 5",
+        "tag": "Mémo — Étape 3",
         "title": "Méthode racines carrées",
         "body": "• Pour a ≥ 0, √a ≥ 0 et (√a)² = a. √49 = 7.\n• Sommes : seulement même racine, √5 + 7√5 = 8√5.\n• Produits : √a × √b = √(a × b).\n• Simplifier : extraire un carré parfait, √12 = 2√3.\n• Encadrer avec les carrés parfaits voisins.\n\nInformations données : √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b. On fait sortir les carrés parfaits : √12 = √(4 × 3) = 2√3.",
         "tip": "Extraire le carré parfait."
@@ -694,13 +590,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 6,
+    "id": 4,
     "title": "Développement",
     "subtitle": "Distributivité et identités remarquables",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 6",
+        "tag": "Mémo — Étape 4",
         "title": "Méthode développement",
         "body": "• k(a + b) = ka + kb.\n• (a + b)(c + d) = ac + ad + bc + bd.\n• (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b².\n• (a + b)(a − b) = a² − b².\n• Après : réduire par degrés, surveiller les signes.\n\nInformations données : k(a + b) = ka + kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b².",
         "tip": "Double produit dans un carré."
@@ -748,13 +644,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 7,
+    "id": 5,
     "title": "Factorisation",
     "subtitle": "Facteur commun, parenthèse commune, différence de carrés",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 7",
+        "tag": "Mémo — Étape 5",
         "title": "Méthode factorisation",
         "body": "• Chercher le facteur commun à tous les termes.\n• ka + kb = k(a + b).\n• Parenthèse commune : la traiter comme un bloc.\n• a² − b² = (a − b)(a + b).\n• Réduire dans la seconde parenthèse, vérifier en redéveloppant.\n\nInformations données : on cherche un facteur commun. a² + 2ab + b² = (a + b)². a² − 2ab + b² = (a − b)². a² − b² = (a + b)(a − b).",
         "tip": "Le résultat final est un produit."
@@ -802,13 +698,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 8,
+    "id": 6,
     "title": "Équations et inéquations",
     "subtitle": "Premier degré, intervalles et signe négatif",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 8",
+        "tag": "Mémo — Étape 6",
         "title": "Méthode équations et inéquations",
         "body": "• Mêmes opérations des deux côtés.\n• Regrouper les x d’un côté, les constantes de l’autre.\n• Inéquation : la réponse est souvent x < a, x ≤ a, x > a ou x ≥ a.\n• Multiplier ou diviser par un négatif inverse le sens.\n• Vérifier par substitution.\n\nInformations données : on isole l'inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif change le sens de l'inégalité.",
         "tip": "Inversion seulement avec un négatif."
@@ -856,13 +752,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 9,
+    "id": 7,
     "title": "Équation produit nul",
     "subtitle": "Factoriser, produit nul et bilan du parcours",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 9",
+        "tag": "Mémo — Étape 7",
         "title": "Méthode produit nul",
         "body": "• A × B = 0 équivaut à A = 0 ou B = 0.\n• Tout ramener à zéro, puis factoriser.\n• Ne jamais diviser par x : on perdrait x = 0.\n• Différence de carrés : a² − b² = (a − b)(a + b).\n• Donner toutes les solutions et vérifier.\n\nInformations données : un produit est nul si et seulement si l'un de ses facteurs est nul. A × B = 0 équivaut à A = 0 ou B = 0.",
         "tip": "Produit nul : chaque facteur peut être nul."
@@ -910,13 +806,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 10,
+    "id": 8,
     "title": "Bilan calcul littéral",
     "subtitle": "Développer et factoriser comme en évaluation",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 10",
+        "tag": "Mémo — Étape 8",
         "title": "Calcul littéral en évaluation",
         "body": "• Lire le verbe : développer ou factoriser.\n• Développer : produits intermédiaires, puis réduction.\n• Factoriser : facteur commun ou différence de carrés.\n• Contrôler avec x = 0 ou x = 1.",
         "tip": "Forme demandée d’abord."
@@ -964,13 +860,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 11,
+    "id": 9,
     "title": "Bilan nombres et racines",
     "subtitle": "Ensembles, fractions et calcul exact",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 11",
+        "tag": "Mémo — Étape 9",
         "title": "Nombres et racines en évaluation",
         "body": "• Simplifier avant de classer : √81 = 9.\n• Plus petit ensemble : ℕ, ℤ, 𝔻, ℚ, ℝ dans l’ordre.\n• Racines : extraire les carrés parfaits, résultat exact.\n• Encadrer avec les carrés parfaits voisins.",
         "tip": "Exact d’abord, approché seulement si demandé."
@@ -1018,13 +914,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 12,
+    "id": 10,
     "title": "Bilan équations",
     "subtitle": "Premier degré, inéquations, produit nul",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 12",
+        "tag": "Mémo — Étape 10",
         "title": "Équations en évaluation",
         "body": "• Premier degré : isoler x.\n• Inéquation : intervalle, inversion si négatif.\n• Produit nul : tout à zéro, factoriser, chaque facteur nul.\n• Vérifier toutes les solutions.",
         "tip": "Ne perdre aucune solution."
@@ -1072,13 +968,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 13,
+    "id": 11,
     "title": "Bilan complet",
     "subtitle": "Mélange type évaluation, méthode et contrôle",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 13",
+        "tag": "Mémo — Étape 11",
         "title": "Méthode d’évaluation",
         "body": "• Lire le verbe et la forme attendue.\n• Étapes intermédiaires visibles, signes lentement.\n• Résultat exact et simplifié.\n• Contrôler : substitution, recomposition, ordre de grandeur.",
         "tip": "Consigne, calcul, contrôle, réponse."
@@ -1120,6 +1016,60 @@ const STEPS_DATA = [
         "prompt": "Calculer et donner les résultats sous forme exacte, la plus simple possible. Faire apparaître les étapes.\nA = (−3√2)²\nB = √3 × √12\nC = 2√3 − 5√3",
         "checklist": [
           "A = 9 × 2 = 18. B = √36 = 6. C = −3√3."
+        ],
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Les femmes dans les mathématiques",
+    "subtitle": "Place des mathématiciennes, effet Matilda",
+    "cards": [
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 12",
+        "title": "Les femmes dans les mathématiques",
+        "body": "L'essentiel : les femmes sont très peu présentes dans les listes de mathématiciens célèbres, et le cours cherche pourquoi.\n• Appropriation de leur travail par des hommes.\n• Manque de reconnaissance, ignorance de leurs apports.\n• Barrières sociales, rôles imposés, stéréotypes de genre.\n• Accès refusé ou limité aux connaissances et à l'éducation.\n• Obstacles pour s'engager en mathématiques.\n• Invisibilisation.\n• Absence de modèles pour se projeter, donc moindre désir de s'y lancer.\n• Différences d'éducation et de socialisation.\n• L'EFFET MATILDA : le travail des femmes scientifiques est attribué à des hommes, ou passé sous silence.\nÀ retenir : ce n'est pas une question de capacité, mais d'accès, de reconnaissance et de modèles.",
+        "tip": "Effet Matilda : le travail des femmes attribué à des hommes."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 1 — Femmes et maths",
+        "prompt": "Quelle question pose le cours à partir de la liste des mathématiciens célèbres ?",
+        "checklist": [
+          "Quelle est la place des femmes dans cette liste ? Elles y sont très peu présentes, et le cours cherche ce qui peut expliquer cette présence très limitée."
+        ],
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 2 — Femmes et maths",
+        "prompt": "Citer quatre explications possibles à la faible présence des femmes parmi les mathématiciens célèbres, vues en cours.",
+        "checklist": [
+          "Par exemple : appropriation de leur travail par des hommes ; manque de reconnaissance de leurs apports ; accès refusé ou limité à l'éducation ; stéréotypes de genre et rôles imposés. Aussi : invisibilisation, absence de modèles, différences d'éducation et de socialisation, obstacles pour s'engager en mathématiques."
+        ],
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 3 — Femmes et maths",
+        "prompt": "Qu'est-ce que l'effet Matilda ?",
+        "checklist": [
+          "C'est le fait que le travail et les découvertes des femmes scientifiques sont attribués à des hommes, ou passés sous silence, ce qui les rend invisibles dans l'histoire des sciences."
+        ],
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 4 — Femmes et maths",
+        "prompt": "Pourquoi l'absence de modèles joue-t-elle un rôle, selon le cours ?",
+        "checklist": [
+          "Sans modèles féminins visibles en mathématiques, les filles peuvent moins se projeter dans cette voie, ce qui diminue le désir de s'y lancer. C'est un cercle : moins de femmes visibles, moins de vocations."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       }
