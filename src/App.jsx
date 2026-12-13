@@ -119,6 +119,10 @@ import {
 // Exercices repris des documents de cours et d’évaluation du semestre 1,
 // adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
 // ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -705,65 +709,185 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 5",
-        "title": "Les femmes dans les mathématiques",
-        "body": "L'essentiel : les femmes sont très peu présentes dans les listes de mathématiciens célèbres, et le cours cherche pourquoi.\n• Appropriation de leur travail par des hommes.\n• Manque de reconnaissance, ignorance de leurs apports.\n• Barrières sociales, rôles imposés, stéréotypes de genre.\n• Accès refusé ou limité aux connaissances et à l'éducation.\n• Obstacles pour s'engager en mathématiques.\n• Invisibilisation.\n• Absence de modèles pour se projeter, donc moindre désir de s'y lancer.\n• Différences d'éducation et de socialisation.\n• L'EFFET MATILDA : le travail des femmes scientifiques est attribué à des hommes, ou passé sous silence.\nÀ retenir : ce n'est pas une question de capacité, mais d'accès, de reconnaissance et de modèles.",
-        "tip": "Effet Matilda : le travail des femmes attribué à des hommes."
+        "title": "Les femmes dans les mathématiques : le constat",
+        "body": "L'essentiel : les femmes sont très peu présentes dans les listes de mathématiciens célèbres.\n• Le cours part d'une liste de mathématiciens célèbres et demande quelle est la place des femmes.\n• Constat : leur présence y est très limitée.\n• La question n'est pas leur capacité, mais ce qui explique cette absence.\n• Huit explications sont proposées dans le cours, à connaître.\nÀ retenir : constat d'abord, explications ensuite.",
+        "tip": "Constat, puis explications."
       },
       {
         "type": "qcm",
         "natureId": "numeration",
-        "sentence": "L'effet Matilda",
-        "prompt": "Qu'est-ce que l'effet Matilda ?",
+        "sentence": "Constat",
+        "prompt": "Quel est le constat de départ du cours ?",
         "options": [
-          "Le travail des femmes scientifiques attribué à des hommes",
-          "Une méthode de calcul mental",
-          "Un théorème de géométrie",
-          "Une réforme des programmes"
-        ],
-        "answer": 0,
-        "explanation": "L'effet Matilda : le travail des femmes est attribué à des hommes ou passé sous silence, d'où leur invisibilité."
-      },
-      {
-        "type": "qcm",
-        "natureId": "numeration",
-        "sentence": "Place des mathématiciennes",
-        "prompt": "Selon le cours, qu'est-ce qui explique la faible présence des femmes parmi les mathématiciens célèbres ?",
-        "options": [
-          "Un manque de capacité en mathématiques",
-          "L'accès limité à l'éducation, les stéréotypes et l'invisibilisation",
-          "Le hasard des listes",
-          "Le refus des femmes de faire des maths"
+          "Les femmes sont majoritaires en mathématiques",
+          "Les femmes sont très peu présentes parmi les mathématiciens célèbres",
+          "Les listes sont interdites aux femmes",
+          "Il n'existe aucune mathématicienne"
         ],
         "answer": 1,
-        "explanation": "Ce n'est pas une question de capacité : accès à l'éducation, stéréotypes, appropriation du travail, absence de modèles."
+        "explanation": "Présence très limitée dans les listes de mathématiciens célèbres."
       },
       {
         "type": "qcm",
         "natureId": "numeration",
-        "sentence": "Absence de modèles",
-        "prompt": "Pourquoi l'absence de modèles joue-t-elle un rôle ?",
+        "sentence": "Capacité",
+        "prompt": "Selon le cours, l'absence des femmes s'explique par…",
         "options": [
-          "Elle empêche de se projeter dans les mathématiques",
-          "Elle rend les exercices plus difficiles",
-          "Elle change les programmes",
-          "Elle supprime les examens"
+          "Un manque de capacité",
+          "Des causes sociales et historiques",
+          "Le hasard",
+          "Un choix des femmes de ne pas faire de maths"
         ],
-        "answer": 0,
-        "explanation": "Sans modèles visibles, on se projette moins, donc moins de vocations. C'est un cercle."
+        "answer": 1,
+        "explanation": "Causes sociales : éducation, stéréotypes, reconnaissance, modèles."
+      },
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 5",
+        "title": "Les huit explications",
+        "body": "L'essentiel : les huit explications du cours, à savoir réciter.\n• 1) Appropriation de leur travail par des hommes.\n• 2) Manque de reconnaissance, ignorance de leurs apports.\n• 3) Barrières sociales, rôles imposés, stéréotypes de genre.\n• 4) Accès refusé ou limité aux connaissances et à l'éducation.\n• 5) Obstacles pour s'engager en mathématiques.\n• 6) Invisibilisation.\n• 7) Absence de modèles pour se projeter.\n• 8) Différences d'éducation et de socialisation.\nÀ retenir : appropriation, reconnaissance, stéréotypes, éducation, obstacles, invisibilisation, modèles, socialisation.",
+        "tip": "Huit explications, dans l'ordre."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 1 — Réciter",
+        "prompt": "Réciter de mémoire, sur ardoise, les huit explications du cours, dans l'ordre.",
+        "checklist": [
+          "1 Appropriation du travail par des hommes.",
+          "2 Manque de reconnaissance des apports.",
+          "3 Barrières sociales, rôles imposés, stéréotypes de genre.",
+          "4 Accès refusé ou limité à l'éducation.",
+          "5 Obstacles pour s'engager en mathématiques.",
+          "6 Invisibilisation.",
+          "7 Absence de modèles pour se projeter.",
+          "8 Différences d'éducation et de socialisation."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "qcm",
         "natureId": "numeration",
-        "sentence": "Invisibilisation",
-        "prompt": "L'invisibilisation, c'est…",
+        "sentence": "Appropriation",
+        "prompt": "L'appropriation du travail des femmes, c'est…",
         "options": [
-          "Le fait de rendre le travail des femmes invisible dans l'histoire des sciences",
-          "Une technique de démonstration",
-          "Un type d'angle",
-          "Une opération sur les fractions"
+          "Des hommes qui s'attribuent leurs découvertes",
+          "Des femmes qui copient les hommes",
+          "Un partage égal du travail",
+          "Une méthode d'enseignement"
         ],
         "answer": 0,
-        "explanation": "Invisibiliser : ne pas reconnaître ni transmettre les apports des femmes."
+        "explanation": "Leurs découvertes sont attribuées à des hommes."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Éducation",
+        "prompt": "L'accès limité à l'éducation explique…",
+        "options": [
+          "Que les femmes ne pouvaient pas apprendre les mathématiques",
+          "Que les programmes étaient trop durs",
+          "Que les écoles étaient fermées",
+          "Que les maths n'existaient pas"
+        ],
+        "answer": 0,
+        "explanation": "Sans accès aux connaissances, impossible de devenir mathématicienne reconnue."
+      },
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 5",
+        "title": "L'effet Matilda",
+        "body": "L'essentiel : la notion centrale du chapitre.\n• L'effet Matilda : le travail et les découvertes des femmes scientifiques sont attribués à des hommes, ou passés sous silence.\n• Résultat : les femmes deviennent invisibles dans l'histoire des sciences.\n• C'est une forme d'appropriation et d'invisibilisation à la fois.\n• La vidéo du cours, chaîne Mathador, porte exactement ce titre : les femmes dans l'histoire des sciences, l'effet Matilda.\nÀ retenir : Matilda = travail des femmes attribué à des hommes.",
+        "tip": "Matilda : attribué à des hommes."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Effet Matilda",
+        "prompt": "L'effet Matilda désigne…",
+        "options": [
+          "L'attribution du travail des femmes à des hommes",
+          "Une découverte mathématique",
+          "Un programme scolaire",
+          "Une méthode de calcul"
+        ],
+        "answer": 0,
+        "explanation": "Attribution à des hommes ou silence sur leurs apports."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Matilda et invisibilisation",
+        "prompt": "L'effet Matilda produit surtout…",
+        "options": [
+          "De la reconnaissance",
+          "De l'invisibilisation des femmes",
+          "Des vocations",
+          "Des réformes"
+        ],
+        "answer": 1,
+        "explanation": "Leurs apports disparaissent de l'histoire des sciences."
+      },
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 5",
+        "title": "Modèles et cercle vicieux",
+        "body": "L'essentiel : pourquoi ça se perpétue.\n• Sans modèles féminins visibles, les filles se projettent moins dans les mathématiques.\n• Moins de projection, moins de désir de s'y lancer.\n• Moins de femmes en maths, encore moins de modèles visibles.\n• C'est un cercle vicieux, entretenu par les stéréotypes et la socialisation.\n• Rompre le cercle : rendre les mathématiciennes visibles, lutter contre les stéréotypes dès l'école.\nÀ retenir : pas de modèles, pas de projection, pas de vocations.",
+        "tip": "Modèles, projection, vocations."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 2 — Argumenter",
+        "prompt": "Expliquer en trois phrases, sur ardoise, le cercle vicieux de l'absence de modèles, et comment le rompre.",
+        "checklist": [
+          "Sans modèles visibles, les filles se projettent moins dans les mathématiques.",
+          "Moins de vocations, donc encore moins de femmes visibles ensuite.",
+          "Rompre le cercle : rendre les mathématiciennes visibles et lutter contre les stéréotypes dès l'école."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Stéréotypes",
+        "prompt": "Les stéréotypes de genre en mathématiques, c'est par exemple…",
+        "options": [
+          "Penser que les maths sont une affaire de garçons",
+          "Penser que les maths sont difficiles pour tout le monde",
+          "Aimer la géométrie",
+          "Préférer le calcul mental"
+        ],
+        "answer": 0,
+        "explanation": "Associer les maths au masculin décourage les filles."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Socialisation",
+        "prompt": "Les différences de socialisation signifient…",
+        "options": [
+          "Filles et garçons ne sont pas éduqués de la même façon face aux maths",
+          "Les programmes sont différents",
+          "Les examens sont différents",
+          "Les enseignants sont différents"
+        ],
+        "answer": 0,
+        "explanation": "Éducation et attentes différentes selon le genre."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 3 — Bilan dur",
+        "prompt": "Question type évaluation : « Expliquer pourquoi les femmes sont si peu présentes dans l'histoire des mathématiques. » Rédiger une réponse structurée sur ardoise : constat, trois causes développées, effet Matilda, conclusion.",
+        "checklist": [
+          "Constat : très peu de femmes dans les listes de mathématiciens célèbres.",
+          "Cause 1 : accès limité à l'éducation et aux connaissances.",
+          "Cause 2 : stéréotypes, rôles imposés, socialisation différente.",
+          "Cause 3 : appropriation du travail et invisibilisation, c'est l'effet Matilda.",
+          "Conclusion : ce n'est pas une question de capacité, mais d'accès, de reconnaissance et de modèles."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
       }
     ]
   },
@@ -806,77 +930,190 @@ const STEPS_DATA = [
   {
     "id": 7,
     "title": "Géométrie express : quadrilatères et angles",
-    "subtitle": "Tout l'essentiel, méthode marteau, en un parcours",
+    "subtitle": "Quadrilatères, angles, démonstrations, méthode marteau",
     "cards": [
       {
         "type": "memo",
         "tag": "Mémo — Étape 7",
-        "title": "Quadrilatères : la famille",
-        "body": "L'essentiel : un quadrilatère a 4 côtés, 4 sommets, 2 diagonales.\n• PARALLÉLOGRAMME : côtés opposés parallèles deux à deux.\n• Ses propriétés : côtés opposés de même longueur, angles opposés égaux, diagonales qui se coupent en leur milieu.\n• RECTANGLE : parallélogramme avec un angle droit, diagonales de même longueur.\n• LOSANGE : parallélogramme avec deux côtés consécutifs de même longueur, diagonales perpendiculaires.\n• CARRÉ : rectangle et losange à la fois, diagonales égales, perpendiculaires, se coupant en leur milieu.\n• TRAPÈZE : deux côtés parallèles, les bases.\nÀ retenir : carré = rectangle + losange. Le parallélogramme est le père de la famille.",
-        "tip": "Carré = rectangle + losange."
+        "title": "Quadrilatères : la famille complète",
+        "body": "L'essentiel : un quadrilatère a 4 côtés, 4 sommets, 2 diagonales, somme des angles 360°.\n• PARALLÉLOGRAMME : côtés opposés parallèles deux à deux.\n• RECTANGLE : parallélogramme avec un angle droit.\n• LOSANGE : parallélogramme avec deux côtés consécutifs égaux.\n• CARRÉ : rectangle et losange à la fois.\n• TRAPÈZE : deux côtés parallèles, les bases ; trapèze isocèle : côtés non parallèles égaux.\nÀ retenir : le parallélogramme est le père, rectangle et losange ses enfants, le carré leur enfant commun.",
+        "tip": "Parallélogramme, rectangle, losange, carré."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Famille",
+        "prompt": "Un carré est…",
+        "options": [
+          "Un rectangle seulement",
+          "Un losange seulement",
+          "Un rectangle et un losange",
+          "Ni l'un ni l'autre"
+        ],
+        "answer": 2,
+        "explanation": "Carré = rectangle + losange."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Trapèze",
+        "prompt": "Un trapèze a…",
+        "options": [
+          "Deux côtés parallèles",
+          "Quatre côtés égaux",
+          "Quatre angles droits",
+          "Des diagonales perpendiculaires"
+        ],
+        "answer": 0,
+        "explanation": "Deux côtés parallèles : les bases."
+      },
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 7",
+        "title": "Propriétés du parallélogramme",
+        "body": "L'essentiel : quatre propriétés à connaître par cœur.\n• Côtés opposés parallèles deux à deux, par définition.\n• Côtés opposés de même longueur.\n• Angles opposés égaux, angles consécutifs supplémentaires.\n• Diagonales qui se coupent en leur milieu.\n• Centre de symétrie : le point d'intersection des diagonales.\nÀ retenir : côtés, angles, diagonales, centre. Quatre propriétés.",
+        "tip": "Côtés, angles, diagonales, centre."
       },
       {
         "type": "ardoise",
         "natureId": "numeration",
-        "title": "Exercice 1 — Reconnaître",
-        "prompt": "Un quadrilatère a ses diagonales de même longueur et perpendiculaires, qui se coupent en leur milieu. Que peut-on affirmer ? Justifier.",
+        "title": "Exercice 1 — Parallélogramme",
+        "prompt": "ABCD est un parallélogramme, AB = 7 cm, BC = 4 cm, angle A = 110°. Donner CD, DA et les angles B, C, D, en justifiant.",
         "checklist": [
-          "Diagonales qui se coupent en leur milieu : c'est un parallélogramme.",
-          "Diagonales de même longueur : c'est un rectangle.",
-          "Diagonales perpendiculaires : c'est un losange.",
-          "Rectangle et losange à la fois : c'est un CARRÉ."
+          "CD = AB = 7 cm, côtés opposés de même longueur.",
+          "DA = BC = 4 cm, même propriété.",
+          "C opposé à A, donc C = 110°.",
+          "B consécutif à A, B = 180 − 110 = 70°. D opposé à B, D = 70°."
         ],
         "tip": "Écris tout sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "memo",
         "tag": "Mémo — Étape 7",
-        "title": "Angles : les trois réflexes",
-        "body": "L'essentiel : trois situations reviennent sans cesse.\n• Angles SUPPLÉMENTAIRES : somme 180°, sur une droite.\n• Angles COMPLÉMENTAIRES : somme 90°, dans un angle droit.\n• Angles OPPOSÉS PAR LE SOMMET : égaux.\n• Angles ALTERNES-INTERNES : égaux quand les droites sont parallèles.\n• Dans un triangle, la somme des angles vaut 180°.\n• Dans un parallélogramme, deux angles consécutifs sont supplémentaires.\nÀ retenir : droite = 180°, angle droit = 90°, triangle = 180°.",
-        "tip": "Droite 180, angle droit 90, triangle 180."
+        "title": "Rectangle, losange, carré : les diagonales",
+        "body": "L'essentiel : les diagonales distinguent la famille.\n• PARALLÉLOGRAMME : diagonales qui se coupent en leur milieu.\n• RECTANGLE : en plus, diagonales de même longueur.\n• LOSANGE : en plus, diagonales perpendiculaires, et bissectrices des angles.\n• CARRÉ : diagonales égales, perpendiculaires, se coupant en leur milieu.\nÀ retenir : milieu pour tous, égales pour le rectangle, perpendiculaires pour le losange, les deux pour le carré.",
+        "tip": "Milieu, égales, perpendiculaires."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Diagonales",
+        "prompt": "Les diagonales d'un losange sont…",
+        "options": [
+          "Égales",
+          "Perpendiculaires",
+          "Parallèles",
+          "Toujours égales et perpendiculaires"
+        ],
+        "answer": 1,
+        "explanation": "Perpendiculaires, et elles se coupent en leur milieu."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Diagonales",
+        "prompt": "Un parallélogramme dont les diagonales sont de même longueur est…",
+        "options": [
+          "Un losange",
+          "Un rectangle",
+          "Un trapèze",
+          "Un carré forcément"
+        ],
+        "answer": 1,
+        "explanation": "Diagonales égales : rectangle. Carré seulement si en plus perpendiculaires."
       },
       {
         "type": "ardoise",
         "natureId": "numeration",
-        "title": "Exercice 2 — Angles",
-        "prompt": "Dans un parallélogramme ABCD, l'angle A vaut 65°. Calculer les angles B, C et D, en justifiant.",
+        "title": "Exercice 2 — Reconnaître",
+        "prompt": "Un quadrilatère a ses diagonales perpendiculaires qui se coupent en leur milieu, mais de longueurs différentes. Que peut-on affirmer ? Et si en plus elles étaient égales ?",
         "checklist": [
-          "Angle C opposé à A, donc C = 65°.",
-          "B consécutif à A, donc B = 180 − 65 = 115°.",
-          "D opposé à B, donc D = 115°.",
-          "Vérification : 65 + 115 + 65 + 115 = 360°, somme des angles d'un quadrilatère."
+          "Diagonales qui se coupent en leur milieu : parallélogramme.",
+          "Diagonales perpendiculaires : losange.",
+          "Longueurs différentes : ce n'est pas un rectangle, donc pas un carré.",
+          "Si en plus égales : rectangle et losange, donc CARRÉ."
         ],
         "tip": "Écris tout sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "memo",
         "tag": "Mémo — Étape 7",
-        "title": "Démontrer : les propriétés caractéristiques",
-        "body": "L'essentiel : pour prouver, on utilise les réciproques.\n• Diagonales qui se coupent en leur milieu → parallélogramme.\n• Côtés opposés parallèles deux à deux → parallélogramme.\n• Parallélogramme + angle droit → rectangle.\n• Parallélogramme + côtés consécutifs égaux → losange.\n• Rectangle + losange → carré.\n• Angle inscrit et angle au centre : l'angle au centre vaut le double de l'angle inscrit qui intercepte le même arc.\nÀ retenir : on part de ce qu'on sait, on cite la propriété, on conclut. Jamais l'inverse.",
+        "title": "Angles : tous les réflexes",
+        "body": "L'essentiel : cinq situations.\n• SUPPLÉMENTAIRES : somme 180°, sur une droite.\n• COMPLÉMENTAIRES : somme 90°, dans un angle droit.\n• OPPOSÉS PAR LE SOMMET : égaux.\n• ALTERNES-INTERNES : égaux si les droites sont parallèles ; réciproque vraie.\n• CORRESPONDANTS : égaux si les droites sont parallèles.\n• Triangle : somme 180°. Quadrilatère : somme 360°.\nÀ retenir : droite 180, droit 90, triangle 180, quadrilatère 360.",
+        "tip": "180, 90, 180, 360."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 3 — Angles",
+        "prompt": "Deux droites parallèles sont coupées par une sécante. Un angle vaut 48°. Donner son opposé par le sommet, son alterne-interne, son supplémentaire, en justifiant.",
+        "checklist": [
+          "Opposé par le sommet : 48°, ils sont égaux.",
+          "Alterne-interne : 48°, droites parallèles.",
+          "Supplémentaire : 180 − 48 = 132°."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Alternes-internes",
+        "prompt": "Deux angles alternes-internes égaux permettent de conclure…",
+        "options": [
+          "Les droites sont perpendiculaires",
+          "Les droites sont parallèles",
+          "Les angles sont droits",
+          "Rien"
+        ],
+        "answer": 1,
+        "explanation": "Réciproque : alternes-internes égaux, droites parallèles."
+      },
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 7",
+        "title": "Angle inscrit, angle au centre",
+        "body": "L'essentiel : dans un cercle.\n• Angle au CENTRE : sommet au centre du cercle.\n• Angle INSCRIT : sommet sur le cercle, côtés coupant le cercle.\n• L'angle au centre vaut le DOUBLE de l'angle inscrit qui intercepte le même arc.\n• Deux angles inscrits qui interceptent le même arc sont égaux.\n• Angle inscrit interceptant un diamètre : angle droit, c'est le théorème du cercle circonscrit au triangle rectangle.\nÀ retenir : centre = double de l'inscrit, même arc.",
+        "tip": "Centre double de l'inscrit."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 4 — Cercle",
+        "prompt": "Dans un cercle de centre O, l'angle inscrit BAC vaut 35° et intercepte le même arc que l'angle au centre BOC. Calculer BOC. Que vaut un angle inscrit interceptant un diamètre ?",
+        "checklist": [
+          "BOC = 2 × 35 = 70°, angle au centre double de l'inscrit.",
+          "Angle inscrit interceptant un diamètre : 90°, angle droit."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 7",
+        "title": "Démontrer : la méthode",
+        "body": "L'essentiel : toujours le même plan.\n• 1) Ce qu'on SAIT, d'après l'énoncé ou la figure codée.\n• 2) La PROPRIÉTÉ du cours qui s'applique.\n• 3) Ce qu'on en CONCLUT.\n• Propriétés caractéristiques : diagonales se coupant en leur milieu → parallélogramme ; + égales → rectangle ; + perpendiculaires → losange ; les deux → carré.\n• Contre-exemple : pour réfuter, un seul exemple suffit.\nÀ retenir : sait, propriété, conclut. Jamais l'inverse.",
         "tip": "Sait, propriété, conclut."
       },
       {
         "type": "ardoise",
         "natureId": "numeration",
-        "title": "Exercice 3 — Démontrer",
-        "prompt": "ABCD est un quadrilatère dont les diagonales [AC] et [BD] se coupent en leur milieu, et AC = BD. Démontrer que ABCD est un rectangle.",
+        "title": "Exercice 5 — Démontrer dur",
+        "prompt": "ABCD est un quadrilatère, [AC] et [BD] se coupent en leur milieu, AC = BD et (AC) perpendiculaire à (BD). Démontrer que ABCD est un carré, en trois étapes.",
         "checklist": [
-          "Les diagonales se coupent en leur milieu, donc ABCD est un parallélogramme.",
-          "Ses diagonales ont la même longueur, AC = BD.",
-          "Un parallélogramme dont les diagonales sont de même longueur est un RECTANGLE."
+          "Diagonales se coupant en leur milieu : ABCD est un parallélogramme.",
+          "Diagonales de même longueur : c'est un rectangle.",
+          "Diagonales perpendiculaires : c'est un losange. Rectangle et losange : CARRÉ."
         ],
         "tip": "Écris tout sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "ardoise",
         "natureId": "numeration",
-        "title": "Exercice 4 — Bilan express",
-        "prompt": "Répondre vite, de tête puis sur ardoise : 1) Un losange a-t-il toujours ses diagonales perpendiculaires ? 2) Un rectangle est-il toujours un parallélogramme ? 3) Deux angles de 35° et 55° sont-ils complémentaires ? 4) Un quadrilatère avec un seul angle droit est-il un rectangle ?",
+        "title": "Exercice 6 — Contre-exemple",
+        "prompt": "Vrai ou faux, justifier ou donner un contre-exemple : a) Tout rectangle est un carré. b) Tout carré est un rectangle. c) Un quadrilatère avec deux angles droits est un rectangle.",
         "checklist": [
-          "1) Oui, c'est une propriété du losange.",
-          "2) Oui, le rectangle est un parallélogramme particulier.",
-          "3) 35 + 55 = 90, oui, ils sont complémentaires.",
-          "4) Non, il faut un parallélogramme avec un angle droit. Un seul angle droit ne suffit pas."
+          "a) Faux : un rectangle de 3 cm sur 5 cm n'est pas un carré.",
+          "b) Vrai : le carré est un rectangle particulier.",
+          "c) Faux : il faut un parallélogramme avec un angle droit, deux angles droits ne suffisent pas."
         ],
         "tip": "Écris tout sur ton ardoise, puis affiche la correction."
       }
@@ -885,84 +1122,188 @@ const STEPS_DATA = [
   {
     "id": 8,
     "title": "Didactique express : l'essentiel",
-    "subtitle": "Brun, Charnay, programmes et cycles, condensé",
+    "subtitle": "Brun, Charnay, programmes et cycles, méthode marteau",
     "cards": [
       {
         "type": "memo",
         "tag": "Mémo — Étape 8",
-        "title": "Le problème selon Jean Brun",
-        "body": "L'essentiel : la définition à connaître par cœur.\n• Un problème est une situation initiale avec un BUT à atteindre.\n• Il demande une suite d'actions ou d'opérations.\n• La solution ne saute pas aux yeux, elle n'est pas connue immédiatement.\n• Mais elle est CONSTRUCTIBLE par la réflexion et l'action.\nÀ retenir : but, pas de solution immédiate, mais constructible. Trois idées, dans cet ordre.",
+        "title": "Didactique : les quatre attendus",
+        "body": "L'essentiel : ce qui tombe à l'évaluation.\n• 1) Associer une activité à l'objectif du programme, extrait fourni, programmes non récités par cœur.\n• 2) Définir le problème selon Jean Brun.\n• 3) Citer les fausses représentations selon Roland Charnay.\n• 4) Citer les spécificités des programmes par cycle, 2 ou 3 caractéristiques par cycle.\nÀ retenir : objectif, Brun, Charnay, cycles. Quatre attendus.",
+        "tip": "Objectif, Brun, Charnay, cycles."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Attendus",
+        "prompt": "À l'évaluation de didactique, on peut demander…",
+        "options": [
+          "De réciter les programmes par cœur",
+          "D'associer une activité à un objectif du programme",
+          "De résoudre une équation",
+          "De construire un carré"
+        ],
+        "answer": 1,
+        "explanation": "Objectif retrouvé dans l'extrait, pas récité."
+      },
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 8",
+        "title": "Jean Brun : le problème",
+        "body": "L'essentiel : définition par cœur, trois idées.\n• Situation initiale avec un BUT à atteindre.\n• Suite d'actions ou d'opérations à mettre en œuvre.\n• Solution qui ne saute pas aux yeux, non connue immédiatement.\n• Mais CONSTRUCTIBLE par la réflexion et l'action.\n• Un exercice d'application, au contraire, mobilise une procédure déjà connue.\nÀ retenir : but, pas immédiat, constructible.",
         "tip": "But, pas immédiat, constructible."
       },
       {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 1 — Brun",
+        "prompt": "Réciter la définition de Jean Brun sur ardoise, puis dire ce qui distingue un problème d'un exercice d'application.",
+        "checklist": [
+          "Situation initiale, but à atteindre, suite d'actions ou d'opérations.",
+          "Solution non immédiate mais constructible par réflexion et action.",
+          "Exercice d'application : procédure déjà connue, solution immédiate. Problème : il faut construire la démarche."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Brun",
+        "prompt": "Dans un problème selon Brun, la solution est…",
+        "options": [
+          "Connue immédiatement",
+          "Impossible",
+          "Non immédiate mais constructible",
+          "Donnée par le maître"
+        ],
+        "answer": 2,
+        "explanation": "Constructible, pas immédiate."
+      },
+      {
         "type": "memo",
         "tag": "Mémo — Étape 8",
-        "title": "Les fausses représentations selon Charnay",
-        "body": "L'essentiel : quatre fausses idées des élèves sur les problèmes.\n• 1) Un problème est forcément NUMÉRIQUE.\n• 2) Il y a toujours une solution, et le maître la connaît.\n• 3) Il faut utiliser TOUS les nombres de l'énoncé et faire des opérations.\n• 4) Il n'y a qu'UNE seule démarche possible.\nÀ retenir : numérique, toujours une solution, tous les nombres, une seule démarche. Quatre pièges.",
+        "title": "Charnay : les quatre fausses représentations",
+        "body": "L'essentiel : à réciter dans l'ordre.\n• 1) Un problème est forcément NUMÉRIQUE.\n• 2) Il y a toujours une solution, et le maître la connaît.\n• 3) Il faut utiliser TOUS les nombres de l'énoncé, faire des opérations.\n• 4) Il n'y a qu'UNE seule démarche possible.\n• Conséquence : l'élève cherche le calcul attendu au lieu de réfléchir au sens.\nÀ retenir : numérique, toujours une solution, tous les nombres, une seule démarche.",
         "tip": "Numérique, solution, nombres, démarche."
       },
       {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 2 — Charnay",
+        "prompt": "Réciter les quatre fausses représentations de Charnay sur ardoise, sans regarder le mémo.",
+        "checklist": [
+          "1 Problème forcément numérique.",
+          "2 Toujours une solution, connue du maître.",
+          "3 Utiliser tous les nombres de l'énoncé.",
+          "4 Une seule démarche possible."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Charnay",
+        "prompt": "Un élève qui additionne tous les nombres de l'énoncé illustre…",
+        "options": [
+          "La représentation numérique",
+          "La représentation tous les nombres",
+          "La représentation une seule démarche",
+          "Aucune"
+        ],
+        "answer": 1,
+        "explanation": "Utiliser tous les nombres, sans réfléchir au sens."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Charnay",
+        "prompt": "Un élève qui dit « il n'y a pas de solution, c'est impossible » casse quelle représentation ?",
+        "options": [
+          "Forcément numérique",
+          "Toujours une solution connue du maître",
+          "Tous les nombres",
+          "Une seule démarche"
+        ],
+        "answer": 1,
+        "explanation": "Il suppose qu'un problème a toujours une solution."
+      },
+      {
         "type": "memo",
         "tag": "Mémo — Étape 8",
-        "title": "Programmes et cycles",
-        "body": "L'essentiel : on ne récite pas les programmes, on sait y retrouver un objectif.\n• CYCLE 1, maternelle : découvrir les nombres, explorer formes et grandeurs par la manipulation.\n• CYCLE 2, CP-CE2 : nombres entiers, calcul, résolution de problèmes, grandeurs et mesures.\n• CYCLE 3, CM1-6e : nombres décimaux et fractions, proportionnalité, géométrie plus formelle.\n• À l'évaluation : associer une activité à l'objectif du programme, en s'appuyant sur l'extrait fourni.\nÀ retenir : manipuler en cycle 1, calculer en cycle 2, abstraire en cycle 3.",
+        "title": "Programmes et cycles : les spécificités",
+        "body": "L'essentiel : 2 ou 3 caractéristiques par cycle.\n• CYCLE 1, maternelle : découvrir les nombres, explorer formes, grandeurs et suites organisées, par la manipulation et le jeu.\n• CYCLE 2, CP-CE2 : nombres entiers, calcul posé et mental, résolution de problèmes, grandeurs et mesures, espace et géométrie.\n• CYCLE 3, CM1-6e : fractions et nombres décimaux, proportionnalité, géométrie plus formelle, organisation et gestion de données.\n• Progression : manipuler, puis calculer, puis abstraire.\nÀ retenir : cycle 1 manipuler, cycle 2 calculer, cycle 3 abstraire.",
         "tip": "Manipuler, calculer, abstraire."
       },
       {
-        "type": "qcm",
+        "type": "ardoise",
         "natureId": "numeration",
-        "sentence": "Jean Brun",
-        "prompt": "Selon Jean Brun, un problème, c'est…",
-        "options": [
-          "Une situation avec un but, dont la solution n'est pas immédiate mais constructible",
-          "Un exercice dont on connaît la réponse",
-          "Un calcul avec tous les nombres de l'énoncé",
-          "Une question sans solution"
+        "title": "Exercice 3 — Cycles",
+        "prompt": "Donner, sur ardoise, deux caractéristiques mathématiques de chaque cycle.",
+        "checklist": [
+          "Cycle 1 : découvrir les nombres, explorer formes et grandeurs par manipulation.",
+          "Cycle 2 : nombres entiers, calcul, résolution de problèmes.",
+          "Cycle 3 : fractions et décimaux, proportionnalité, géométrie formelle."
         ],
-        "answer": 0,
-        "explanation": "But à atteindre, solution non immédiate, mais constructible par réflexion et action."
-      },
-      {
-        "type": "qcm",
-        "natureId": "numeration",
-        "sentence": "Roland Charnay",
-        "prompt": "Laquelle n'est PAS une fausse représentation selon Charnay ?",
-        "options": [
-          "Un problème est forcément numérique",
-          "Il faut utiliser tous les nombres de l'énoncé",
-          "Il y a plusieurs démarches possibles",
-          "Il y a toujours une solution connue du maître"
-        ],
-        "answer": 2,
-        "explanation": "Au contraire : plusieurs démarches sont possibles. Les trois autres sont les fausses représentations."
-      },
-      {
-        "type": "qcm",
-        "natureId": "numeration",
-        "sentence": "Programmes",
-        "prompt": "Pour l'évaluation de didactique, faut-il connaître les programmes par cœur ?",
-        "options": [
-          "Oui, mot pour mot",
-          "Non, savoir retrouver l'objectif dans un extrait",
-          "Oui, seulement le cycle 3",
-          "Non, les programmes ne servent à rien"
-        ],
-        "answer": 1,
-        "explanation": "On associe une activité à l'objectif du programme, extrait fourni à l'appui."
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "qcm",
         "natureId": "numeration",
         "sentence": "Cycles",
-        "prompt": "La proportionnalité se travaille surtout…",
+        "prompt": "Les fractions et les nombres décimaux arrivent surtout…",
         "options": [
           "En cycle 1",
           "En cycle 2",
           "En cycle 3",
-          "Jamais à l'école primaire"
+          "Au collège seulement"
         ],
         "answer": 2,
-        "explanation": "Cycle 1 manipuler, cycle 2 calculer, cycle 3 abstraire : proportionnalité, fractions, décimaux."
+        "explanation": "Cycle 3, CM1-6e."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Cycles",
+        "prompt": "En cycle 1, les mathématiques passent surtout par…",
+        "options": [
+          "Le calcul posé",
+          "La manipulation et le jeu",
+          "Les démonstrations",
+          "Les fractions"
+        ],
+        "answer": 1,
+        "explanation": "Manipulation, exploration, jeu."
+      },
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 8",
+        "title": "Associer activité et objectif",
+        "body": "L'essentiel : la méthode pour l'évaluation.\n• Lire l'activité : que font concrètement les élèves ?\n• Identifier le domaine : nombres et calculs, grandeurs et mesures, espace et géométrie, organisation de données.\n• Chercher dans l'extrait du programme l'objectif qui correspond, au bon cycle.\n• Justifier en citant l'objectif, pas en récitant tout le programme.\nÀ retenir : activité, domaine, objectif, justification.",
+        "tip": "Activité, domaine, objectif."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 4 — Objectif",
+        "prompt": "Activité : en CM1, les élèves partagent une bande de papier en quarts pour comparer des fractions. Domaine, cycle, objectif probable ? Justifier.",
+        "checklist": [
+          "Domaine : nombres et calculs, les fractions.",
+          "Cycle 3, CM1.",
+          "Objectif : comprendre et comparer des fractions simples, en s'appuyant sur une manipulation."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 5 — Bilan dur",
+        "prompt": "Question type évaluation : « Définir le problème selon Jean Brun, citer deux fausses représentations de Charnay avec un exemple d'élève pour chacune, et donner deux spécificités du cycle 2. » Rédiger sur ardoise.",
+        "checklist": [
+          "Brun : but à atteindre, solution non immédiate mais constructible.",
+          "Charnay 1 : utiliser tous les nombres, exemple l'élève qui additionne tout.",
+          "Charnay 2 : une seule démarche, exemple l'élève qui cherche le calcul attendu.",
+          "Cycle 2 : nombres entiers et calcul, résolution de problèmes."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
       }
     ]
   }
