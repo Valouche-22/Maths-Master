@@ -111,6 +111,10 @@ import {
 // Exercices repris des documents de cours et d’évaluation du semestre 1,
 // adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
 // ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -782,6 +786,160 @@ const STEPS_DATA = [
           "B : 36 = 6², différence de deux carrés, B = (x + 3)(x − 9)."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Géométrie express : quadrilatères et angles",
+    "subtitle": "Tout l'essentiel, méthode marteau, en un parcours",
+    "cards": [
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 7",
+        "title": "Quadrilatères : la famille",
+        "body": "L'essentiel : un quadrilatère a 4 côtés, 4 sommets, 2 diagonales.\n• PARALLÉLOGRAMME : côtés opposés parallèles deux à deux.\n• Ses propriétés : côtés opposés de même longueur, angles opposés égaux, diagonales qui se coupent en leur milieu.\n• RECTANGLE : parallélogramme avec un angle droit, diagonales de même longueur.\n• LOSANGE : parallélogramme avec deux côtés consécutifs de même longueur, diagonales perpendiculaires.\n• CARRÉ : rectangle et losange à la fois, diagonales égales, perpendiculaires, se coupant en leur milieu.\n• TRAPÈZE : deux côtés parallèles, les bases.\nÀ retenir : carré = rectangle + losange. Le parallélogramme est le père de la famille.",
+        "tip": "Carré = rectangle + losange."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 1 — Reconnaître",
+        "prompt": "Un quadrilatère a ses diagonales de même longueur et perpendiculaires, qui se coupent en leur milieu. Que peut-on affirmer ? Justifier.",
+        "checklist": [
+          "Diagonales qui se coupent en leur milieu : c'est un parallélogramme.",
+          "Diagonales de même longueur : c'est un rectangle.",
+          "Diagonales perpendiculaires : c'est un losange.",
+          "Rectangle et losange à la fois : c'est un CARRÉ."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 7",
+        "title": "Angles : les trois réflexes",
+        "body": "L'essentiel : trois situations reviennent sans cesse.\n• Angles SUPPLÉMENTAIRES : somme 180°, sur une droite.\n• Angles COMPLÉMENTAIRES : somme 90°, dans un angle droit.\n• Angles OPPOSÉS PAR LE SOMMET : égaux.\n• Angles ALTERNES-INTERNES : égaux quand les droites sont parallèles.\n• Dans un triangle, la somme des angles vaut 180°.\n• Dans un parallélogramme, deux angles consécutifs sont supplémentaires.\nÀ retenir : droite = 180°, angle droit = 90°, triangle = 180°.",
+        "tip": "Droite 180, angle droit 90, triangle 180."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 2 — Angles",
+        "prompt": "Dans un parallélogramme ABCD, l'angle A vaut 65°. Calculer les angles B, C et D, en justifiant.",
+        "checklist": [
+          "Angle C opposé à A, donc C = 65°.",
+          "B consécutif à A, donc B = 180 − 65 = 115°.",
+          "D opposé à B, donc D = 115°.",
+          "Vérification : 65 + 115 + 65 + 115 = 360°, somme des angles d'un quadrilatère."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 7",
+        "title": "Démontrer : les propriétés caractéristiques",
+        "body": "L'essentiel : pour prouver, on utilise les réciproques.\n• Diagonales qui se coupent en leur milieu → parallélogramme.\n• Côtés opposés parallèles deux à deux → parallélogramme.\n• Parallélogramme + angle droit → rectangle.\n• Parallélogramme + côtés consécutifs égaux → losange.\n• Rectangle + losange → carré.\n• Angle inscrit et angle au centre : l'angle au centre vaut le double de l'angle inscrit qui intercepte le même arc.\nÀ retenir : on part de ce qu'on sait, on cite la propriété, on conclut. Jamais l'inverse.",
+        "tip": "Sait, propriété, conclut."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 3 — Démontrer",
+        "prompt": "ABCD est un quadrilatère dont les diagonales [AC] et [BD] se coupent en leur milieu, et AC = BD. Démontrer que ABCD est un rectangle.",
+        "checklist": [
+          "Les diagonales se coupent en leur milieu, donc ABCD est un parallélogramme.",
+          "Ses diagonales ont la même longueur, AC = BD.",
+          "Un parallélogramme dont les diagonales sont de même longueur est un RECTANGLE."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 4 — Bilan express",
+        "prompt": "Répondre vite, de tête puis sur ardoise : 1) Un losange a-t-il toujours ses diagonales perpendiculaires ? 2) Un rectangle est-il toujours un parallélogramme ? 3) Deux angles de 35° et 55° sont-ils complémentaires ? 4) Un quadrilatère avec un seul angle droit est-il un rectangle ?",
+        "checklist": [
+          "1) Oui, c'est une propriété du losange.",
+          "2) Oui, le rectangle est un parallélogramme particulier.",
+          "3) 35 + 55 = 90, oui, ils sont complémentaires.",
+          "4) Non, il faut un parallélogramme avec un angle droit. Un seul angle droit ne suffit pas."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Didactique express : l'essentiel",
+    "subtitle": "Brun, Charnay, programmes et cycles, condensé",
+    "cards": [
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 8",
+        "title": "Le problème selon Jean Brun",
+        "body": "L'essentiel : la définition à connaître par cœur.\n• Un problème est une situation initiale avec un BUT à atteindre.\n• Il demande une suite d'actions ou d'opérations.\n• La solution ne saute pas aux yeux, elle n'est pas connue immédiatement.\n• Mais elle est CONSTRUCTIBLE par la réflexion et l'action.\nÀ retenir : but, pas de solution immédiate, mais constructible. Trois idées, dans cet ordre.",
+        "tip": "But, pas immédiat, constructible."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 1 — Brun",
+        "prompt": "Réciter de mémoire la définition du problème selon Jean Brun, en trois idées.",
+        "checklist": [
+          "Situation initiale avec un but à atteindre.",
+          "Suite d'actions ou d'opérations, solution non immédiate.",
+          "Solution constructible par la réflexion et l'action."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 8",
+        "title": "Les fausses représentations selon Charnay",
+        "body": "L'essentiel : quatre fausses idées des élèves sur les problèmes.\n• 1) Un problème est forcément NUMÉRIQUE.\n• 2) Il y a toujours une solution, et le maître la connaît.\n• 3) Il faut utiliser TOUS les nombres de l'énoncé et faire des opérations.\n• 4) Il n'y a qu'UNE seule démarche possible.\nÀ retenir : numérique, toujours une solution, tous les nombres, une seule démarche. Quatre pièges.",
+        "tip": "Numérique, solution, nombres, démarche."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 2 — Charnay",
+        "prompt": "Un élève additionne tous les nombres de l'énoncé sans réfléchir. Quelle fausse représentation de Charnay cela illustre-t-il ? Citer les trois autres.",
+        "checklist": [
+          "C'est la fausse représentation : utiliser tous les nombres de l'énoncé.",
+          "Les trois autres : problème forcément numérique ; toujours une solution connue du maître ; une seule démarche possible."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 8",
+        "title": "Programmes et cycles",
+        "body": "L'essentiel : on ne récite pas les programmes, on sait y retrouver un objectif.\n• CYCLE 1, maternelle : découvrir les nombres, explorer formes et grandeurs par la manipulation.\n• CYCLE 2, CP-CE2 : nombres entiers, calcul, résolution de problèmes, grandeurs et mesures.\n• CYCLE 3, CM1-6e : nombres décimaux et fractions, proportionnalité, géométrie plus formelle.\n• À l'évaluation : associer une activité à l'objectif du programme, en s'appuyant sur l'extrait fourni.\nÀ retenir : manipuler en cycle 1, calculer en cycle 2, abstraire en cycle 3.",
+        "tip": "Manipuler, calculer, abstraire."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 3 — Cycles",
+        "prompt": "Associer chaque activité à son cycle : a) trier des objets selon leur forme en maternelle ; b) poser une addition de nombres entiers au CE1 ; c) travailler la proportionnalité au CM2. Justifier en une phrase chacun.",
+        "checklist": [
+          "a) Cycle 1 : exploration des formes par la manipulation.",
+          "b) Cycle 2 : nombres entiers et calcul posé.",
+          "c) Cycle 3 : proportionnalité, entrée dans l'abstraction."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 4 — Bilan express",
+        "prompt": "Répondre vite : 1) Qui a défini le problème, Brun ou Charnay ? 2) Combien de fausses représentations chez Charnay ? 3) Faut-il connaître les programmes par cœur pour l'évaluation ?",
+        "checklist": [
+          "1) Jean Brun définit le problème, Charnay décrit les fausses représentations.",
+          "2) Quatre fausses représentations.",
+          "3) Non, il faut savoir retrouver l'objectif dans un extrait de programme."
+        ],
+        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
       }
     ]
   }
