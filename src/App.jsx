@@ -99,6 +99,14 @@ import {
 // Exercices repris des documents de cours et d’évaluation du semestre 1,
 // adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
 // ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -445,7 +453,12 @@ const STEPS_DATA = [
         "title": "Exercice 1 — Ensembles de nombres",
         "prompt": "Pour chaque nombre, indiquer le plus petit ensemble auquel il appartient parmi ℕ, ℤ, 𝔻, ℚ et ℝ. Aucune justification n'est demandée.\n−7 ; 3/4 ; 2/3 ; √81 ; √7",
         "checklist": [
-          "−7 ∈ ℤ ; 3/4 = 0,75 ∈ 𝔻 ; 2/3 ∈ ℚ ; √81 = 9 ∈ ℕ ; √7 ∈ ℝ."
+          "−7 est un entier négatif, donc −7 ∈ ℤ.",
+          "3/4 = 0,75, écriture finie, donc 3/4 ∈ 𝔻.",
+          "2/3 = 0,666… ne se termine jamais, donc 2/3 ∈ ℚ mais pas 𝔻.",
+          "√81 = 9, entier naturel, donc √81 ∈ ℕ.",
+          "√7 ne s'écrit pas comme une fraction, donc √7 ∈ ℝ seulement.",
+          "Piège : toujours simplifier avant de classer, √81 n'est pas irrationnel."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -455,7 +468,9 @@ const STEPS_DATA = [
         "title": "Exercice 2 — Ensembles de nombres",
         "prompt": "Voici l'affirmation d'une élève : « Un nombre écrit sous forme de fraction ne peut pas être un nombre décimal. »\nDire si elle est vraie ou fausse et justifier. Si elle est fausse, donner un contre-exemple.",
         "checklist": [
-          "Fausse. Contre-exemple : 3/4 = 0,75, c'est une fraction et un nombre décimal. Une fraction est décimale quand son écriture décimale est finie."
+          "Fausse.",
+          "Contre-exemple : 3/4 = 0,75, c'est une fraction et un nombre décimal.",
+          "Une fraction est décimale quand son écriture décimale est finie."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -465,7 +480,8 @@ const STEPS_DATA = [
         "title": "Exercice 3 — Ensembles de nombres",
         "prompt": "Vrai ou faux, justifier :\na) Tout nombre décimal est un nombre rationnel.\nb) Tout nombre rationnel est un nombre décimal.\nc) −5 appartient à ℕ.",
         "checklist": [
-          "a) Vrai : un décimal s'écrit comme une fraction de dénominateur 10, 100, 1 000… b) Faux : 1/3 = 0,333… n'est pas décimal. c) Faux : ℕ ne contient que les entiers positifs ou nul, −5 ∈ ℤ."
+          "a) Vrai : un décimal s'écrit comme une fraction de dénominateur 10, 100, 1 000… b) Faux : 1/3 = 0,333… n'est pas décimal.",
+          "c) Faux : ℕ ne contient que les entiers positifs ou nul, −5 ∈ ℤ."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -475,7 +491,12 @@ const STEPS_DATA = [
         "title": "Exercice 4 — Ensembles de nombres",
         "prompt": "Écrire sous forme de fractions décimales les nombres décimaux suivants :\n0,7 ; 1,3 ; 1,23 ; 6,2 ; 0,98 ; 0,32",
         "checklist": [
-          "0,7 = 7/10 ; 1,3 = 13/10 ; 1,23 = 123/100 ; 6,2 = 62/10 ; 0,98 = 98/100 ; 0,32 = 32/100."
+          "0,7 = 7/10",
+          "1,3 = 13/10",
+          "1,23 = 123/100",
+          "6,2 = 62/10",
+          "0,98 = 98/100",
+          "0,32 = 32/100."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       }
@@ -499,7 +520,11 @@ const STEPS_DATA = [
         "title": "Exercice 1 — Fractions",
         "prompt": "Calculer, en donnant le résultat sous forme de fraction simplifiée :\nA = 3/4 + 5/6\nB = 7/8 − 1/4\nC = 2/3 × 9/10\nD = 5/7 ÷ 10/21",
         "checklist": [
-          "A = 9/12 + 10/12 = 19/12. B = 7/8 − 2/8 = 5/8. C = 18/30 = 3/5. D = 5/7 × 21/10 = 105/70 = 3/2."
+          "A : même dénominateur 12, A = 9/12 + 10/12 = 19/12.",
+          "B : 1/4 = 2/8, donc B = 7/8 − 2/8 = 5/8.",
+          "C : on multiplie en haut et en bas, C = 18/30, puis on simplifie par 6, C = 3/5.",
+          "D : diviser, c'est multiplier par l'inverse, D = 5/7 × 21/10 = 105/70 = 3/2.",
+          "Piège : ne jamais additionner les dénominateurs entre eux."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -509,7 +534,10 @@ const STEPS_DATA = [
         "title": "Exercice 2 — Fractions",
         "prompt": "Simplifier les fractions suivantes :\n24/36 ; 45/60 ; 17/51 ; 100/250",
         "checklist": [
-          "24/36 = 2/3 ; 45/60 = 3/4 ; 17/51 = 1/3 ; 100/250 = 2/5."
+          "24/36 = 2/3",
+          "45/60 = 3/4",
+          "17/51 = 1/3",
+          "100/250 = 2/5."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -519,7 +547,13 @@ const STEPS_DATA = [
         "title": "Exercice 3 — Fractions",
         "prompt": "Écrire sous forme de fractions décimales :\n0,7 ; 1,23 ; 0,98 ; 36 ; 1 ; 0,32\nUn même nombre peut-il avoir plusieurs écritures fractionnaires ? Donner un exemple.",
         "checklist": [
-          "0,7 = 7/10 ; 1,23 = 123/100 ; 0,98 = 98/100 ; 36 = 360/10 ; 1 = 1 000/1 000 ; 0,32 = 32/100. Oui : 0,7 = 7/10 = 70/100 = 700/1 000."
+          "0,7 = 7/10",
+          "1,23 = 123/100",
+          "0,98 = 98/100",
+          "36 = 360/10",
+          "1 = 1 000/1 000",
+          "0,32 = 32/100.",
+          "Oui : 0,7 = 7/10 = 70/100 = 700/1 000."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -529,7 +563,9 @@ const STEPS_DATA = [
         "title": "Exercice 4 — Fractions",
         "prompt": "Compléter les pointillés pour que les quotients soient égaux :\n4/5 = …/25 ; 9/12 = 3/… ; …/7 = 15/35",
         "checklist": [
-          "4/5 = 20/25 ; 9/12 = 3/4 ; 3/7 = 15/35."
+          "4/5 = 20/25",
+          "9/12 = 3/4",
+          "3/7 = 15/35."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       }
@@ -553,7 +589,10 @@ const STEPS_DATA = [
         "title": "Exercice 1 — Racines carrées",
         "prompt": "Calculer et donner les résultats sous forme exacte, la plus simple possible. Faire apparaître les étapes.\nA = (−3√2)²\nB = √3 × √12\nC = 2√3 − 5√3",
         "checklist": [
-          "A = 9 × 2 = 18. B = √36 = 6. C = −3√3."
+          "A = (−3√2)² = 9 × 2 = 18. Le carré enlève la racine et le signe moins.",
+          "B = √3 × √12 = √36 = 6.",
+          "C = 2√3 − 5√3 = −3√3, on additionne les coefficients.",
+          "Piège : √a × √b = √(a × b), mais √a + √b ne se regroupe pas."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -563,7 +602,8 @@ const STEPS_DATA = [
         "title": "Exercice 2 — Racines carrées",
         "prompt": "Encadrer √37 entre deux entiers consécutifs. La démarche doit être détaillée.",
         "checklist": [
-          "6² = 36 et 7² = 49. Comme 36 < 37 < 49, on a 6 < √37 < 7."
+          "6² = 36 et 7² = 49.",
+          "Comme 36 < 37 < 49, on a 6 < √37 < 7."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -573,7 +613,8 @@ const STEPS_DATA = [
         "title": "Exercice 3 — Racines carrées",
         "prompt": "Un élève a écrit ces deux expressions erronées :\na) √(16 + 9) = √16 + √9 = 4 + 3 = 7\nb) √49 = ±7, car 7² = 49 et (−7)² = 49.\nRepérer et expliquer les deux erreurs, puis écrire les résultats corrects.",
         "checklist": [
-          "a) La racine d'une somme n'est pas la somme des racines : √(16 + 9) = √25 = 5. b) Une racine carrée est toujours positive ou nulle : √49 = 7 seulement."
+          "a) La racine d'une somme n'est pas la somme des racines : √(16 + 9) = √25 = 5.",
+          "b) Une racine carrée est toujours positive ou nulle : √49 = 7 seulement."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -583,7 +624,11 @@ const STEPS_DATA = [
         "title": "Exercice 4 — Racines carrées",
         "prompt": "Simplifier les racines carrées suivantes :\n√12 ; √27 ; √50 ; √72 ; √98",
         "checklist": [
-          "√12 = 2√3 ; √27 = 3√3 ; √50 = 5√2 ; √72 = 6√2 ; √98 = 7√2."
+          "√12 = 2√3",
+          "√27 = 3√3",
+          "√50 = 5√2",
+          "√72 = 6√2",
+          "√98 = 7√2."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       }
@@ -617,7 +662,13 @@ const STEPS_DATA = [
         "title": "Exercice 2 — Développement",
         "prompt": "Développer les expressions suivantes, puis réduire.\nA = (2x − 1)(3x + 5)\nB = (3x + 4)²\nC = (x − 5)² − (x + 1)(3x − 2)",
         "checklist": [
-          "A = 6x² + 10x − 3x − 5 = 6x² + 7x − 5. B = 9x² + 24x + 16. C = x² − 10x + 25 − (3x² − 2x + 3x − 2) = x² − 10x + 25 − 3x² − x + 2 = −2x² − 11x + 27."
+          "A = (2x − 1)(3x + 5) = 6x² + 10x − 3x − 5 = 6x² + 7x − 5.",
+          "B = (3x + 4)² = 9x² + 24x + 16. Le double produit 2 × 3x × 4 = 24x.",
+          "C = (x − 5)² − (x + 1)(3x − 2).",
+          "D'abord (x − 5)² = x² − 10x + 25.",
+          "Puis (x + 1)(3x − 2) = 3x² + x − 2.",
+          "Donc C = x² − 10x + 25 − 3x² − x + 2 = −2x² − 11x + 27.",
+          "Piège : le moins devant la parenthèse change tous les signes."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -627,7 +678,9 @@ const STEPS_DATA = [
         "title": "Exercice 3 — Développement",
         "prompt": "Identifier l'identité remarquable à utiliser et détailler a et b, puis développer.\nA = (x + 7)²\nB = (2x − 3)²\nC = (x + 4)(x − 4)",
         "checklist": [
-          "A : (a + b)² avec a = x, b = 7, donc x² + 14x + 49. B : (a − b)² avec a = 2x, b = 3, donc 4x² − 12x + 9. C : (a + b)(a − b) avec a = x, b = 4, donc x² − 16."
+          "A : (a + b)² avec a = x, b = 7, donc x² + 14x + 49.",
+          "B : (a − b)² avec a = 2x, b = 3, donc 4x² − 12x + 9.",
+          "C : (a + b)(a − b) avec a = x, b = 4, donc x² − 16."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -637,7 +690,9 @@ const STEPS_DATA = [
         "title": "Exercice 4 — Développement",
         "prompt": "Développer, puis réduire :\nA = 3(2x − 5) + 4(x + 1)\nB = (x + 2)(x + 9)\nC = 5x(3x − 2)",
         "checklist": [
-          "A = 6x − 15 + 4x + 4 = 10x − 11. B = x² + 11x + 18. C = 15x² − 10x."
+          "A = 6x − 15 + 4x + 4 = 10x − 11.",
+          "B = x² + 11x + 18.",
+          "C = 15x² − 10x."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       }
@@ -661,7 +716,10 @@ const STEPS_DATA = [
         "title": "Exercice 1 — Factorisation",
         "prompt": "Factoriser les expressions suivantes, puis réduire.\nA = 4(x + 5) + (x + 5)(3x − 2)\nB = (x − 3)² − 36",
         "checklist": [
-          "A = (x + 5)(4 + 3x − 2) = (x + 5)(3x + 2). B = (x − 3)² − 6² = (x − 3 + 6)(x − 3 − 6) = (x + 3)(x − 9)."
+          "A : facteur commun (x + 5), A = (x + 5)(4 + 3x − 2) = (x + 5)(3x + 2).",
+          "B : (x − 3)² − 36 = (x − 3)² − 6², différence de deux carrés.",
+          "B = (x − 3 + 6)(x − 3 − 6) = (x + 3)(x − 9).",
+          "Piège : 36, c'est 6², c'est ce qui permet l'identité."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -671,7 +729,9 @@ const STEPS_DATA = [
         "title": "Exercice 2 — Factorisation",
         "prompt": "Factoriser :\nA = 6x + 18\nB = 5x² + 10x\nC = 12x − 8",
         "checklist": [
-          "A = 6(x + 3). B = 5x(x + 2). C = 4(3x − 2)."
+          "A = 6(x + 3).",
+          "B = 5x(x + 2).",
+          "C = 4(3x − 2)."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -681,7 +741,9 @@ const STEPS_DATA = [
         "title": "Exercice 3 — Factorisation",
         "prompt": "Identifier l'identité remarquable à utiliser et détailler a et b, puis factoriser.\nA = x² + 10x + 25\nB = 9x² − 12x + 4\nC = x² − 49",
         "checklist": [
-          "A : a² + 2ab + b² avec a = x, b = 5, donc (x + 5)². B : a² − 2ab + b² avec a = 3x, b = 2, donc (3x − 2)². C : a² − b² avec a = x, b = 7, donc (x + 7)(x − 7)."
+          "A : a² + 2ab + b² avec a = x, b = 5, donc (x + 5)².",
+          "B : a² − 2ab + b² avec a = 3x, b = 2, donc (3x − 2)².",
+          "C : a² − b² avec a = x, b = 7, donc (x + 7)(x − 7)."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -691,7 +753,8 @@ const STEPS_DATA = [
         "title": "Exercice 4 — Factorisation",
         "prompt": "Factoriser :\nA = (x + 2)(3x − 1) + (x + 2)(x + 5)\nB = x² + 6x + 9",
         "checklist": [
-          "A = (x + 2)(3x − 1 + x + 5) = (x + 2)(4x + 4). B = (x + 3)²."
+          "A = (x + 2)(3x − 1 + x + 5) = (x + 2)(4x + 4).",
+          "B = (x + 3)²."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       }
@@ -715,7 +778,10 @@ const STEPS_DATA = [
         "title": "Exercice 1 — Équations et inéquations",
         "prompt": "Résoudre les équations suivantes :\na) 3x + 5 = 20\nb) 5x − 7 = 3x + 9\nc) 2(x + 4) = 18",
         "checklist": [
-          "a) 3x = 15, donc x = 5. b) 2x = 16, donc x = 8. c) x + 4 = 9, donc x = 5."
+          "a) 3x + 5 = 20, donc 3x = 15, donc x = 5.",
+          "b) 5x − 7 = 3x + 9, donc 2x = 16, donc x = 8.",
+          "c) 2(x + 4) = 18, donc x + 4 = 9, donc x = 5.",
+          "Méthode : on regroupe les x d'un côté, les nombres de l'autre."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -725,7 +791,10 @@ const STEPS_DATA = [
         "title": "Exercice 2 — Équations et inéquations",
         "prompt": "Résoudre les inéquations suivantes :\na) 2x + 3 < 11\nb) −3x ≥ 12\nc) 5x − 4 > 2x + 8",
         "checklist": [
-          "a) 2x < 8, donc x < 4. b) On divise par −3, le sens change : x ≤ −4. c) 3x > 12, donc x > 4."
+          "a) 2x + 3 < 11, donc 2x < 8, donc x < 4.",
+          "b) −3x ≥ 12, on divise par −3, le sens change, donc x ≤ −4.",
+          "c) 5x − 4 > 2x + 8, donc 3x > 12, donc x > 4.",
+          "Piège : multiplier ou diviser par un négatif renverse l'inégalité."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -735,7 +804,8 @@ const STEPS_DATA = [
         "title": "Exercice 3 — Équations et inéquations",
         "prompt": "Mettre le problème suivant en équation, puis le résoudre pour répondre à la question posée.\nUn nombre augmenté de 7 vaut le triple de ce nombre diminué de 5. Quel est ce nombre ?",
         "checklist": [
-          "Soit x le nombre : x + 7 = 3x − 5, donc 12 = 2x, x = 6. Vérification : 6 + 7 = 13 et 3 × 6 − 5 = 13."
+          "Soit x le nombre : x + 7 = 3x − 5, donc 12 = 2x, x = 6.",
+          "Vérification : 6 + 7 = 13 et 3 × 6 − 5 = 13."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -745,7 +815,9 @@ const STEPS_DATA = [
         "title": "Exercice 4 — Équations et inéquations",
         "prompt": "Résoudre les équations suivantes :\na) 7x = 42\nb) x/3 + 2 = 6\nc) 4x + 9 = 4x − 1",
         "checklist": [
-          "a) x = 6. b) x/3 = 4, donc x = 12. c) 9 = −1 est faux : aucune solution."
+          "a) x = 6.",
+          "b) x/3 = 4, donc x = 12.",
+          "c) 9 = −1 est faux : aucune solution."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       }
@@ -769,7 +841,10 @@ const STEPS_DATA = [
         "title": "Exercice 1 — Équation produit nul",
         "prompt": "Résoudre les équations suivantes :\na) (x − 3)(x + 5) = 0\nb) (2x + 10)(2x − 6) = 0",
         "checklist": [
-          "Un produit est nul si l'un de ses facteurs est nul. a) x − 3 = 0 ou x + 5 = 0, donc x = 3 ou x = −5. b) 2x + 10 = 0 ou 2x − 6 = 0, donc x = −5 ou x = 3."
+          "Un produit est nul si l'un de ses facteurs est nul.",
+          "a) x − 3 = 0 ou x + 5 = 0, donc x = 3 ou x = −5.",
+          "b) 2x + 10 = 0 ou 2x − 6 = 0, donc x = −5 ou x = 3.",
+          "Piège : il y a deux solutions, ne pas en oublier une."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -779,7 +854,8 @@ const STEPS_DATA = [
         "title": "Exercice 2 — Équation produit nul",
         "prompt": "Résoudre les équations suivantes :\na) x(x − 7) = 0\nb) (3x − 9)(x + 2) = 0",
         "checklist": [
-          "a) x = 0 ou x = 7. b) 3x − 9 = 0 ou x + 2 = 0, donc x = 3 ou x = −2."
+          "a) x = 0 ou x = 7.",
+          "b) 3x − 9 = 0 ou x + 2 = 0, donc x = 3 ou x = −2."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -823,7 +899,9 @@ const STEPS_DATA = [
         "title": "Exercice 1 — Bilan calcul littéral",
         "prompt": "Développer les expressions suivantes, puis réduire.\nA = (2x − 1)(3x + 5)\nB = (3x + 4)²\nC = (x − 5)² − (x + 1)(3x − 2)",
         "checklist": [
-          "A = 6x² + 10x − 3x − 5 = 6x² + 7x − 5. B = 9x² + 24x + 16. C = x² − 10x + 25 − (3x² − 2x + 3x − 2) = x² − 10x + 25 − 3x² − x + 2 = −2x² − 11x + 27."
+          "A = 6x² + 10x − 3x − 5 = 6x² + 7x − 5.",
+          "B = 9x² + 24x + 16.",
+          "C = x² − 10x + 25 − (3x² − 2x + 3x − 2) = x² − 10x + 25 − 3x² − x + 2 = −2x² − 11x + 27."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -833,7 +911,8 @@ const STEPS_DATA = [
         "title": "Exercice 2 — Bilan calcul littéral",
         "prompt": "Factoriser les expressions suivantes, puis réduire.\nA = 4(x + 5) + (x + 5)(3x − 2)\nB = (x − 3)² − 36",
         "checklist": [
-          "A = (x + 5)(4 + 3x − 2) = (x + 5)(3x + 2). B = (x − 3)² − 6² = (x − 3 + 6)(x − 3 − 6) = (x + 3)(x − 9)."
+          "A = (x + 5)(4 + 3x − 2) = (x + 5)(3x + 2).",
+          "B = (x − 3)² − 6² = (x − 3 + 6)(x − 3 − 6) = (x + 3)(x − 9)."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -843,7 +922,9 @@ const STEPS_DATA = [
         "title": "Exercice 3 — Bilan calcul littéral",
         "prompt": "Identifier l'identité remarquable à utiliser et détailler a et b, puis développer.\nA = (x + 7)²\nB = (2x − 3)²\nC = (x + 4)(x − 4)",
         "checklist": [
-          "A : (a + b)² avec a = x, b = 7, donc x² + 14x + 49. B : (a − b)² avec a = 2x, b = 3, donc 4x² − 12x + 9. C : (a + b)(a − b) avec a = x, b = 4, donc x² − 16."
+          "A : (a + b)² avec a = x, b = 7, donc x² + 14x + 49.",
+          "B : (a − b)² avec a = 2x, b = 3, donc 4x² − 12x + 9.",
+          "C : (a + b)(a − b) avec a = x, b = 4, donc x² − 16."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -853,7 +934,9 @@ const STEPS_DATA = [
         "title": "Exercice 4 — Bilan calcul littéral",
         "prompt": "Identifier l'identité remarquable à utiliser et détailler a et b, puis factoriser.\nA = x² + 10x + 25\nB = 9x² − 12x + 4\nC = x² − 49",
         "checklist": [
-          "A : a² + 2ab + b² avec a = x, b = 5, donc (x + 5)². B : a² − 2ab + b² avec a = 3x, b = 2, donc (3x − 2)². C : a² − b² avec a = x, b = 7, donc (x + 7)(x − 7)."
+          "A : a² + 2ab + b² avec a = x, b = 5, donc (x + 5)².",
+          "B : a² − 2ab + b² avec a = 3x, b = 2, donc (3x − 2)².",
+          "C : a² − b² avec a = x, b = 7, donc (x + 7)(x − 7)."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       }
@@ -877,7 +960,11 @@ const STEPS_DATA = [
         "title": "Exercice 1 — Bilan nombres et racines",
         "prompt": "Pour chaque nombre, indiquer le plus petit ensemble auquel il appartient parmi ℕ, ℤ, 𝔻, ℚ et ℝ. Aucune justification n'est demandée.\n−7 ; 3/4 ; 2/3 ; √81 ; √7",
         "checklist": [
-          "−7 ∈ ℤ ; 3/4 = 0,75 ∈ 𝔻 ; 2/3 ∈ ℚ ; √81 = 9 ∈ ℕ ; √7 ∈ ℝ."
+          "−7 ∈ ℤ",
+          "3/4 = 0,75 ∈ 𝔻",
+          "2/3 ∈ ℚ",
+          "√81 = 9 ∈ ℕ",
+          "√7 ∈ ℝ."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -887,7 +974,9 @@ const STEPS_DATA = [
         "title": "Exercice 2 — Bilan nombres et racines",
         "prompt": "Calculer et donner les résultats sous forme exacte, la plus simple possible. Faire apparaître les étapes.\nA = (−3√2)²\nB = √3 × √12\nC = 2√3 − 5√3",
         "checklist": [
-          "A = 9 × 2 = 18. B = √36 = 6. C = −3√3."
+          "A = 9 × 2 = 18.",
+          "B = √36 = 6.",
+          "C = −3√3."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -897,7 +986,9 @@ const STEPS_DATA = [
         "title": "Exercice 3 — Bilan nombres et racines",
         "prompt": "Voici l'affirmation d'une élève : « Un nombre écrit sous forme de fraction ne peut pas être un nombre décimal. »\nDire si elle est vraie ou fausse et justifier. Si elle est fausse, donner un contre-exemple.",
         "checklist": [
-          "Fausse. Contre-exemple : 3/4 = 0,75, c'est une fraction et un nombre décimal. Une fraction est décimale quand son écriture décimale est finie."
+          "Fausse.",
+          "Contre-exemple : 3/4 = 0,75, c'est une fraction et un nombre décimal.",
+          "Une fraction est décimale quand son écriture décimale est finie."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -907,7 +998,8 @@ const STEPS_DATA = [
         "title": "Exercice 4 — Bilan nombres et racines",
         "prompt": "Encadrer √37 entre deux entiers consécutifs. La démarche doit être détaillée.",
         "checklist": [
-          "6² = 36 et 7² = 49. Comme 36 < 37 < 49, on a 6 < √37 < 7."
+          "6² = 36 et 7² = 49.",
+          "Comme 36 < 37 < 49, on a 6 < √37 < 7."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       }
@@ -931,7 +1023,9 @@ const STEPS_DATA = [
         "title": "Exercice 1 — Bilan équations",
         "prompt": "Résoudre les équations suivantes :\na) 3x + 5 = 20\nb) 5x − 7 = 3x + 9\nc) 2(x + 4) = 18",
         "checklist": [
-          "a) 3x = 15, donc x = 5. b) 2x = 16, donc x = 8. c) x + 4 = 9, donc x = 5."
+          "a) 3x = 15, donc x = 5.",
+          "b) 2x = 16, donc x = 8.",
+          "c) x + 4 = 9, donc x = 5."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -941,7 +1035,9 @@ const STEPS_DATA = [
         "title": "Exercice 2 — Bilan équations",
         "prompt": "Résoudre les équations suivantes :\na) (x − 3)(x + 5) = 0\nb) (2x + 10)(2x − 6) = 0",
         "checklist": [
-          "Un produit est nul si l'un de ses facteurs est nul. a) x − 3 = 0 ou x + 5 = 0, donc x = 3 ou x = −5. b) 2x + 10 = 0 ou 2x − 6 = 0, donc x = −5 ou x = 3."
+          "Un produit est nul si l'un de ses facteurs est nul.",
+          "a) x − 3 = 0 ou x + 5 = 0, donc x = 3 ou x = −5.",
+          "b) 2x + 10 = 0 ou 2x − 6 = 0, donc x = −5 ou x = 3."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -951,7 +1047,9 @@ const STEPS_DATA = [
         "title": "Exercice 3 — Bilan équations",
         "prompt": "Résoudre les inéquations suivantes :\na) 2x + 3 < 11\nb) −3x ≥ 12\nc) 5x − 4 > 2x + 8",
         "checklist": [
-          "a) 2x < 8, donc x < 4. b) On divise par −3, le sens change : x ≤ −4. c) 3x > 12, donc x > 4."
+          "a) 2x < 8, donc x < 4.",
+          "b) On divise par −3, le sens change : x ≤ −4.",
+          "c) 3x > 12, donc x > 4."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -985,7 +1083,9 @@ const STEPS_DATA = [
         "title": "Exercice 1 — Bilan complet",
         "prompt": "Développer les expressions suivantes, puis réduire.\nA = (2x − 1)(3x + 5)\nB = (3x + 4)²\nC = (x − 5)² − (x + 1)(3x − 2)",
         "checklist": [
-          "A = 6x² + 10x − 3x − 5 = 6x² + 7x − 5. B = 9x² + 24x + 16. C = x² − 10x + 25 − (3x² − 2x + 3x − 2) = x² − 10x + 25 − 3x² − x + 2 = −2x² − 11x + 27."
+          "A = 6x² + 10x − 3x − 5 = 6x² + 7x − 5.",
+          "B = 9x² + 24x + 16.",
+          "C = x² − 10x + 25 − (3x² − 2x + 3x − 2) = x² − 10x + 25 − 3x² − x + 2 = −2x² − 11x + 27."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -995,7 +1095,11 @@ const STEPS_DATA = [
         "title": "Exercice 2 — Bilan complet",
         "prompt": "Pour chaque nombre, indiquer le plus petit ensemble auquel il appartient parmi ℕ, ℤ, 𝔻, ℚ et ℝ. Aucune justification n'est demandée.\n−7 ; 3/4 ; 2/3 ; √81 ; √7",
         "checklist": [
-          "−7 ∈ ℤ ; 3/4 = 0,75 ∈ 𝔻 ; 2/3 ∈ ℚ ; √81 = 9 ∈ ℕ ; √7 ∈ ℝ."
+          "−7 ∈ ℤ",
+          "3/4 = 0,75 ∈ 𝔻",
+          "2/3 ∈ ℚ",
+          "√81 = 9 ∈ ℕ",
+          "√7 ∈ ℝ."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -1005,7 +1109,8 @@ const STEPS_DATA = [
         "title": "Exercice 3 — Bilan complet",
         "prompt": "En Grèce, le système de numération acrophonique est composé de 6 chiffres :\nI pour 1 ; Γ pour 5 ; Δ pour 10 ; Η pour 100 ; Χ pour 1 000 ; Μ pour 10 000.\nExemples : 8 = ΓIII ; 1 206 = ΧΗΗΓI.\nEn utilisant ces exemples, compléter les écritures des nombres suivants :\n127 = ?\n12 017 = ?",
         "checklist": [
-          "127 = 100 + 10 + 10 + 5 + 1 + 1 = ΗΔΔΓII. 12 017 = 10 000 + 1 000 + 1 000 + 10 + 5 + 1 + 1 = ΜΧΧΔΓII. C'est un système additif : on additionne la valeur de chaque symbole."
+          "127 = 100 + 10 + 10 + 5 + 1 + 1 = ΗΔΔΓII. 12 017 = 10 000 + 1 000 + 1 000 + 10 + 5 + 1 + 1 = ΜΧΧΔΓII.",
+          "C'est un système additif : on additionne la valeur de chaque symbole."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -1015,7 +1120,9 @@ const STEPS_DATA = [
         "title": "Exercice 4 — Bilan complet",
         "prompt": "Calculer et donner les résultats sous forme exacte, la plus simple possible. Faire apparaître les étapes.\nA = (−3√2)²\nB = √3 × √12\nC = 2√3 − 5√3",
         "checklist": [
-          "A = 9 × 2 = 18. B = √36 = 6. C = −3√3."
+          "A = 9 × 2 = 18.",
+          "B = √36 = 6.",
+          "C = −3√3."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       }
@@ -1039,7 +1146,8 @@ const STEPS_DATA = [
         "title": "Exercice 1 — Femmes et maths",
         "prompt": "Quelle question pose le cours à partir de la liste des mathématiciens célèbres ?",
         "checklist": [
-          "Quelle est la place des femmes dans cette liste ? Elles y sont très peu présentes, et le cours cherche ce qui peut expliquer cette présence très limitée."
+          "Quelle est la place des femmes dans cette liste ?",
+          "Elles y sont très peu présentes, et le cours cherche ce qui peut expliquer cette présence très limitée."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -1049,7 +1157,11 @@ const STEPS_DATA = [
         "title": "Exercice 2 — Femmes et maths",
         "prompt": "Citer quatre explications possibles à la faible présence des femmes parmi les mathématiciens célèbres, vues en cours.",
         "checklist": [
-          "Par exemple : appropriation de leur travail par des hommes ; manque de reconnaissance de leurs apports ; accès refusé ou limité à l'éducation ; stéréotypes de genre et rôles imposés. Aussi : invisibilisation, absence de modèles, différences d'éducation et de socialisation, obstacles pour s'engager en mathématiques."
+          "Par exemple : appropriation de leur travail par des hommes",
+          "manque de reconnaissance de leurs apports",
+          "accès refusé ou limité à l'éducation",
+          "stéréotypes de genre et rôles imposés.",
+          "Aussi : invisibilisation, absence de modèles, différences d'éducation et de socialisation, obstacles pour s'engager en mathématiques."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       },
@@ -1069,7 +1181,8 @@ const STEPS_DATA = [
         "title": "Exercice 4 — Femmes et maths",
         "prompt": "Pourquoi l'absence de modèles joue-t-elle un rôle, selon le cours ?",
         "checklist": [
-          "Sans modèles féminins visibles en mathématiques, les filles peuvent moins se projeter dans cette voie, ce qui diminue le désir de s'y lancer. C'est un cercle : moins de femmes visibles, moins de vocations."
+          "Sans modèles féminins visibles en mathématiques, les filles peuvent moins se projeter dans cette voie, ce qui diminue le désir de s'y lancer.",
+          "C'est un cercle : moins de femmes visibles, moins de vocations."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       }
