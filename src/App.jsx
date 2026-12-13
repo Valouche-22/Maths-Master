@@ -67,6 +67,10 @@ import {
 // Exercices repris des documents de cours et d’évaluation du semestre 1,
 // adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
 // ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -5047,59 +5051,16 @@ export default function App() {
           </header>
 
           <main className="max-w-2xl mx-auto px-4 sm:px-5 py-5 sm:py-8 pb-36 sm:pb-24 space-y-6">
-            {/* SÉLECTEUR DE CHAPITRE (UNIQUEMENT SUR PARCOURS ET FICHES) */}
-            {tab !== 'examen' && (
-              <div className="grid grid-cols-2 gap-1.5 p-1.5 rounded-2xl bg-stone-200/60 border border-[#E7E5E0]">
-                <button
-                  type="button"
-                  onClick={() => handleSelectTopic('natures')}
-                  className={`px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 ${
-                    topic === 'natures'
-                      ? 'bg-white text-[#1C1917] shadow-xs'
-                      : 'text-stone-500 hover:text-[#1C1917]'
-                  }`}
-                >
-                  <span className="truncate">Exercices généraux</span>
-                  <span
-                    className={`text-[10px] px-1.5 py-0.5 rounded-full tabular-nums ${
-                      topic === 'natures' ? 'bg-indigo-50 text-indigo-700' : 'bg-stone-200/80 text-stone-500'
-                    }`}
-                  >
-                    {allProgress.natures.completedSteps.length}/{STEPS_DATA.length}
-                  </span>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleSelectTopic('phrases')}
-                  className={`px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 ${
-                    topic === 'phrases'
-                      ? 'bg-white text-[#1C1917] shadow-xs'
-                      : 'text-stone-500 hover:text-[#1C1917]'
-                  }`}
-                >
-                  <span className="truncate">Bilan évaluation</span>
-                  <span
-                    className={`text-[10px] px-1.5 py-0.5 rounded-full tabular-nums ${
-                      topic === 'phrases' ? 'bg-indigo-50 text-indigo-700' : 'bg-stone-200/80 text-stone-500'
-                    }`}
-                  >
-                    {allProgress.phrases.completedSteps.length}/{PHRASES_STEPS_DATA.length}
-                  </span>
-                </button>
-              </div>
-            )}
-
+            
             {tab === 'parcours' && (
               <div className="space-y-6 sm:space-y-8">
                 <div className="space-y-3">
                   <div>
                     <h1 className="text-xl sm:text-2xl font-bold text-[#1C1917]">
-                      {topic === 'natures' ? 'Parcours : Exercices généraux' : 'Parcours : Bilan type évaluation'}
+                      'Parcours unique : tous les maths'
                     </h1>
                     <p className="text-xs sm:text-sm text-stone-500 mt-1">
-                      {topic === 'natures'
-                        ? 'Quatre à cinq exercices par matière, à faire sur ardoise, correction en dessous.'
-                        : 'Exercices mélangés type évaluation, repris du sujet et du corrigé.'}
+                      'Petit rappel au début de chaque étape, puis les exercices repris des fiches de Moodle, à faire sur ardoise.'
                     </p>
                   </div>
                   <div className="flex items-center justify-between text-sm text-stone-500">
