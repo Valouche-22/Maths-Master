@@ -107,6 +107,10 @@ import {
 // Exercices repris des documents de cours et d’évaluation du semestre 1,
 // adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
 // ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -437,79 +441,12 @@ const CLASSIC_PITFALLS_MEMO = [
 const STEPS_DATA = [
   {
     "id": 1,
-    "title": "Ensembles de nombres",
-    "subtitle": "ℕ, ℤ, 𝔻, ℚ, ℝ et plus petit ensemble",
-    "cards": [
-      {
-        "type": "memo",
-        "tag": "Mémo — Étape 1",
-        "title": "Classer un nombre",
-        "body": "• ℕ : entiers naturels. ℤ : entiers relatifs. 𝔻 : décimaux, écriture finie. ℚ : quotients d’entiers. ℝ : tous les réels.\n• Inclusions : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n• Simplifie d’abord : √81 = 9, √4 = 2.\n• 1/3 ∈ ℚ mais ∉ 𝔻 ; √7 ∈ ℝ mais ∉ ℚ.\n\nInformations données : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ. Un nombre est décimal s'il s'écrit avec un nombre fini de chiffres après la virgule.",
-        "tip": "Tester dans l’ordre ℕ, ℤ, 𝔻, ℚ, ℝ."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "ensembles",
-        "title": "Exercice 1 — Ensembles de nombres",
-        "prompt": "Pour chaque nombre, indiquer le plus petit ensemble auquel il appartient parmi ℕ, ℤ, 𝔻, ℚ et ℝ. Aucune justification n'est demandée.\n−7 ; 3/4 ; 2/3 ; √81 ; √7",
-        "checklist": [
-          "−7 est un entier négatif, donc −7 ∈ ℤ.",
-          "3/4 = 0,75, écriture finie, donc 3/4 ∈ 𝔻.",
-          "2/3 = 0,666… ne se termine jamais, donc 2/3 ∈ ℚ mais pas 𝔻.",
-          "√81 = 9, entier naturel, donc √81 ∈ ℕ.",
-          "√7 ne s'écrit pas comme une fraction, donc √7 ∈ ℝ seulement.",
-          "Piège : toujours simplifier avant de classer, √81 n'est pas irrationnel."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "ensembles",
-        "title": "Exercice 2 — Ensembles de nombres",
-        "prompt": "Voici l'affirmation d'une élève : « Un nombre écrit sous forme de fraction ne peut pas être un nombre décimal. »\nDire si elle est vraie ou fausse et justifier. Si elle est fausse, donner un contre-exemple.",
-        "checklist": [
-          "Fausse.",
-          "Contre-exemple : 3/4 = 0,75, c'est une fraction et un nombre décimal.",
-          "Une fraction est décimale quand son écriture décimale est finie."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "ensembles",
-        "title": "Exercice 3 — Ensembles de nombres",
-        "prompt": "Vrai ou faux, justifier :\na) Tout nombre décimal est un nombre rationnel.\nb) Tout nombre rationnel est un nombre décimal.\nc) −5 appartient à ℕ.",
-        "checklist": [
-          "a) Vrai : un décimal s'écrit comme une fraction de dénominateur 10, 100, 1 000… b) Faux : 1/3 = 0,333… n'est pas décimal.",
-          "c) Faux : ℕ ne contient que les entiers positifs ou nul, −5 ∈ ℤ."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "ensembles",
-        "title": "Exercice 4 — Ensembles de nombres",
-        "prompt": "Écrire sous forme de fractions décimales les nombres décimaux suivants :\n0,7 ; 1,3 ; 1,23 ; 6,2 ; 0,98 ; 0,32",
-        "checklist": [
-          "0,7 = 7/10",
-          "1,3 = 13/10",
-          "1,23 = 123/100",
-          "6,2 = 62/10",
-          "0,98 = 98/100",
-          "0,32 = 32/100."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      }
-    ]
-  },
-  {
-    "id": 2,
     "title": "Fractions",
     "subtitle": "Égalité, simplification et opérations",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 2",
+        "tag": "Mémo — Étape 1",
         "title": "Méthode fractions",
         "body": "• ÉGALITÉ : multiplier ou diviser haut et bas par le même nombre non nul.\n• ADDITION : même dénominateur, puis numérateurs.\n• MULTIPLICATION : numérateurs entre eux, dénominateurs entre eux.\n• DIVISION : multiplier par l’inverse.\n• Prendre a/b de Q : (Q ÷ b) × a.\n\nInformations données : pour additionner, on met au même dénominateur ; pour multiplier, on multiplie les numérateurs entre eux et les dénominateurs entre eux ; diviser par une fraction, c'est multiplier par son inverse.",
         "tip": "Même dénominateur pour additionner, inverse pour diviser."
@@ -572,202 +509,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 3,
-    "title": "Racines carrées",
-    "subtitle": "Définition, simplification, produits, encadrements",
-    "cards": [
-      {
-        "type": "memo",
-        "tag": "Mémo — Étape 3",
-        "title": "Méthode racines carrées",
-        "body": "• Pour a ≥ 0, √a ≥ 0 et (√a)² = a. √49 = 7.\n• Sommes : seulement même racine, √5 + 7√5 = 8√5.\n• Produits : √a × √b = √(a × b).\n• Simplifier : extraire un carré parfait, √12 = 2√3.\n• Encadrer avec les carrés parfaits voisins.\n\nInformations données : √a est le nombre positif dont le carré vaut a. √(a × b) = √a × √b. On fait sortir les carrés parfaits : √12 = √(4 × 3) = 2√3.",
-        "tip": "Extraire le carré parfait."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "racines",
-        "title": "Exercice 1 — Racines carrées",
-        "prompt": "Calculer et donner les résultats sous forme exacte, la plus simple possible. Faire apparaître les étapes.\nA = (−3√2)²\nB = √3 × √12\nC = 2√3 − 5√3",
-        "checklist": [
-          "A = (−3√2)² = 9 × 2 = 18. Le carré enlève la racine et le signe moins.",
-          "B = √3 × √12 = √36 = 6.",
-          "C = 2√3 − 5√3 = −3√3, on additionne les coefficients.",
-          "Piège : √a × √b = √(a × b), mais √a + √b ne se regroupe pas."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "racines",
-        "title": "Exercice 2 — Racines carrées",
-        "prompt": "Encadrer √37 entre deux entiers consécutifs. La démarche doit être détaillée.",
-        "checklist": [
-          "6² = 36 et 7² = 49.",
-          "Comme 36 < 37 < 49, on a 6 < √37 < 7."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "racines",
-        "title": "Exercice 3 — Racines carrées",
-        "prompt": "Un élève a écrit ces deux expressions erronées :\na) √(16 + 9) = √16 + √9 = 4 + 3 = 7\nb) √49 = ±7, car 7² = 49 et (−7)² = 49.\nRepérer et expliquer les deux erreurs, puis écrire les résultats corrects.",
-        "checklist": [
-          "a) La racine d'une somme n'est pas la somme des racines : √(16 + 9) = √25 = 5.",
-          "b) Une racine carrée est toujours positive ou nulle : √49 = 7 seulement."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "racines",
-        "title": "Exercice 4 — Racines carrées",
-        "prompt": "Simplifier les racines carrées suivantes :\n√12 ; √27 ; √50 ; √72 ; √98",
-        "checklist": [
-          "√12 = 2√3",
-          "√27 = 3√3",
-          "√50 = 5√2",
-          "√72 = 6√2",
-          "√98 = 7√2."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      }
-    ]
-  },
-  {
-    "id": 4,
-    "title": "Développement",
-    "subtitle": "Distributivité et identités remarquables",
-    "cards": [
-      {
-        "type": "memo",
-        "tag": "Mémo — Étape 4",
-        "title": "Méthode développement",
-        "body": "• k(a + b) = ka + kb.\n• (a + b)(c + d) = ac + ad + bc + bd.\n• (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b².\n• (a + b)(a − b) = a² − b².\n• Après : réduire par degrés, surveiller les signes.\n\nInformations données : k(a + b) = ka + kb. (a + b)² = a² + 2ab + b². (a − b)² = a² − 2ab + b². (a + b)(a − b) = a² − b².",
-        "tip": "Double produit dans un carré."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "developpement",
-        "title": "Exercice 1 — Développement",
-        "prompt": "Une famille composée de 2 adultes et 5 enfants se rend au cinéma. Si on note a le tarif d'une place adulte et e le tarif d'une place enfant, comment peut-on exprimer le prix total à payer par cette famille ?",
-        "checklist": [
-          "Prix total = 2a + 5e."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "developpement",
-        "title": "Exercice 2 — Développement",
-        "prompt": "Développer les expressions suivantes, puis réduire.\nA = (2x − 1)(3x + 5)\nB = (3x + 4)²\nC = (x − 5)² − (x + 1)(3x − 2)",
-        "checklist": [
-          "A = (2x − 1)(3x + 5) = 6x² + 10x − 3x − 5 = 6x² + 7x − 5.",
-          "B = (3x + 4)² = 9x² + 24x + 16. Le double produit 2 × 3x × 4 = 24x.",
-          "C = (x − 5)² − (x + 1)(3x − 2).",
-          "D'abord (x − 5)² = x² − 10x + 25.",
-          "Puis (x + 1)(3x − 2) = 3x² + x − 2.",
-          "Donc C = x² − 10x + 25 − 3x² − x + 2 = −2x² − 11x + 27.",
-          "Piège : le moins devant la parenthèse change tous les signes."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "developpement",
-        "title": "Exercice 3 — Développement",
-        "prompt": "Identifier l'identité remarquable à utiliser et détailler a et b, puis développer.\nA = (x + 7)²\nB = (2x − 3)²\nC = (x + 4)(x − 4)",
-        "checklist": [
-          "A : (a + b)² avec a = x, b = 7, donc x² + 14x + 49.",
-          "B : (a − b)² avec a = 2x, b = 3, donc 4x² − 12x + 9.",
-          "C : (a + b)(a − b) avec a = x, b = 4, donc x² − 16."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "developpement",
-        "title": "Exercice 4 — Développement",
-        "prompt": "Développer, puis réduire :\nA = 3(2x − 5) + 4(x + 1)\nB = (x + 2)(x + 9)\nC = 5x(3x − 2)",
-        "checklist": [
-          "A = 6x − 15 + 4x + 4 = 10x − 11.",
-          "B = x² + 11x + 18.",
-          "C = 15x² − 10x."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      }
-    ]
-  },
-  {
-    "id": 5,
-    "title": "Factorisation",
-    "subtitle": "Facteur commun, parenthèse commune, différence de carrés",
-    "cards": [
-      {
-        "type": "memo",
-        "tag": "Mémo — Étape 5",
-        "title": "Méthode factorisation",
-        "body": "• Chercher le facteur commun à tous les termes.\n• ka + kb = k(a + b).\n• Parenthèse commune : la traiter comme un bloc.\n• a² − b² = (a − b)(a + b).\n• Réduire dans la seconde parenthèse, vérifier en redéveloppant.\n\nInformations données : on cherche un facteur commun. a² + 2ab + b² = (a + b)². a² − 2ab + b² = (a − b)². a² − b² = (a + b)(a − b).",
-        "tip": "Le résultat final est un produit."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "factorisation",
-        "title": "Exercice 1 — Factorisation",
-        "prompt": "Factoriser les expressions suivantes, puis réduire.\nA = 4(x + 5) + (x + 5)(3x − 2)\nB = (x − 3)² − 36",
-        "checklist": [
-          "A : facteur commun (x + 5), A = (x + 5)(4 + 3x − 2) = (x + 5)(3x + 2).",
-          "B : (x − 3)² − 36 = (x − 3)² − 6², différence de deux carrés.",
-          "B = (x − 3 + 6)(x − 3 − 6) = (x + 3)(x − 9).",
-          "Piège : 36, c'est 6², c'est ce qui permet l'identité."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "factorisation",
-        "title": "Exercice 2 — Factorisation",
-        "prompt": "Factoriser :\nA = 6x + 18\nB = 5x² + 10x\nC = 12x − 8",
-        "checklist": [
-          "A = 6(x + 3).",
-          "B = 5x(x + 2).",
-          "C = 4(3x − 2)."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "factorisation",
-        "title": "Exercice 3 — Factorisation",
-        "prompt": "Identifier l'identité remarquable à utiliser et détailler a et b, puis factoriser.\nA = x² + 10x + 25\nB = 9x² − 12x + 4\nC = x² − 49",
-        "checklist": [
-          "A : a² + 2ab + b² avec a = x, b = 5, donc (x + 5)².",
-          "B : a² − 2ab + b² avec a = 3x, b = 2, donc (3x − 2)².",
-          "C : a² − b² avec a = x, b = 7, donc (x + 7)(x − 7)."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "factorisation",
-        "title": "Exercice 4 — Factorisation",
-        "prompt": "Factoriser :\nA = (x + 2)(3x − 1) + (x + 2)(x + 5)\nB = x² + 6x + 9",
-        "checklist": [
-          "A = (x + 2)(3x − 1 + x + 5) = (x + 2)(4x + 4).",
-          "B = (x + 3)²."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      }
-    ]
-  },
-  {
-    "id": 6,
+    "id": 2,
     "title": "Équations et inéquations",
     "subtitle": "Premier degré, intervalles et signe négatif",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 6",
+        "tag": "Mémo — Étape 2",
         "title": "Méthode équations et inéquations",
         "body": "• Mêmes opérations des deux côtés.\n• Regrouper les x d’un côté, les constantes de l’autre.\n• Inéquation : la réponse est souvent x < a, x ≤ a, x > a ou x ≥ a.\n• Multiplier ou diviser par un négatif inverse le sens.\n• Vérifier par substitution.\n\nInformations données : on isole l'inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif change le sens de l'inégalité.",
         "tip": "Inversion seulement avec un négatif."
@@ -824,13 +572,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 7,
+    "id": 3,
     "title": "Équation produit nul",
     "subtitle": "Factoriser, produit nul et bilan du parcours",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 7",
+        "tag": "Mémo — Étape 3",
         "title": "Méthode produit nul",
         "body": "• A × B = 0 équivaut à A = 0 ou B = 0.\n• Tout ramener à zéro, puis factoriser.\n• Ne jamais diviser par x : on perdrait x = 0.\n• Différence de carrés : a² − b² = (a − b)(a + b).\n• Donner toutes les solutions et vérifier.\n\nInformations données : un produit est nul si et seulement si l'un de ses facteurs est nul. A × B = 0 équivaut à A = 0 ou B = 0.",
         "tip": "Produit nul : chaque facteur peut être nul."
@@ -882,137 +630,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 8,
-    "title": "Bilan calcul littéral",
-    "subtitle": "Développer et factoriser comme en évaluation",
-    "cards": [
-      {
-        "type": "memo",
-        "tag": "Mémo — Étape 8",
-        "title": "Calcul littéral en évaluation",
-        "body": "• Lire le verbe : développer ou factoriser.\n• Développer : produits intermédiaires, puis réduction.\n• Factoriser : facteur commun ou différence de carrés.\n• Contrôler avec x = 0 ou x = 1.",
-        "tip": "Forme demandée d’abord."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "bilan_litteral",
-        "title": "Exercice 1 — Bilan calcul littéral",
-        "prompt": "Développer les expressions suivantes, puis réduire.\nA = (2x − 1)(3x + 5)\nB = (3x + 4)²\nC = (x − 5)² − (x + 1)(3x − 2)",
-        "checklist": [
-          "A = 6x² + 10x − 3x − 5 = 6x² + 7x − 5.",
-          "B = 9x² + 24x + 16.",
-          "C = x² − 10x + 25 − (3x² − 2x + 3x − 2) = x² − 10x + 25 − 3x² − x + 2 = −2x² − 11x + 27."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "bilan_litteral",
-        "title": "Exercice 2 — Bilan calcul littéral",
-        "prompt": "Factoriser les expressions suivantes, puis réduire.\nA = 4(x + 5) + (x + 5)(3x − 2)\nB = (x − 3)² − 36",
-        "checklist": [
-          "A = (x + 5)(4 + 3x − 2) = (x + 5)(3x + 2).",
-          "B = (x − 3)² − 6² = (x − 3 + 6)(x − 3 − 6) = (x + 3)(x − 9)."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "bilan_litteral",
-        "title": "Exercice 3 — Bilan calcul littéral",
-        "prompt": "Identifier l'identité remarquable à utiliser et détailler a et b, puis développer.\nA = (x + 7)²\nB = (2x − 3)²\nC = (x + 4)(x − 4)",
-        "checklist": [
-          "A : (a + b)² avec a = x, b = 7, donc x² + 14x + 49.",
-          "B : (a − b)² avec a = 2x, b = 3, donc 4x² − 12x + 9.",
-          "C : (a + b)(a − b) avec a = x, b = 4, donc x² − 16."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "bilan_litteral",
-        "title": "Exercice 4 — Bilan calcul littéral",
-        "prompt": "Identifier l'identité remarquable à utiliser et détailler a et b, puis factoriser.\nA = x² + 10x + 25\nB = 9x² − 12x + 4\nC = x² − 49",
-        "checklist": [
-          "A : a² + 2ab + b² avec a = x, b = 5, donc (x + 5)².",
-          "B : a² − 2ab + b² avec a = 3x, b = 2, donc (3x − 2)².",
-          "C : a² − b² avec a = x, b = 7, donc (x + 7)(x − 7)."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      }
-    ]
-  },
-  {
-    "id": 9,
-    "title": "Bilan nombres et racines",
-    "subtitle": "Ensembles, fractions et calcul exact",
-    "cards": [
-      {
-        "type": "memo",
-        "tag": "Mémo — Étape 9",
-        "title": "Nombres et racines en évaluation",
-        "body": "• Simplifier avant de classer : √81 = 9.\n• Plus petit ensemble : ℕ, ℤ, 𝔻, ℚ, ℝ dans l’ordre.\n• Racines : extraire les carrés parfaits, résultat exact.\n• Encadrer avec les carrés parfaits voisins.",
-        "tip": "Exact d’abord, approché seulement si demandé."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "bilan_nombres",
-        "title": "Exercice 1 — Bilan nombres et racines",
-        "prompt": "Pour chaque nombre, indiquer le plus petit ensemble auquel il appartient parmi ℕ, ℤ, 𝔻, ℚ et ℝ. Aucune justification n'est demandée.\n−7 ; 3/4 ; 2/3 ; √81 ; √7",
-        "checklist": [
-          "−7 ∈ ℤ",
-          "3/4 = 0,75 ∈ 𝔻",
-          "2/3 ∈ ℚ",
-          "√81 = 9 ∈ ℕ",
-          "√7 ∈ ℝ."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "bilan_nombres",
-        "title": "Exercice 2 — Bilan nombres et racines",
-        "prompt": "Calculer et donner les résultats sous forme exacte, la plus simple possible. Faire apparaître les étapes.\nA = (−3√2)²\nB = √3 × √12\nC = 2√3 − 5√3",
-        "checklist": [
-          "A = 9 × 2 = 18.",
-          "B = √36 = 6.",
-          "C = −3√3."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "bilan_nombres",
-        "title": "Exercice 3 — Bilan nombres et racines",
-        "prompt": "Voici l'affirmation d'une élève : « Un nombre écrit sous forme de fraction ne peut pas être un nombre décimal. »\nDire si elle est vraie ou fausse et justifier. Si elle est fausse, donner un contre-exemple.",
-        "checklist": [
-          "Fausse.",
-          "Contre-exemple : 3/4 = 0,75, c'est une fraction et un nombre décimal.",
-          "Une fraction est décimale quand son écriture décimale est finie."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "bilan_nombres",
-        "title": "Exercice 4 — Bilan nombres et racines",
-        "prompt": "Encadrer √37 entre deux entiers consécutifs. La démarche doit être détaillée.",
-        "checklist": [
-          "6² = 36 et 7² = 49.",
-          "Comme 36 < 37 < 49, on a 6 < √37 < 7."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      }
-    ]
-  },
-  {
-    "id": 10,
+    "id": 4,
     "title": "Bilan équations",
     "subtitle": "Premier degré, inéquations, produit nul",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 10",
+        "tag": "Mémo — Étape 4",
         "title": "Équations en évaluation",
         "body": "• Premier degré : isoler x.\n• Inéquation : intervalle, inversion si négatif.\n• Produit nul : tout à zéro, factoriser, chaque facteur nul.\n• Vérifier toutes les solutions.",
         "tip": "Ne perdre aucune solution."
@@ -1066,76 +690,13 @@ const STEPS_DATA = [
     ]
   },
   {
-    "id": 11,
-    "title": "Bilan complet",
-    "subtitle": "Mélange type évaluation, méthode et contrôle",
-    "cards": [
-      {
-        "type": "memo",
-        "tag": "Mémo — Étape 11",
-        "title": "Méthode d’évaluation",
-        "body": "• Lire le verbe et la forme attendue.\n• Étapes intermédiaires visibles, signes lentement.\n• Résultat exact et simplifié.\n• Contrôler : substitution, recomposition, ordre de grandeur.",
-        "tip": "Consigne, calcul, contrôle, réponse."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "bilan_methode",
-        "title": "Exercice 1 — Bilan complet",
-        "prompt": "Développer les expressions suivantes, puis réduire.\nA = (2x − 1)(3x + 5)\nB = (3x + 4)²\nC = (x − 5)² − (x + 1)(3x − 2)",
-        "checklist": [
-          "A = 6x² + 10x − 3x − 5 = 6x² + 7x − 5.",
-          "B = 9x² + 24x + 16.",
-          "C = x² − 10x + 25 − (3x² − 2x + 3x − 2) = x² − 10x + 25 − 3x² − x + 2 = −2x² − 11x + 27."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "bilan_methode",
-        "title": "Exercice 2 — Bilan complet",
-        "prompt": "Pour chaque nombre, indiquer le plus petit ensemble auquel il appartient parmi ℕ, ℤ, 𝔻, ℚ et ℝ. Aucune justification n'est demandée.\n−7 ; 3/4 ; 2/3 ; √81 ; √7",
-        "checklist": [
-          "−7 ∈ ℤ",
-          "3/4 = 0,75 ∈ 𝔻",
-          "2/3 ∈ ℚ",
-          "√81 = 9 ∈ ℕ",
-          "√7 ∈ ℝ."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "bilan_methode",
-        "title": "Exercice 3 — Bilan complet",
-        "prompt": "En Grèce, le système de numération acrophonique est composé de 6 chiffres :\nI pour 1 ; Γ pour 5 ; Δ pour 10 ; Η pour 100 ; Χ pour 1 000 ; Μ pour 10 000.\nExemples : 8 = ΓIII ; 1 206 = ΧΗΗΓI.\nEn utilisant ces exemples, compléter les écritures des nombres suivants :\n127 = ?\n12 017 = ?",
-        "checklist": [
-          "127 = 100 + 10 + 10 + 5 + 1 + 1 = ΗΔΔΓII. 12 017 = 10 000 + 1 000 + 1 000 + 10 + 5 + 1 + 1 = ΜΧΧΔΓII.",
-          "C'est un système additif : on additionne la valeur de chaque symbole."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "bilan_methode",
-        "title": "Exercice 4 — Bilan complet",
-        "prompt": "Calculer et donner les résultats sous forme exacte, la plus simple possible. Faire apparaître les étapes.\nA = (−3√2)²\nB = √3 × √12\nC = 2√3 − 5√3",
-        "checklist": [
-          "A = 9 × 2 = 18.",
-          "B = √36 = 6.",
-          "C = −3√3."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      }
-    ]
-  },
-  {
-    "id": 12,
+    "id": 5,
     "title": "Les femmes dans les mathématiques",
     "subtitle": "Place des mathématiciennes, effet Matilda",
     "cards": [
       {
         "type": "memo",
-        "tag": "Mémo — Étape 12",
+        "tag": "Mémo — Étape 5",
         "title": "Les femmes dans les mathématiques",
         "body": "L'essentiel : les femmes sont très peu présentes dans les listes de mathématiciens célèbres, et le cours cherche pourquoi.\n• Appropriation de leur travail par des hommes.\n• Manque de reconnaissance, ignorance de leurs apports.\n• Barrières sociales, rôles imposés, stéréotypes de genre.\n• Accès refusé ou limité aux connaissances et à l'éducation.\n• Obstacles pour s'engager en mathématiques.\n• Invisibilisation.\n• Absence de modèles pour se projeter, donc moindre désir de s'y lancer.\n• Différences d'éducation et de socialisation.\n• L'EFFET MATILDA : le travail des femmes scientifiques est attribué à des hommes, ou passé sous silence.\nÀ retenir : ce n'est pas une question de capacité, mais d'accès, de reconnaissance et de modèles.",
         "tip": "Effet Matilda : le travail des femmes attribué à des hommes."
@@ -1183,6 +744,42 @@ const STEPS_DATA = [
         "checklist": [
           "Sans modèles féminins visibles en mathématiques, les filles peuvent moins se projeter dans cette voie, ce qui diminue le désir de s'y lancer.",
           "C'est un cercle : moins de femmes visibles, moins de vocations."
+        ],
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Rappel développement et factorisation",
+    "subtitle": "Vu avant la première évaluation, au cas où",
+    "cards": [
+      {
+        "type": "memo",
+        "tag": "Mémo — Étape 6",
+        "title": "Rappel : développer et factoriser",
+        "body": "L'essentiel : ce rappel couvre développement et factorisation, vus avant la première évaluation.\n• Développer : (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b² ; (a + b)(a − b) = a² − b².\n• Factoriser : chercher un facteur commun, ou une différence de deux carrés a² − b² = (a + b)(a − b).\n• Piège : le moins devant une parenthèse change tous les signes.\nÀ retenir : développer transforme un produit en somme, factoriser fait l'inverse.",
+        "tip": "Développer = produit vers somme. Factoriser = somme vers produit."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 1 — Rappel",
+        "prompt": "Développer puis réduire : A = (2x − 1)(3x + 5) ; B = (3x + 4)².",
+        "checklist": [
+          "A = 6x² + 10x − 3x − 5 = 6x² + 7x − 5.",
+          "B = 9x² + 24x + 16, le double produit vaut 2 × 3x × 4 = 24x."
+        ],
+        "tip": "Cherche sur ton ardoise, puis affiche la correction."
+      },
+      {
+        "type": "ardoise",
+        "natureId": "numeration",
+        "title": "Exercice 2 — Rappel",
+        "prompt": "Factoriser : A = 4(x + 5) + (x + 5)(3x − 2) ; B = (x − 3)² − 36.",
+        "checklist": [
+          "A : facteur commun (x + 5), A = (x + 5)(4 + 3x − 2) = (x + 5)(3x + 2).",
+          "B : 36 = 6², différence de deux carrés, B = (x + 3)(x − 9)."
         ],
         "tip": "Cherche sur ton ardoise, puis affiche la correction."
       }
