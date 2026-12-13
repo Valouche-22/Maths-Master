@@ -63,6 +63,10 @@ import {
 // Exercices repris des documents de cours et d’évaluation du semestre 1,
 // adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
 // ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -399,8 +403,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 1",
-        "title": "Méthode numération",
-        "body": "• ROMAIN : découper en milliers, centaines, dizaines, unités. IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900.\n• DÉCIMAL : la position donne la valeur. 10 unités d’un rang = 1 unité du rang supérieur.\n• CHIFFRE d’un rang : entre 0 et 9. NOMBRE d’unités d’un rang : peut être grand.\n• Décomposer : 3 708,42 = 3 000 + 700 + 8 + 4/10 + 2/100.",
+        "title": "Numération : romain et décimal",
+        "body": "L’essentiel : en romain, on découpe par rangs ; en décimal, c’est la position qui donne la valeur.\n• Romain — découper : milliers, centaines, dizaines, unités.\n• Romain — les soustractions à connaître : IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900.\n• Exemple : 47 = 40 + 7, donc 47 s’écrit XLVII.\n• Décimal — la position donne la valeur : dans 250, le 2 vaut 200 ; dans 2,5, il vaut 2.\n• Décimal — échange par 10 : 10 unités d’un rang = 1 unité du rang supérieur (10 dixièmes = 1 unité).\n• Chiffre d’un rang : un seul chiffre, entre 0 et 9. Exemple : dans 305,8, le chiffre des dixièmes est 8.\n• Nombre d’unités d’un rang : il peut être grand. Exemple : dans 305,8, le nombre de dixièmes est 3 058.\n• Décomposer pour voir les rangs : 3 708,42 = 3 000 + 700 + 8 + 4/10 + 2/100.\nÀ retenir : découper par rangs d’abord, calculer ensuite ; ne pas confondre chiffre et nombre de.",
         "tip": "Décompose d’abord, calcule ensuite."
       },
       {
@@ -524,15 +528,15 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "numeration",
         "title": "Exercices ardoise — Numération",
-        "prompt": "Fais les cinq exercices, puis compare à la correction.",
+        "prompt": "Sur ton ardoise, fais les 5 demandes dans l’ordre. 1) Écris en chiffres romains : 19 ; 99 ; 2 024. 2) Écris en chiffres décimaux : XIV ; LIX ; MCMXCIX. 3) Calcule et donne le résultat en chiffres romains : XVII + XXIII ; XL + IX ; L − XIV. 4) Décompose 3 708,42 en somme par rangs (milliers, centaines, unités, dixièmes, centièmes). 5) a. Décompose 604,08 sous la forme … × 100 + … × 1 + … × 1/100. b. Dans 47 005,008, donne le chiffre des dixièmes.",
         "checklist": [
-          "19 = XIX ; 99 = XCIX ; 2 024 = MMXXIV.",
-          "XIV = 14 ; LIX = 59 ; MCMXCIX = 1 999.",
-          "XVII + XXIII = XL ; XL + IX = XLIX ; L − XIV = XXXVI.",
-          "3 708,42 = 3 000 + 700 + 8 + 4/10 + 2/100.",
-          "604,08 = 6 × 100 + 4 × 1 + 8 × 1/100 ; dans 47 005,008, le chiffre des dixièmes est 0."
+          "1) 19 = XIX ; 99 = XCIX ; 2 024 = MMXXIV.",
+          "2) XIV = 14 ; LIX = 59 ; MCMXCIX = 1 999.",
+          "3) XVII + XXIII = XL ; XL + IX = XLIX ; L − XIV = XXXVI.",
+          "4) 3 708,42 = 3 000 + 700 + 8 + 4/10 + 2/100.",
+          "5) a. 604,08 = 6 × 100 + 4 × 1 + 8 × 1/100 ; b. dans 47 005,008, le chiffre des dixièmes est 0."
         ],
-        "tip": "Fais chaque calcul sur ardoise, puis compare ligne par ligne."
+        "tip": "Un rang à la fois : milliers, centaines, dizaines, unités. Vérifie ensuite ligne par ligne."
       }
     ]
   },
@@ -544,8 +548,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 2",
-        "title": "Classer un nombre",
-        "body": "• ℕ : entiers naturels. ℤ : entiers relatifs. 𝔻 : décimaux, écriture finie. ℚ : quotients d’entiers. ℝ : tous les réels.\n• Inclusions : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n• Simplifie d’abord : √81 = 9, √4 = 2.\n• 1/3 ∈ ℚ mais ∉ 𝔻 ; √7 ∈ ℝ mais ∉ ℚ.",
+        "title": "Classer un nombre dans le plus petit ensemble",
+        "body": "L’essentiel : on cherche le plus petit ensemble du nombre, en testant dans l’ordre ℕ, ℤ, 𝔻, ℚ, ℝ.\n• ℕ : les entiers naturels (0, 1, 2, 3…).\n• ℤ : les entiers relatifs, avec les négatifs (−7 ∈ ℤ, mais −7 ∉ ℕ).\n• 𝔻 : les décimaux, écriture finie après la virgule (3/4 = 0,75 ∈ 𝔻).\n• ℚ : les quotients d’entiers (1/3 ∈ ℚ, mais 1/3 ∉ 𝔻 car 0,333… ne se termine pas).\n• ℝ : tous les réels, y compris les irrationnels (√7 ∈ ℝ, mais √7 ∉ ℚ).\n• Les inclusions : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n• Étape 1 — simplifier d’abord : √81 = 9 et √4 = 2, ce sont des entiers.\n• Étape 2 — tester dans l’ordre et s’arrêter au premier ensemble qui convient.\nÀ retenir : simplifier, puis tester ℕ, ℤ, 𝔻, ℚ, ℝ dans cet ordre.",
         "tip": "Tester dans l’ordre ℕ, ℤ, 𝔻, ℚ, ℝ."
       },
       {
@@ -674,15 +678,15 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "ensembles",
         "title": "Exercices ardoise — Ensembles",
-        "prompt": "Donne le plus petit ensemble de chaque nombre et justifie.",
+        "prompt": "Donne le plus petit ensemble de chaque nombre, avec une courte justification. 1) −7. 2) 3/4. 3) 1/3. 4) √81, puis √7. 5) Vrai ou faux, en justifiant : a. √4 est irrationnel ; b. −3 ∈ ℕ ; c. ℚ ⊂ 𝔻 ; d. ℤ ⊂ ℝ.",
         "checklist": [
-          "−7 ∈ ℤ : entier négatif.",
-          "3/4 = 0,75 ∈ 𝔻 : écriture décimale finie.",
-          "1/3 ∈ ℚ : quotient d’entiers, mais écriture décimale infinie, donc pas dans 𝔻.",
-          "√81 = 9 ∈ ℕ ; √7 ∈ ℝ, irrationnel.",
-          "Vrai ou faux : √4 irrationnel, faux car √4 = 2 ; −3 ∈ ℕ, faux ; ℚ ⊂ 𝔻, faux ; ℤ ⊂ ℝ, vrai."
+          "1) −7 ∈ ℤ : entier négatif.",
+          "2) 3/4 = 0,75 ∈ 𝔻 : écriture décimale finie.",
+          "3) 1/3 ∈ ℚ : quotient d’entiers, mais écriture décimale infinie, donc pas dans 𝔻.",
+          "4) √81 = 9 ∈ ℕ ; √7 ∈ ℝ, irrationnel.",
+          "5) a. √4 irrationnel : faux, car √4 = 2 ; b. −3 ∈ ℕ : faux ; c. ℚ ⊂ 𝔻 : faux ; d. ℤ ⊂ ℝ : vrai."
         ],
-        "tip": "Fais chaque calcul sur ardoise, puis compare ligne par ligne."
+        "tip": "Simplifie d’abord (√81, √4), puis teste ℕ, ℤ, 𝔻, ℚ, ℝ dans cet ordre."
       }
     ]
   },
@@ -694,8 +698,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 3",
-        "title": "Méthode fractions",
-        "body": "• ÉGALITÉ : multiplier ou diviser haut et bas par le même nombre non nul.\n• ADDITION : même dénominateur, puis numérateurs.\n• MULTIPLICATION : numérateurs entre eux, dénominateurs entre eux.\n• DIVISION : multiplier par l’inverse.\n• Prendre a/b de Q : (Q ÷ b) × a.",
+        "title": "Fractions : les quatre opérations",
+        "body": "L’essentiel : même dénominateur pour additionner, produit en ligne pour multiplier, inverse pour diviser.\n• Égalité : multiplier ou diviser le numérateur et le dénominateur par le même nombre non nul ne change pas la fraction. Exemple : 18/24 = 3/4 (on divise par 6).\n• Addition et soustraction : d’abord le même dénominateur, ensuite on additionne les numérateurs.\n• Exemple pas à pas : 2/3 + 1/6 = 4/6 + 1/6 = 5/6.\n• Multiplication : numérateurs entre eux, dénominateurs entre eux. Exemple : 3/4 × 8/9 = 24/36 = 2/3.\n• Division : multiplier par l’inverse du diviseur. Exemple : 3/4 ÷ 2 = 3/4 × 1/2 = 3/8.\n• Prendre a/b d’une quantité Q : (Q ÷ b) × a. Exemple : 3/4 de 60 = (60 ÷ 4) × 3 = 45.\n• À la fin : toujours simplifier le résultat.\nÀ retenir : on n’additionne jamais les dénominateurs.",
         "tip": "Même dénominateur pour additionner, inverse pour diviser."
       },
       {
@@ -816,15 +820,15 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "fractions",
         "title": "Exercices ardoise — Fractions",
-        "prompt": "Calcule et simplifie chaque résultat.",
+        "prompt": "Calcule, puis simplifie chaque résultat. 1) Écris en fraction : 0,7 ; 1,23 ; 0,98. 2) Calcule : 2/3 + 1/6 ; 5/6 − 1/3. 3) Calcule : 3/4 × 8/9 ; 7 × 4/11. 4) Calcule 3/4 ÷ 2, puis écris 5/2 en écriture décimale. 5) a. Calcule 3/4 de 60. b. Calcule 1/3 + 5/12 + 1/6, puis dis ce qu’il manque pour faire 1.",
         "checklist": [
-          "0,7 = 7/10 ; 1,23 = 123/100 ; 0,98 = 98/100 = 49/50.",
-          "2/3 + 1/6 = 4/6 + 1/6 = 5/6 ; 5/6 − 1/3 = 5/6 − 2/6 = 1/2.",
-          "3/4 × 8/9 = 24/36 = 2/3 ; 7 × 4/11 = 28/11.",
-          "3/4 ÷ 2 = 3/4 × 1/2 = 3/8 ; 5/2 = 2,5.",
-          "3/4 de 60 = 45 ; 1/3 + 5/12 + 1/6 = 11/12, il manque 1/12 pour faire 1."
+          "1) 0,7 = 7/10 ; 1,23 = 123/100 ; 0,98 = 98/100 = 49/50.",
+          "2) 2/3 + 1/6 = 4/6 + 1/6 = 5/6 ; 5/6 − 1/3 = 5/6 − 2/6 = 1/2.",
+          "3) 3/4 × 8/9 = 24/36 = 2/3 ; 7 × 4/11 = 28/11.",
+          "4) 3/4 ÷ 2 = 3/4 × 1/2 = 3/8 ; 5/2 = 2,5.",
+          "5) a. 3/4 de 60 = 45 ; b. 1/3 + 5/12 + 1/6 = 11/12, il manque 1/12 pour faire 1."
         ],
-        "tip": "Fais chaque calcul sur ardoise, puis compare ligne par ligne."
+        "tip": "Même dénominateur pour additionner ou soustraire ; inverse pour diviser ; simplifie à la fin."
       }
     ]
   },
@@ -836,8 +840,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 4",
-        "title": "Méthode racines carrées",
-        "body": "• Pour a ≥ 0, √a ≥ 0 et (√a)² = a. √49 = 7.\n• Sommes : seulement même racine, √5 + 7√5 = 8√5.\n• Produits : √a × √b = √(a × b).\n• Simplifier : extraire un carré parfait, √12 = 2√3.\n• Encadrer avec les carrés parfaits voisins.",
+        "title": "Racines carrées : calculer et simplifier",
+        "body": "L’essentiel : √a est le nombre positif dont le carré vaut a ; on simplifie avant de calculer.\n• Définition : pour a ≥ 0, √a ≥ 0 et (√a)² = a. Exemple : √49 = 7 (pas −7).\n• Carré d’un produit : (−3√5)² = 9 × 5 = 45.\n• Sommes : on additionne seulement les racines du même nombre. Exemple : √5 + 7√5 = 8√5 ; √5 + √3 reste ainsi.\n• Produits : √a × √b = √(a × b). Exemple : √3 × √12 = √36 = 6.\n• Simplifier : faire apparaître un carré parfait. Exemple pas à pas : √12 = √(4 × 3) = √4 × √3 = 2√3.\n• Encadrer : comparer aux carrés parfaits voisins. Exemple : 36 < 37 < 49, donc 6 < √37 < 7.\n• Piège : la racine ne se distribue pas sur une somme : √(9 + 16) = 5, mais √9 + √16 = 7.\nÀ retenir : extraire le carré parfait, garder le résultat exact, ne jamais distribuer √ sur une addition.",
         "tip": "Extraire le carré parfait."
       },
       {
@@ -958,15 +962,15 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "racines",
         "title": "Exercices ardoise — Racines carrées",
-        "prompt": "Calcule sous forme exacte la plus simple.",
+        "prompt": "Calcule sous forme exacte la plus simple. 1) (√5)² ; (3√2)² ; (−2√3)² ; −2(√11)². 2) √5 + 7√5 ; puis √7 − 7√5 + 5√7 − 7√5. 3) √5 × √3 ; √12 × √3 ; 2√5 × 4√3. 4) Simplifie : √12 ; √45 ; √27 ; 5√75. 5) a. Compare √(16 + 9) et √16 + √9. b. Encadre √37 entre deux entiers consécutifs, en justifiant avec les carrés.",
         "checklist": [
-          "(√5)² = 5 ; (3√2)² = 18 ; (−2√3)² = 12 ; −2(√11)² = −22.",
-          "√5 + 7√5 = 8√5 ; √7 − 7√5 + 5√7 − 7√5 = 6√7 − 14√5.",
-          "√5 × √3 = √15 ; √12 × √3 = √36 = 6 ; 2√5 × 4√3 = 8√15.",
-          "√12 = 2√3 ; √45 = 3√5 ; √27 = 3√3 ; 5√75 = 25√3.",
-          "√(16 + 9) = 5 mais √16 + √9 = 7 ; 6 < √37 < 7 car 36 < 37 < 49."
+          "1) (√5)² = 5 ; (3√2)² = 18 ; (−2√3)² = 12 ; −2(√11)² = −22.",
+          "2) √5 + 7√5 = 8√5 ; √7 − 7√5 + 5√7 − 7√5 = 6√7 − 14√5.",
+          "3) √5 × √3 = √15 ; √12 × √3 = √36 = 6 ; 2√5 × 4√3 = 8√15.",
+          "4) √12 = 2√3 ; √45 = 3√5 ; √27 = 3√3 ; 5√75 = 25√3.",
+          "5) a. √(16 + 9) = 5 mais √16 + √9 = 7 ; b. 6 < √37 < 7 car 36 < 37 < 49."
         ],
-        "tip": "Fais chaque calcul sur ardoise, puis compare ligne par ligne."
+        "tip": "Regroupe les mêmes racines, extrais les carrés parfaits, et garde le résultat exact."
       }
     ]
   },
@@ -978,8 +982,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 5",
-        "title": "Méthode développement",
-        "body": "• k(a + b) = ka + kb.\n• (a + b)(c + d) = ac + ad + bc + bd.\n• (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b².\n• (a + b)(a − b) = a² − b².\n• Après : réduire par degrés, surveiller les signes.",
+        "title": "Développer : distributivité et identités remarquables",
+        "body": "L’essentiel : développer, c’est transformer un produit en somme, puis réduire.\n• Distributivité simple : k(a + b) = ka + kb. Exemple : 3(x + 5) = 3x + 15.\n• Double distributivité : (a + b)(c + d) = ac + ad + bc + bd (chaque terme fois chaque terme).\n• Exemple pas à pas : (x + 2)(3x − 1) = 3x² − x + 6x − 2 = 3x² + 5x − 2.\n• Carré d’une somme : (a + b)² = a² + 2ab + b². Le terme 2ab est le double produit.\n• Exemple : (x + 3)² = x² + 6x + 9 (double produit : 2 × x × 3 = 6x).\n• Carré d’une différence : (a − b)² = a² − 2ab + b².\n• Produit conjugué : (a + b)(a − b) = a² − b².\n• Après le développement : réduire par degrés (les x², puis les x, puis les constantes) et surveiller les signes.\nÀ retenir : dans un carré, ne pas oublier le double produit ; (x + 3)² ne vaut pas x² + 9.",
         "tip": "Double produit dans un carré."
       },
       {
@@ -1100,15 +1104,15 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "developpement",
         "title": "Exercices ardoise — Développement",
-        "prompt": "Développe et réduis chaque expression.",
+        "prompt": "Développe et réduis chaque expression. 1) 3(x + 5) + 2x ; 4(2x + 3) − x. 2) 5(x − 2) + 3x + 4 ; 2(3x + 7) − 4x + 1. 3) 4(2x − 5) − 3(x + 2) ; −2(3x − 4) + 5(x − 1). 4) (x + 4)² ; (x − 5)² ; (x + 6)(x − 6). 5) (2x − 1)(3x + 5) ; (3x + 4)².",
         "checklist": [
-          "3(x + 5) + 2x = 5x + 15 ; 4(2x + 3) − x = 7x + 12.",
-          "5(x − 2) + 3x + 4 = 8x − 6 ; 2(3x + 7) − 4x + 1 = 2x + 15.",
-          "4(2x − 5) − 3(x + 2) = 5x − 26 ; −2(3x − 4) + 5(x − 1) = −x + 3.",
-          "(x + 4)² = x² + 8x + 16 ; (x − 5)² = x² − 10x + 25 ; (x + 6)(x − 6) = x² − 36.",
-          "(2x − 1)(3x + 5) = 6x² + 7x − 5 ; (3x + 4)² = 9x² + 24x + 16."
+          "1) 3(x + 5) + 2x = 5x + 15 ; 4(2x + 3) − x = 7x + 12.",
+          "2) 5(x − 2) + 3x + 4 = 8x − 6 ; 2(3x + 7) − 4x + 1 = 2x + 15.",
+          "3) 4(2x − 5) − 3(x + 2) = 5x − 26 ; −2(3x − 4) + 5(x − 1) = −x + 3.",
+          "4) (x + 4)² = x² + 8x + 16 ; (x − 5)² = x² − 10x + 25 ; (x + 6)(x − 6) = x² − 36.",
+          "5) (2x − 1)(3x + 5) = 6x² + 7x − 5 ; (3x + 4)² = 9x² + 24x + 16."
         ],
-        "tip": "Fais chaque calcul sur ardoise, puis compare ligne par ligne."
+        "tip": "Écris les produits intermédiaires, réduis par degrés, et n’oublie pas le double produit dans les carrés."
       }
     ]
   },
@@ -1120,8 +1124,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 6",
-        "title": "Méthode factorisation",
-        "body": "• Chercher le facteur commun à tous les termes.\n• ka + kb = k(a + b).\n• Parenthèse commune : la traiter comme un bloc.\n• a² − b² = (a − b)(a + b).\n• Réduire dans la seconde parenthèse, vérifier en redéveloppant.",
+        "title": "Factoriser : retrouver un produit",
+        "body": "L’essentiel : factoriser, c’est l’inverse de développer : on transforme une somme en produit.\n• Étape 1 — chercher ce qui est commun à tous les termes : un nombre, un x, ou une parenthèse entière.\n• Étape 2 — mettre ce facteur commun devant : ka + kb = k(a + b).\n• Exemple pas à pas : dans 4x² − 8x, le facteur commun est 4x, donc 4x² − 8x = 4x(x − 2).\n• Parenthèse commune : la traiter comme un bloc. Exemple : (x + 2)(x − 5) + 3x(x + 2) = (x + 2)[(x − 5) + 3x] = (x + 2)(4x − 5).\n• Différence de deux carrés : a² − b² = (a − b)(a + b). Exemple : x² − 49 = (x − 7)(x + 7).\n• Étape 3 — réduire dans la seconde parenthèse.\n• Étape 4 — vérifier en redéveloppant : on doit retrouver l’expression de départ.\nÀ retenir : le résultat final est un produit, pas une somme.",
         "tip": "Le résultat final est un produit."
       },
       {
@@ -1242,15 +1246,15 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "factorisation",
         "title": "Exercices ardoise — Factorisation",
-        "prompt": "Factorise et réduis chaque expression.",
+        "prompt": "Factorise et réduis chaque expression ; le résultat doit être un produit. 1) 2x² − 6x ; 3x² + 6x ; 5x² + 15x. 2) (x + 3)(x − 6) + 4x(x + 3). 3) (x − 1)² + (x − 1)(3x + 7). 4) (3x − 2)² − (3x − 2)(x + 5). 5) 25x² − 49 ; (x − 3)² − 36.",
         "checklist": [
-          "2x² − 6x = 2x(x − 3) ; 3x² + 6x = 3x(x + 2) ; 5x² + 15x = 5x(x + 3).",
-          "(x + 3)(x − 6) + 4x(x + 3) = (x + 3)(5x − 6).",
-          "(x − 1)² + (x − 1)(3x + 7) = (x − 1)(4x + 6).",
-          "(3x − 2)² − (3x − 2)(x + 5) = (3x − 2)(2x − 7).",
-          "25x² − 49 = (5x − 7)(5x + 7) ; (x − 3)² − 36 = (x − 9)(x + 3)."
+          "1) 2x² − 6x = 2x(x − 3) ; 3x² + 6x = 3x(x + 2) ; 5x² + 15x = 5x(x + 3).",
+          "2) (x + 3)(x − 6) + 4x(x + 3) = (x + 3)(5x − 6).",
+          "3) (x − 1)² + (x − 1)(3x + 7) = (x − 1)(4x + 6).",
+          "4) (3x − 2)² − (3x − 2)(x + 5) = (3x − 2)(2x − 7).",
+          "5) 25x² − 49 = (5x − 7)(5x + 7) ; (x − 3)² − 36 = (x − 9)(x + 3)."
         ],
-        "tip": "Fais chaque calcul sur ardoise, puis compare ligne par ligne."
+        "tip": "Cherche d’abord le facteur commun ou la différence de deux carrés, puis réduis la seconde parenthèse."
       }
     ]
   },
@@ -1262,8 +1266,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 7",
-        "title": "Méthode équations et inéquations",
-        "body": "• Mêmes opérations des deux côtés.\n• Regrouper les x d’un côté, les constantes de l’autre.\n• Inéquation : la réponse est souvent x < a, x ≤ a, x > a ou x ≥ a.\n• Multiplier ou diviser par un négatif inverse le sens.\n• Vérifier par substitution.",
+        "title": "Équations et inéquations du premier degré",
+        "body": "L’essentiel : isoler x en faisant la même opération des deux côtés.\n• Étape 1 — regrouper les x d’un côté, les constantes de l’autre.\n• Étape 2 — réduire chaque côté.\n• Étape 3 — diviser par le coefficient de x.\n• Exemple pas à pas : 2x + 6 = 14, donc 2x = 8, donc x = 4.\n• Inéquation : même méthode, mais la réponse est un ensemble : x < a, x ≤ a, x > a ou x ≥ a.\n• Piège : multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité.\n• Exemple : −2x < 6 donne x > −3 (on divise par −2, le < devient >).\n• Étape 4 — vérifier en remplaçant x par la valeur trouvée (substitution).\nÀ retenir : même opération des deux côtés ; inversion du sens seulement avec un négatif.",
         "tip": "Inversion seulement avec un négatif."
       },
       {
@@ -1384,15 +1388,15 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "equations",
         "title": "Exercices ardoise — Équations et inéquations",
-        "prompt": "Résous chaque équation ou inéquation.",
+        "prompt": "Résous chaque équation ou inéquation. 1) x + 4 = 8 − x. 2) 5 + 4x = 3x − 7 ; −x + 4 = 3x − 6. 3) 2x + 3 = 5x − 6. 4) x + 5 < 7 ; 2x + 4 < 7 − x. 5) −x + 4 ≥ 2x − 1 ; 5 ≤ 3x − 7.",
         "checklist": [
-          "x + 4 = 8 − x donne 2x = 4, donc x = 2.",
-          "5 + 4x = 3x − 7 donne x = −12 ; −x + 4 = 3x − 6 donne x = 5/2.",
-          "2x + 3 = 5x − 6 donne −3x = −9, donc x = 3.",
-          "x + 5 < 7 donne x < 2 ; 2x + 4 < 7 − x donne x < 1.",
-          "−x + 4 ≥ 2x − 1 donne −3x ≥ −5, donc x ≤ 5/3 ; 5 ≤ 3x − 7 donne x ≥ 4."
+          "1) x + 4 = 8 − x donne 2x = 4, donc x = 2.",
+          "2) 5 + 4x = 3x − 7 donne x = −12 ; −x + 4 = 3x − 6 donne x = 5/2.",
+          "3) 2x + 3 = 5x − 6 donne −3x = −9, donc x = 3.",
+          "4) x + 5 < 7 donne x < 2 ; 2x + 4 < 7 − x donne x < 1.",
+          "5) −x + 4 ≥ 2x − 1 donne −3x ≥ −5, donc x ≤ 5/3 ; 5 ≤ 3x − 7 donne x ≥ 4."
         ],
-        "tip": "Fais chaque calcul sur ardoise, puis compare ligne par ligne."
+        "tip": "Regroupe les x d’un côté ; si tu divises par un négatif, inverse le sens de l’inégalité."
       }
     ]
   },
@@ -1404,8 +1408,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 8",
-        "title": "Méthode produit nul",
-        "body": "• A × B = 0 équivaut à A = 0 ou B = 0.\n• Tout ramener à zéro, puis factoriser.\n• Ne jamais diviser par x : on perdrait x = 0.\n• Différence de carrés : a² − b² = (a − b)(a + b).\n• Donner toutes les solutions et vérifier.",
+        "title": "Équation produit nul : toutes les solutions",
+        "body": "L’essentiel : un produit est nul exactement quand l’un de ses facteurs est nul.\n• La règle : A × B = 0 équivaut à A = 0 ou B = 0.\n• Étape 1 — tout ramener à zéro (un membre égal à 0).\n• Étape 2 — factoriser : facteur commun ou différence de carrés, a² − b² = (a − b)(a + b).\n• Étape 3 — écrire une équation par facteur et résoudre chacune.\n• Exemple pas à pas : (x − 2)(x + 5) = 0 donne x − 2 = 0 ou x + 5 = 0, donc x = 2 ou x = −5.\n• Cas d’un carré : (x + 1)² = 9 donne x + 1 = 3 ou x + 1 = −3, donc x = 2 ou x = −4.\n• Piège : ne jamais diviser par x, on perdrait la solution x = 0.\n• Étape 4 — donner toutes les solutions et vérifier par substitution.\nÀ retenir : zéro d’un côté, un produit de l’autre, puis chaque facteur égal à zéro.",
         "tip": "Produit nul : chaque facteur peut être nul."
       },
       {
@@ -1526,15 +1530,15 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "produit_nul",
         "title": "Exercices ardoise — Produit nul et bilan",
-        "prompt": "Résous chaque équation, toutes les solutions.",
+        "prompt": "Résous chaque équation et donne toutes les solutions. 1) (4x − 8)(x + 3) = 0. 2) (x − 6)(2x + 7) = 0 ; 3x(x − 4) = 0. 3) x² − 7x = 0 ; 4x² − 36 = 0. 4) 9x² − 25 = 0. 5) (3x + 1)² = 16.",
         "checklist": [
-          "(4x − 8)(x + 3) = 0 donne x = 2 ou x = −3.",
-          "(x − 6)(2x + 7) = 0 donne x = 6 ou x = −7/2 ; 3x(x − 4) = 0 donne x = 0 ou x = 4.",
-          "x² − 7x = x(x − 7) = 0 donne x = 0 ou x = 7 ; 4x² − 36 = 0 donne x = 3 ou x = −3.",
-          "9x² − 25 = (3x − 5)(3x + 5) = 0 donne x = 5/3 ou x = −5/3.",
-          "(3x + 1)² = 16 donne 3x + 1 = 4 ou −4, donc x = 1 ou x = −5/3."
+          "1) (4x − 8)(x + 3) = 0 donne x = 2 ou x = −3.",
+          "2) (x − 6)(2x + 7) = 0 donne x = 6 ou x = −7/2 ; 3x(x − 4) = 0 donne x = 0 ou x = 4.",
+          "3) x² − 7x = x(x − 7) = 0 donne x = 0 ou x = 7 ; 4x² − 36 = 0 donne x = 3 ou x = −3.",
+          "4) 9x² − 25 = (3x − 5)(3x + 5) = 0 donne x = 5/3 ou x = −5/3.",
+          "5) (3x + 1)² = 16 donne 3x + 1 = 4 ou −4, donc x = 1 ou x = −5/3."
         ],
-        "tip": "Fais chaque calcul sur ardoise, puis compare ligne par ligne."
+        "tip": "Tout à zéro, factorise, puis chaque facteur égal à zéro. Ne divise jamais par x."
       }
     ]
   }
@@ -2423,8 +2427,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Bilan 1",
-        "title": "Calcul littéral en évaluation",
-        "body": "• Lire le verbe : développer ou factoriser.\n• Développer : produits intermédiaires, puis réduction.\n• Factoriser : facteur commun ou différence de carrés.\n• Contrôler avec x = 0 ou x = 1.",
+        "title": "Calcul littéral en évaluation : développer ou factoriser",
+        "body": "L’essentiel : le verbe de la consigne dit la forme attendue ; on ne mélange pas les deux.\n• Lire le verbe d’abord : développer donne une somme réduite, factoriser donne un produit.\n• Traduire une situation : 3 adultes à a euros et 4 enfants à e euros coûtent 3a + 4e euros.\n• Développer : écrire les produits intermédiaires, puis réduire par degrés.\n• Identités à reconnaître : (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², (a + b)(a − b) = a² − b².\n• Factoriser : chercher un facteur commun, une parenthèse commune, ou une différence de deux carrés.\n• Exemple : x² − 25 = x² − 5² = (x − 5)(x + 5).\n• Contrôler : remplacer x par 0 ou par 1 dans l’expression de départ et dans le résultat ; on doit trouver pareil.\nÀ retenir : forme demandée d’abord, calcul ensuite, contrôle à la fin.",
         "tip": "Forme demandée d’abord."
       },
       {
@@ -2545,15 +2549,15 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_litteral",
         "title": "Exercices ardoise — Bilan littéral",
-        "prompt": "Fais chaque calcul comme en évaluation.",
+        "prompt": "Fais les 5 demandes comme en évaluation. 1) Une famille de 2 adultes et 5 enfants va au cinéma ; le prix adulte est a euros, le prix enfant est e euros : écris le prix total. 2) Développe et réduis (2x − 1)(3x + 5), en écrivant les produits intermédiaires. 3) Développe et réduis (3x + 4)². 4) Développe et réduis (x − 5)² − (x + 1)(3x − 2). 5) Factorise et réduis : a. 4(x + 5) + (x + 5)(3x − 2) ; b. (x − 3)² − 36.",
         "checklist": [
-          "Prix de 2 adultes et 5 enfants : 2a + 5e.",
-          "(2x − 1)(3x + 5) = 6x² + 10x − 3x − 5 = 6x² + 7x − 5.",
-          "(3x + 4)² = 9x² + 24x + 16.",
-          "(x − 5)² − (x + 1)(3x − 2) = −2x² − 11x + 27.",
-          "4(x + 5) + (x + 5)(3x − 2) = (x + 5)(3x + 2) ; (x − 3)² − 36 = (x − 9)(x + 3)."
+          "1) Prix de 2 adultes et 5 enfants : 2a + 5e.",
+          "2) (2x − 1)(3x + 5) = 6x² + 10x − 3x − 5 = 6x² + 7x − 5.",
+          "3) (3x + 4)² = 9x² + 24x + 16.",
+          "4) (x − 5)² − (x + 1)(3x − 2) = −2x² − 11x + 27.",
+          "5) a. 4(x + 5) + (x + 5)(3x − 2) = (x + 5)(3x + 2) ; b. (x − 3)² − 36 = (x − 9)(x + 3)."
         ],
-        "tip": "Fais chaque calcul sur ardoise, puis compare ligne par ligne."
+        "tip": "Lis le verbe : développer donne une somme, factoriser donne un produit. Contrôle avec x = 0 si tu as un doute."
       }
     ]
   },
@@ -2566,7 +2570,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Bilan 2",
         "title": "Nombres et racines en évaluation",
-        "body": "• Simplifier avant de classer : √81 = 9.\n• Plus petit ensemble : ℕ, ℤ, 𝔻, ℚ, ℝ dans l’ordre.\n• Racines : extraire les carrés parfaits, résultat exact.\n• Encadrer avec les carrés parfaits voisins.",
+        "body": "L’essentiel : simplifier avant de classer, et garder le résultat exact.\n• Plus petit ensemble : tester dans l’ordre ℕ, ℤ, 𝔻, ℚ, ℝ.\n• Simplifier d’abord : √81 = 9 ∈ ℕ, √49 = 7 ; 3/4 = 0,75 ∈ 𝔻 ; 1/3 ∈ ℚ ; √7 ∈ ℝ.\n• Racines — sommes : seulement le même nombre sous la racine, par exemple √5 + 2√5 = 3√5.\n• Racines — produits et carrés : √a × √b = √(a × b) et (k√a)² = k² × a. Exemple : (2√3)² = 4 × 3 = 12.\n• Racines — simplifier : extraire le carré parfait, par exemple √12 = √(4 × 3) = 2√3.\n• Encadrer : carrés parfaits voisins, par exemple 16 < 20 < 25, donc 4 < √20 < 5.\n• Fractions : même dénominateur pour additionner, produit en ligne pour multiplier, simplifier à la fin.\n• Piège : √(16 + 9) = 5, alors que √16 + √9 = 7.\nÀ retenir : exact d’abord, valeur approchée seulement si elle est demandée.",
         "tip": "Exact d’abord, approché seulement si demandé."
       },
       {
@@ -2687,15 +2691,15 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_racines",
         "title": "Exercices ardoise — Nombres et racines",
-        "prompt": "Classe et calcule sous forme exacte.",
+        "prompt": "Classe et calcule sous forme exacte. 1) Donne le plus petit ensemble de : −7 ; 3/4 ; 1/3 ; √81 ; √7. 2) Calcule : (−3√2)² ; √3 × √12 ; 2√3 − 5√3. 3) Encadre √37 entre deux entiers consécutifs, en justifiant avec les carrés. 4) a. Compare √(16 + 9) et √16 + √9. b. Donne √49. 5) Calcule et simplifie : 2/3 + 1/6 ; 3/4 × 8/9 ; 18/24.",
         "checklist": [
-          "−7 ∈ ℤ ; 3/4 = 0,75 ∈ 𝔻 ; 1/3 ∈ ℚ ; √81 = 9 ∈ ℕ ; √7 ∈ ℝ.",
-          "(−3√2)² = 18 ; √3 × √12 = √36 = 6 ; 2√3 − 5√3 = −3√3.",
-          "36 < 37 < 49, donc 6 < √37 < 7.",
-          "√(16 + 9) = 5, alors que √16 + √9 = 7 ; √49 = 7.",
-          "2/3 + 1/6 = 5/6 ; 3/4 × 8/9 = 2/3 ; 18/24 = 3/4."
+          "1) −7 ∈ ℤ ; 3/4 = 0,75 ∈ 𝔻 ; 1/3 ∈ ℚ ; √81 = 9 ∈ ℕ ; √7 ∈ ℝ.",
+          "2) (−3√2)² = 18 ; √3 × √12 = √36 = 6 ; 2√3 − 5√3 = −3√3.",
+          "3) 36 < 37 < 49, donc 6 < √37 < 7.",
+          "4) a. √(16 + 9) = 5, alors que √16 + √9 = 7 ; b. √49 = 7.",
+          "5) 2/3 + 1/6 = 5/6 ; 3/4 × 8/9 = 2/3 ; 18/24 = 3/4."
         ],
-        "tip": "Fais chaque calcul sur ardoise, puis compare ligne par ligne."
+        "tip": "Simplifie avant de classer ; résultat exact, pas de valeur approchée."
       }
     ]
   },
@@ -2707,8 +2711,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Bilan 3",
-        "title": "Numération en évaluation",
-        "body": "• Identifier le système : additif, romain mixte, ou positionnel.\n• Romain : découper par rangs.\n• Décimal : position, échange par 10, zéro de rang.\n• Recomposer pour vérifier.",
+        "title": "Numération en évaluation : identifier le système",
+        "body": "L’essentiel : d’abord identifier le système, ensuite seulement convertir ou décomposer.\n• Égyptien : système additif, on répète les symboles et on additionne.\n• Romain : système mixte, addition et soustraction ; découper par rangs (milliers, centaines, dizaines, unités).\n• Romain — soustractions : IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900.\n• Décimal : système positionnel, la position donne la valeur, échange par 10, le zéro garde un rang vide.\n• Chiffre ≠ nombre de : dans 305,8, le chiffre des dixièmes est 8, le nombre de dixièmes est 3 058.\n• Décomposer : 3 708,42 = 3 000 + 700 + 8 + 4/10 + 2/100.\n• Maya : système positionnel en base 20 ; 1 tun = 360 jours, 1 winal = 20 jours, 1 kin = 1 jour.\n• Vérifier en recomposant : la décomposition doit redonner le nombre de départ.\nÀ retenir : système, rangs, décomposition, recomposition pour contrôler.",
         "tip": "Système, rangs, décomposition."
       },
       {
@@ -2829,15 +2833,15 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_numeration",
         "title": "Exercices ardoise — Numération",
-        "prompt": "Convertis et décompose.",
+        "prompt": "Convertis et décompose. 1) Écris en chiffres romains : 4 ; 19 ; 47 ; 99 ; 3 999. 2) Écris en chiffres décimaux : XIV ; CDXLIV ; MMXXIII ; MCMXCIX. 3) Dans 305,8, donne : a. le chiffre des dizaines ; b. le nombre de dizaines ; c. le nombre de dixièmes. 4) Décompose 3 708,42 en somme par rangs. 5) a. Décompose 604,08 sous la forme … × 100 + … × 1 + … × 1/100. b. En numération maya, convertis en jours : 2 tuns + 5 winals + 10 kins (1 tun = 360 jours, 1 winal = 20 jours, 1 kin = 1 jour).",
         "checklist": [
-          "4 = IV ; 19 = XIX ; 47 = XLVII ; 99 = XCIX ; 3 999 = MMMCMXCIX.",
-          "XIV = 14 ; CDXLIV = 444 ; MMXXIII = 2 023 ; MCMXCIX = 1 999.",
-          "Dans 305,8 : chiffre des dizaines 0, nombre de dizaines 30, nombre de dixièmes 3 058.",
-          "3 708,42 = 3 000 + 700 + 8 + 4/10 + 2/100.",
-          "604,08 = 6 × 100 + 4 × 1 + 8 × 1/100 ; 2 tuns + 5 winals + 10 kins = 720 + 100 + 10 = 830 jours."
+          "1) 4 = IV ; 19 = XIX ; 47 = XLVII ; 99 = XCIX ; 3 999 = MMMCMXCIX.",
+          "2) XIV = 14 ; CDXLIV = 444 ; MMXXIII = 2 023 ; MCMXCIX = 1 999.",
+          "3) Dans 305,8 : a. chiffre des dizaines 0 ; b. nombre de dizaines 30 ; c. nombre de dixièmes 3 058.",
+          "4) 3 708,42 = 3 000 + 700 + 8 + 4/10 + 2/100.",
+          "5) a. 604,08 = 6 × 100 + 4 × 1 + 8 × 1/100 ; b. 2 tuns + 5 winals + 10 kins = 720 + 100 + 10 = 830 jours."
         ],
-        "tip": "Fais chaque calcul sur ardoise, puis compare ligne par ligne."
+        "tip": "Découpe par rangs, puis recompose pour vérifier ta conversion."
       }
     ]
   },
@@ -2849,8 +2853,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Bilan 4",
-        "title": "Équations en évaluation",
-        "body": "• Premier degré : isoler x.\n• Inéquation : intervalle, inversion si négatif.\n• Produit nul : tout à zéro, factoriser, chaque facteur nul.\n• Vérifier toutes les solutions.",
+        "title": "Équations en évaluation : ne perdre aucune solution",
+        "body": "L’essentiel : trois situations, trois réflexes — isoler, encadrer, factoriser.\n• Premier degré : regrouper les x, puis isoler x (même opération des deux côtés).\n• Inéquation : même méthode, réponse en x < a, x ≤ a, x > a ou x ≥ a ; diviser par un négatif inverse le sens.\n• Produit nul : tout ramener à zéro, factoriser, puis chaque facteur égal à zéro.\n• Différence de carrés : a² − b² = (a − b)(a + b), utile pour factoriser après avoir tout ramené à zéro.\n• Carré égal à un nombre : deux cas, par exemple (x + 1)² = 9 donne x + 1 = 3 ou x + 1 = −3.\n• Ne jamais diviser par x : on perdrait la solution x = 0.\n• Vérifier toutes les solutions par substitution.\nÀ retenir : une équation produit nul a souvent deux solutions ; les donner toutes.",
         "tip": "Ne perdre aucune solution."
       },
       {
@@ -2971,15 +2975,15 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_equations",
         "title": "Exercices ardoise — Équations bilan",
-        "prompt": "Résous chaque équation ou inéquation.",
+        "prompt": "Résous chaque équation ou inéquation, toutes les solutions. 1) x + 4 = 8 − x ; 5 + 4x = 3x − 7. 2) 2x + 4 < 7 − x ; −x + 4 ≥ 2x − 1. 3) (x − 6)(2x + 7) = 0. 4) 4x² − 36 = 0 ; x² − 8x + 9 = 9. 5) 9x² − 20 = 5 ; (3x + 1)² = 16.",
         "checklist": [
-          "x + 4 = 8 − x donne x = 2 ; 5 + 4x = 3x − 7 donne x = −12.",
-          "2x + 4 < 7 − x donne x < 1 ; −x + 4 ≥ 2x − 1 donne x ≤ 5/3.",
-          "(x − 6)(2x + 7) = 0 donne x = 6 ou x = −7/2.",
-          "4x² − 36 = 0 donne x = 3 ou x = −3 ; x² − 8x + 9 = 9 donne x = 0 ou x = 8.",
-          "9x² − 20 = 5 donne 9x² = 25, donc x = 5/3 ou x = −5/3 ; (3x + 1)² = 16 donne x = 1 ou x = −5/3."
+          "1) x + 4 = 8 − x donne x = 2 ; 5 + 4x = 3x − 7 donne x = −12.",
+          "2) 2x + 4 < 7 − x donne x < 1 ; −x + 4 ≥ 2x − 1 donne x ≤ 5/3.",
+          "3) (x − 6)(2x + 7) = 0 donne x = 6 ou x = −7/2.",
+          "4) 4x² − 36 = 0 donne x = 3 ou x = −3 ; x² − 8x + 9 = 9 donne x = 0 ou x = 8.",
+          "5) 9x² − 20 = 5 donne 9x² = 25, donc x = 5/3 ou x = −5/3 ; (3x + 1)² = 16 donne x = 1 ou x = −5/3."
         ],
-        "tip": "Fais chaque calcul sur ardoise, puis compare ligne par ligne."
+        "tip": "Premier degré : isole x. Produit nul : tout à zéro, factorise, chaque facteur nul."
       }
     ]
   },
@@ -2991,8 +2995,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Bilan 5",
-        "title": "Méthode d’évaluation",
-        "body": "• Lire le verbe et la forme attendue.\n• Étapes intermédiaires visibles, signes lentement.\n• Résultat exact et simplifié.\n• Contrôler : substitution, recomposition, ordre de grandeur.",
+        "title": "Méthode d’évaluation : consigne, calcul, contrôle",
+        "body": "L’essentiel : lire la consigne, calculer par étapes visibles, contrôler avant de conclure.\n• Étape 1 — lire le verbe et la forme attendue : développer (somme), factoriser (produit), résoudre (solutions), simplifier (forme exacte).\n• Étape 2 — écrire les étapes intermédiaires, une ligne par transformation.\n• Étape 3 — traiter les signes lentement, surtout devant une parenthèse et dans un double produit.\n• Étape 4 — donner un résultat exact et simplifié (fraction simplifiée, racine simplifiée).\n• Étape 5 — contrôler : substitution (x = 0 ou x = 1), recomposition, ou ordre de grandeur.\n• Exemple de contrôle : (x + 2)(x + 3) = x² + 5x + 6 ; pour x = 0, les deux formes donnent 6.\nÀ retenir : consigne, calcul, contrôle, réponse — dans cet ordre.",
         "tip": "Consigne, calcul, contrôle, réponse."
       },
       {
@@ -3113,15 +3117,15 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "bilan_methode",
         "title": "Exercices ardoise — Bilan complet",
-        "prompt": "Enchaîne les cinq calculs sans regarder la correction.",
+        "prompt": "Enchaîne les 5 demandes sans regarder la correction. 1) Développe et réduis (3x − 4)(x + 2) + 2(2x − 5). 2) Factorise et réduis (x + 3)(x − 6) + 4x(x + 3). 3) a. Simplifie √45. b. Calcule √3 × √12. c. Encadre √37 entre deux entiers consécutifs. 4) a. Calcule et simplifie 1/3 + 5/12 + 1/6. b. Calcule 3/4 de 60. 5) Résous (2x + 10)(2x − 6) = 0, puis contrôle la solution x = 3 par substitution.",
         "checklist": [
-          "(3x − 4)(x + 2) + 2(2x − 5) = 3x² + 6x − 18.",
-          "(x + 3)(x − 6) + 4x(x + 3) = (x + 3)(5x − 6).",
-          "√45 = 3√5 ; √3 × √12 = 6 ; 6 < √37 < 7.",
-          "1/3 + 5/12 + 1/6 = 11/12 ; 3/4 de 60 = 45.",
-          "(2x + 10)(2x − 6) = 0 donne x = −5 ou x = 3 ; contrôle pour x = 3 : 16 × 0 = 0."
+          "1) (3x − 4)(x + 2) + 2(2x − 5) = 3x² + 6x − 18.",
+          "2) (x + 3)(x − 6) + 4x(x + 3) = (x + 3)(5x − 6).",
+          "3) a. √45 = 3√5 ; b. √3 × √12 = 6 ; c. 6 < √37 < 7.",
+          "4) a. 1/3 + 5/12 + 1/6 = 11/12 ; b. 3/4 de 60 = 45.",
+          "5) (2x + 10)(2x − 6) = 0 donne x = −5 ou x = 3 ; contrôle pour x = 3 : 16 × 0 = 0."
         ],
-        "tip": "Fais chaque calcul sur ardoise, puis compare ligne par ligne."
+        "tip": "Une demande à la fois, étapes visibles, contrôle à la fin."
       }
     ]
   }
@@ -5754,7 +5758,7 @@ function StepPlayer({ step, totalSteps, allSteps, onClose, onComplete, onRecordR
                   )}
                 </div>
 
-                <p className="text-base sm:text-lg font-medium text-[#1C1917] leading-relaxed">{card.prompt}</p>
+                <p className="text-base sm:text-lg font-medium text-[#1C1917] leading-relaxed whitespace-pre-line">{card.prompt}</p>
 
                 {!ardoiseRevealed ? (
                   <button
