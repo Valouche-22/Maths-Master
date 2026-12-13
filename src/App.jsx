@@ -4697,7 +4697,7 @@ const EVAL_CATALOG = [
 ];
 
 export default function App() {
-  const [topic, setTopic] = useState(loadSavedTopic); // 'natures' | 'phrases'
+  const [topic, setTopic] = useState('natures');
   const [tab, setTab] = useState('parcours'); // 'parcours' | 'fiches' | 'examen'
   const [allProgress, setAllProgress] = useState(loadAllProgress);
   const [activeStepId, setActiveStepId] = useState(null);
@@ -5057,10 +5057,10 @@ export default function App() {
                 <div className="space-y-3">
                   <div>
                     <h1 className="text-xl sm:text-2xl font-bold text-[#1C1917]">
-                      'Parcours unique : tous les maths'
+                      Parcours : Tous les maths
                     </h1>
                     <p className="text-xs sm:text-sm text-stone-500 mt-1">
-                      'Petit rappel au début de chaque étape, puis les exercices repris des fiches de Moodle, à faire sur ardoise.'
+                      Un rappel, puis les exercices de Moodle, à faire sur ardoise.
                     </p>
                   </div>
                   <div className="flex items-center justify-between text-sm text-stone-500">
