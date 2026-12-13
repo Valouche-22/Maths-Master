@@ -115,6 +115,10 @@ import {
 // Exercices repris des documents de cours et d’évaluation du semestre 1,
 // adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
 // ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -706,50 +710,60 @@ const STEPS_DATA = [
         "tip": "Effet Matilda : le travail des femmes attribué à des hommes."
       },
       {
-        "type": "ardoise",
+        "type": "qcm",
         "natureId": "numeration",
-        "title": "Exercice 1 — Femmes et maths",
-        "prompt": "Quelle question pose le cours à partir de la liste des mathématiciens célèbres ?",
-        "checklist": [
-          "Quelle est la place des femmes dans cette liste ?",
-          "Elles y sont très peu présentes, et le cours cherche ce qui peut expliquer cette présence très limitée."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "numeration",
-        "title": "Exercice 2 — Femmes et maths",
-        "prompt": "Citer quatre explications possibles à la faible présence des femmes parmi les mathématiciens célèbres, vues en cours.",
-        "checklist": [
-          "Par exemple : appropriation de leur travail par des hommes",
-          "manque de reconnaissance de leurs apports",
-          "accès refusé ou limité à l'éducation",
-          "stéréotypes de genre et rôles imposés.",
-          "Aussi : invisibilisation, absence de modèles, différences d'éducation et de socialisation, obstacles pour s'engager en mathématiques."
-        ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "numeration",
-        "title": "Exercice 3 — Femmes et maths",
+        "sentence": "L'effet Matilda",
         "prompt": "Qu'est-ce que l'effet Matilda ?",
-        "checklist": [
-          "C'est le fait que le travail et les découvertes des femmes scientifiques sont attribués à des hommes, ou passés sous silence, ce qui les rend invisibles dans l'histoire des sciences."
+        "options": [
+          "Le travail des femmes scientifiques attribué à des hommes",
+          "Une méthode de calcul mental",
+          "Un théorème de géométrie",
+          "Une réforme des programmes"
         ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
+        "answer": 0,
+        "explanation": "L'effet Matilda : le travail des femmes est attribué à des hommes ou passé sous silence, d'où leur invisibilité."
       },
       {
-        "type": "ardoise",
+        "type": "qcm",
         "natureId": "numeration",
-        "title": "Exercice 4 — Femmes et maths",
-        "prompt": "Pourquoi l'absence de modèles joue-t-elle un rôle, selon le cours ?",
-        "checklist": [
-          "Sans modèles féminins visibles en mathématiques, les filles peuvent moins se projeter dans cette voie, ce qui diminue le désir de s'y lancer.",
-          "C'est un cercle : moins de femmes visibles, moins de vocations."
+        "sentence": "Place des mathématiciennes",
+        "prompt": "Selon le cours, qu'est-ce qui explique la faible présence des femmes parmi les mathématiciens célèbres ?",
+        "options": [
+          "Un manque de capacité en mathématiques",
+          "L'accès limité à l'éducation, les stéréotypes et l'invisibilisation",
+          "Le hasard des listes",
+          "Le refus des femmes de faire des maths"
         ],
-        "tip": "Cherche sur ton ardoise, puis affiche la correction."
+        "answer": 1,
+        "explanation": "Ce n'est pas une question de capacité : accès à l'éducation, stéréotypes, appropriation du travail, absence de modèles."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Absence de modèles",
+        "prompt": "Pourquoi l'absence de modèles joue-t-elle un rôle ?",
+        "options": [
+          "Elle empêche de se projeter dans les mathématiques",
+          "Elle rend les exercices plus difficiles",
+          "Elle change les programmes",
+          "Elle supprime les examens"
+        ],
+        "answer": 0,
+        "explanation": "Sans modèles visibles, on se projette moins, donc moins de vocations. C'est un cercle."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Invisibilisation",
+        "prompt": "L'invisibilisation, c'est…",
+        "options": [
+          "Le fait de rendre le travail des femmes invisible dans l'histoire des sciences",
+          "Une technique de démonstration",
+          "Un type d'angle",
+          "Une opération sur les fractions"
+        ],
+        "answer": 0,
+        "explanation": "Invisibiliser : ne pas reconnaître ni transmettre les apports des femmes."
       }
     ]
   },
@@ -881,34 +895,11 @@ const STEPS_DATA = [
         "tip": "But, pas immédiat, constructible."
       },
       {
-        "type": "ardoise",
-        "natureId": "numeration",
-        "title": "Exercice 1 — Brun",
-        "prompt": "Réciter de mémoire la définition du problème selon Jean Brun, en trois idées.",
-        "checklist": [
-          "Situation initiale avec un but à atteindre.",
-          "Suite d'actions ou d'opérations, solution non immédiate.",
-          "Solution constructible par la réflexion et l'action."
-        ],
-        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
-      },
-      {
         "type": "memo",
         "tag": "Mémo — Étape 8",
         "title": "Les fausses représentations selon Charnay",
         "body": "L'essentiel : quatre fausses idées des élèves sur les problèmes.\n• 1) Un problème est forcément NUMÉRIQUE.\n• 2) Il y a toujours une solution, et le maître la connaît.\n• 3) Il faut utiliser TOUS les nombres de l'énoncé et faire des opérations.\n• 4) Il n'y a qu'UNE seule démarche possible.\nÀ retenir : numérique, toujours une solution, tous les nombres, une seule démarche. Quatre pièges.",
         "tip": "Numérique, solution, nombres, démarche."
-      },
-      {
-        "type": "ardoise",
-        "natureId": "numeration",
-        "title": "Exercice 2 — Charnay",
-        "prompt": "Un élève additionne tous les nombres de l'énoncé sans réfléchir. Quelle fausse représentation de Charnay cela illustre-t-il ? Citer les trois autres.",
-        "checklist": [
-          "C'est la fausse représentation : utiliser tous les nombres de l'énoncé.",
-          "Les trois autres : problème forcément numérique ; toujours une solution connue du maître ; une seule démarche possible."
-        ],
-        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
       },
       {
         "type": "memo",
@@ -918,28 +909,60 @@ const STEPS_DATA = [
         "tip": "Manipuler, calculer, abstraire."
       },
       {
-        "type": "ardoise",
+        "type": "qcm",
         "natureId": "numeration",
-        "title": "Exercice 3 — Cycles",
-        "prompt": "Associer chaque activité à son cycle : a) trier des objets selon leur forme en maternelle ; b) poser une addition de nombres entiers au CE1 ; c) travailler la proportionnalité au CM2. Justifier en une phrase chacun.",
-        "checklist": [
-          "a) Cycle 1 : exploration des formes par la manipulation.",
-          "b) Cycle 2 : nombres entiers et calcul posé.",
-          "c) Cycle 3 : proportionnalité, entrée dans l'abstraction."
+        "sentence": "Jean Brun",
+        "prompt": "Selon Jean Brun, un problème, c'est…",
+        "options": [
+          "Une situation avec un but, dont la solution n'est pas immédiate mais constructible",
+          "Un exercice dont on connaît la réponse",
+          "Un calcul avec tous les nombres de l'énoncé",
+          "Une question sans solution"
         ],
-        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+        "answer": 0,
+        "explanation": "But à atteindre, solution non immédiate, mais constructible par réflexion et action."
       },
       {
-        "type": "ardoise",
+        "type": "qcm",
         "natureId": "numeration",
-        "title": "Exercice 4 — Bilan express",
-        "prompt": "Répondre vite : 1) Qui a défini le problème, Brun ou Charnay ? 2) Combien de fausses représentations chez Charnay ? 3) Faut-il connaître les programmes par cœur pour l'évaluation ?",
-        "checklist": [
-          "1) Jean Brun définit le problème, Charnay décrit les fausses représentations.",
-          "2) Quatre fausses représentations.",
-          "3) Non, il faut savoir retrouver l'objectif dans un extrait de programme."
+        "sentence": "Roland Charnay",
+        "prompt": "Laquelle n'est PAS une fausse représentation selon Charnay ?",
+        "options": [
+          "Un problème est forcément numérique",
+          "Il faut utiliser tous les nombres de l'énoncé",
+          "Il y a plusieurs démarches possibles",
+          "Il y a toujours une solution connue du maître"
         ],
-        "tip": "Écris tout sur ton ardoise, puis affiche la correction."
+        "answer": 2,
+        "explanation": "Au contraire : plusieurs démarches sont possibles. Les trois autres sont les fausses représentations."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Programmes",
+        "prompt": "Pour l'évaluation de didactique, faut-il connaître les programmes par cœur ?",
+        "options": [
+          "Oui, mot pour mot",
+          "Non, savoir retrouver l'objectif dans un extrait",
+          "Oui, seulement le cycle 3",
+          "Non, les programmes ne servent à rien"
+        ],
+        "answer": 1,
+        "explanation": "On associe une activité à l'objectif du programme, extrait fourni à l'appui."
+      },
+      {
+        "type": "qcm",
+        "natureId": "numeration",
+        "sentence": "Cycles",
+        "prompt": "La proportionnalité se travaille surtout…",
+        "options": [
+          "En cycle 1",
+          "En cycle 2",
+          "En cycle 3",
+          "Jamais à l'école primaire"
+        ],
+        "answer": 2,
+        "explanation": "Cycle 1 manipuler, cycle 2 calculer, cycle 3 abstraire : proportionnalité, fractions, décimaux."
       }
     ]
   }
@@ -5495,8 +5518,8 @@ function FloatingAssistant({ topic, liveContext, progress, onRecordResult, apiKe
   const [messages, setMessages] = useState([
     {
       role: 'assistant',
-      rawText: 'Bonjour ! Je suis là si tu bloques sur un exercice d\'orthographe (phonèmes, syllabes, graphèmes), si tu veux comprendre un piège ou t\'entraîner sur un point précis.',
-      segments: [{ type: 'text', content: 'Bonjour ! Je suis là si tu bloques sur un exercice d\'orthographe (phonèmes, syllabes, graphèmes), si tu veux comprendre un piège ou t\'entraîner sur un point précis.' }]
+      rawText: 'Bonjour ! Je suis là si tu bloques sur un exercice de maths, si tu veux comprendre une correction ou t\'entraîner sur un point précis. Demande-moi un exercice, je te donne l\'énoncé, tu cherches sur ton ardoise, puis je te donne la réponse détaillée.',
+      segments: [{ type: 'text', content: 'Bonjour ! Je suis là si tu bloques sur un exercice de maths, si tu veux comprendre une correction ou t\'entraîner sur un point précis. Demande-moi un exercice, je te donne l\'énoncé, tu cherches sur ton ardoise, puis je te donne la réponse détaillée.' }]
     }
   ]);
   const scrollRef = useRef(null);
@@ -5537,35 +5560,21 @@ function FloatingAssistant({ topic, liveContext, progress, onRecordResult, apiKe
       : 'Aucun exercice affiché à l\'écran.';
 
     return `Tu es un tuteur de mathématiques calme et précis,, précis, concis et bienveillant intégré dans la plateforme "MathsMaître".
-Tu aides un étudiant de L1 Licence professorat des écoles (ISFEC Bretagne) à réviser l'orthographe pour son partiel, à partir de son cours.
+Tu aides un étudiant de L1 Licence professorat des écoles (ISFEC Bretagne) à réviser les mathématiques pour son partiel, à partir de son cours.
 
 RÉFÉRENTIEL EXACT DU COURS :
-- Phonème = plus petit son qui distingue le sens (sac/lac) ; 36 phonèmes ; lettre ≠ phonème.
-- API : 16 phonèmes vocaliques (12 oraux, 4 nasaux), consonnes sourdes/sonores, occlusives/constrictives, semi-consonnes [j], [w], [ɥ].
-- Syllabe = attaque + noyau + coda ; ouverte/fermée ; syllabes graphiques ≠ phoniques ; e caduc.
-- Graphème = unité graphique minimale ; digramme, trigramme, signe diacritique.
-- Plurisystème de Catach : phonogrammes, morphogrammes grammaticaux et lexicaux, logogrammes grammaticaux et lexicaux.
-- Valeurs des lettres : de base, de position, auxiliaire, zéro. Erreurs d'élèves selon Catach.
-- Chapitre actif : ${topic === 'natures' ? 'Exercices généraux' : 'Bilan type évaluation'}
-- Écran actif : ${liveContext.screen}
-- Étapes du parcours terminées dans ce chapitre : ${progress.completedSteps.length}/${activeSteps.length} (${progress.completedSteps.join(', ') || 'aucune'})
-- ${currentExoSummary}
-- Statistiques : ${statsSummary}
-- Notions les plus faibles : ${weakSummary}
-- 10 dernières erreurs :
+- Fractions : égalité, simplification, addition, soustraction, multiplication, division par l'inverse.
+- Équations et inéquations du premier degré ; diviser par un négatif renverse l'inégalité.
+- Équation produit nul : un produit est nul si l'un de ses facteurs est nul ; équation du second degré ramenée à un produit nul.
+- Géométrie : parallélogramme, rectangle, losange, carré, trapèze ; diagonales ; angles supplémentaires, complémentaires, opposés par le sommet, alternes-internes ; angle au centre double de l'angle inscrit.
+- Didactique : problème selon Jean Brun ; fausses représentations selon Roland Charnay ; programmes et cycles 1, 2, 3.
+- Femmes dans les mathématiques : effet Matilda, invisibilisation, accès à l'éducation, absence de modèles.
+- Rappel : développement, factorisation, identités remarquables.
 ${errorsSummary}
 
-PROTOCOLE DE CRÉATION DE QCM INTERACTIFS :
-Dès que l'élève te demande un exercice, un QCM, de s'entraîner, ou que tu estimes utile de tester un point précis sur ses lacunes (dans le chapitre actif par défaut), INVENTE toi-même un QCM original en utilisant STRICTEMENT ce format exact :
-[[QCM]]
-QUESTION: La consigne courte
-PHRASE: La phrase complète avec le mot cible entouré de ==mot== si pertinent (facultatif si question pure de cours ou portant sur toute la phrase)
-OPTIONS: Choix 1 | Choix 2 | Choix 3 | Choix 4
-REPONSE: 0
-NATURE: Nom de la notion travaillée (ex: Phonème, Graphème, Morphogramme...)
-EXPLICATION: Explication claire et rigoureuse + test infaillible pour retenir
-[[/QCM]]
-(REPONSE est l'index 0, 1, 2 ou 3 de la bonne réponse dans OPTIONS. Vérifie toujours que REPONSE correspond exactement au bon choix !)`;
+PROTOCOLE D'EXERCICE DE MATHS :
+Dès que l'élève te demande un exercice ou de s'entraîner, propose UN énoncé complet et clair, comme à l'évaluation, avec toutes les valeurs et informations nécessaires. L'élève cherche sur son ardoise. Ne donne PAS la réponse tout de suite : attends qu'il te la demande ou te montre son résultat, puis donne la correction détaillée, une ligne par calcul, en expliquant le piège éventuel. Pour la didactique et les femmes dans les mathématiques, un QCM court est adapté. Jamais de QCM pour les calculs.
+N'utilise jamais LaTeX : écris les mathématiques en texte simple avec ×, ÷, √, ², ≤, ≥.`;
   }, [topic, liveContext, progress]);
 
   const sendMessage = async (textToSend) => {
@@ -5611,7 +5620,7 @@ EXPLICATION: Explication claire et rigoureuse + test infaillible pour retenir
       <div className="px-4 py-3.5 sm:py-3 border-b border-[#E7E5E0] flex items-center justify-between bg-[#FAF9F6]">
         <div className="flex items-center gap-2">
           <Sparkles className="w-4 h-4 sm:w-3.5 sm:h-3.5 text-indigo-600 sm:text-stone-400" />
-          <span className="text-sm sm:text-xs font-semibold text-[#1C1917]">Assistant orthographe</span>
+          <span className="text-sm sm:text-xs font-semibold text-[#1C1917]">Assistant maths</span>
         </div>
         <div className="flex items-center gap-1">
           <button
