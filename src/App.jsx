@@ -135,6 +135,10 @@ import {
 // Exercices repris des documents de cours et d’évaluation du semestre 1,
 // adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
 // ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
 
 const NATURES_SHEETS = [
 {
@@ -1403,7 +1407,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "15/12 = (5×3)/(4×3) = 5/4."
+    "expRight": "15/12 = (5×3)/(4×3) = 5/4.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "didactique",
@@ -1418,7 +1422,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Brun : situation initiale avec un but, suite d’actions ou d’opérations, solution non immédiate mais constructible."
+    "expRight": "Brun : situation initiale avec un but, suite d’actions ou d’opérations, solution non immédiate mais constructible.\n\nRaisonnement : 1) repère de quel auteur ou de quel attendu parle la question ; 2) rappelle la définition du cours ; 3) élimine ce qui la contredit.\n\nÀ retenir : Brun définit le problème, but à atteindre et solution non immédiate mais constructible ; Charnay décrit les fausses représentations ; l’objectif se retrouve dans l’extrait de programme, sans réciter les programmes par cœur."
   },
   {
     "natureId": "produit_nul",
@@ -1433,7 +1437,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "4x(x − 2) = 0, donc x = 0 ou x = 2."
+    "expRight": "4x(x − 2) = 0, donc x = 0 ou x = 2.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   },
   {
     "natureId": "fractions",
@@ -1448,7 +1452,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "120/140 = (120÷20)/(140÷20) = 6/7."
+    "expRight": "120/140 = (120÷20)/(140÷20) = 6/7.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "didactique",
@@ -1463,7 +1467,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "On n’apprend pas les programmes par cœur : on retrouve l’objectif dans l’extrait fourni."
+    "expRight": "On n’apprend pas les programmes par cœur : on retrouve l’objectif dans l’extrait fourni.\n\nRaisonnement : 1) repère de quel auteur ou de quel attendu parle la question ; 2) rappelle la définition du cours ; 3) élimine ce qui la contredit.\n\nÀ retenir : Brun définit le problème, but à atteindre et solution non immédiate mais constructible ; Charnay décrit les fausses représentations ; l’objectif se retrouve dans l’extrait de programme, sans réciter les programmes par cœur."
   },
   {
     "natureId": "produit_nul",
@@ -1478,7 +1482,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "4x − 8 = 0 ou x + 3 = 0, donc x = 2 ou x = −3."
+    "expRight": "4x − 8 = 0 ou x + 3 = 0, donc x = 2 ou x = −3.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   },
   {
     "natureId": "fractions",
@@ -1493,7 +1497,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "3/5 − 2/7 = 21/35 − 10/35 = 11/35."
+    "expRight": "3/5 − 2/7 = 21/35 − 10/35 = 11/35.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "didactique",
@@ -1508,7 +1512,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Cycle 3 : fractions et décimaux, proportionnalité, géométrie plus formelle."
+    "expRight": "Cycle 3 : fractions et décimaux, proportionnalité, géométrie plus formelle.\n\nRaisonnement : 1) repère de quel auteur ou de quel attendu parle la question ; 2) rappelle la définition du cours ; 3) élimine ce qui la contredit.\n\nÀ retenir : Brun définit le problème, but à atteindre et solution non immédiate mais constructible ; Charnay décrit les fausses représentations ; l’objectif se retrouve dans l’extrait de programme, sans réciter les programmes par cœur."
   },
   {
     "natureId": "geometrie",
@@ -1523,7 +1527,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 2,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Les angles co-internes entre parallèles sont supplémentaires : leur somme vaut 180°."
+    "expRight": "Les angles co-internes entre parallèles sont supplémentaires : leur somme vaut 180°.\n\nRaisonnement : 1) repère la figure ou la configuration ; 2) cite la propriété du cours ; 3) applique-la aux valeurs données ; 4) conclus.\n\nÀ retenir : parallélogramme, angles opposés égaux et adjacents supplémentaires ; diagonales qui se coupent en leur milieu, plus égales pour le rectangle, plus perpendiculaires pour le losange, les deux pour le carré ; entre parallèles, alternes-internes égaux et co-internes supplémentaires."
   },
   {
     "natureId": "produit_nul",
@@ -1538,7 +1542,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 2,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "x(x − 7) = 0, donc x = 0 ou x = 7."
+    "expRight": "x(x − 7) = 0, donc x = 0 ou x = 7.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   },
   {
     "natureId": "equations",
@@ -1553,7 +1557,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "−x + 4 ≥ 2x − 1 donne 5 ≥ 3x, donc x ≤ 5/3."
+    "expRight": "−x + 4 ≥ 2x − 1 donne 5 ≥ 3x, donc x ≤ 5/3.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "fractions",
@@ -1568,7 +1572,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "9 × (−4/5) = −36/5."
+    "expRight": "9 × (−4/5) = −36/5.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "fractions",
@@ -1583,7 +1587,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "L’inverse de −6/7 est −7/6, car leur produit vaut 1."
+    "expRight": "L’inverse de −6/7 est −7/6, car leur produit vaut 1.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "fractions",
@@ -1598,7 +1602,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "−2/7 ÷ 3/4 = −2/7 × 4/3 = −8/21."
+    "expRight": "−2/7 ÷ 3/4 = −2/7 × 4/3 = −8/21.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "equations",
@@ -1613,7 +1617,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "20 + 0,05x < 12 + 0,10x donne 8 < 0,05x, donc x > 160 minutes."
+    "expRight": "20 + 0,05x < 12 + 0,10x donne 8 < 0,05x, donc x > 160 minutes.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "produit_nul",
@@ -1628,7 +1632,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "2x + 10 = 0 ou 2x − 6 = 0, donc x = −5 ou x = 3."
+    "expRight": "2x + 10 = 0 ou 2x − 6 = 0, donc x = −5 ou x = 3.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   },
   {
     "natureId": "fractions",
@@ -1643,7 +1647,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "19/20 − 3/4 = 19/20 − 15/20 = 4/20 = 1/5."
+    "expRight": "19/20 − 3/4 = 19/20 − 15/20 = 4/20 = 1/5.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "fractions",
@@ -1658,7 +1662,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "4/5 × 5/4 = 20/20 = 1."
+    "expRight": "4/5 × 5/4 = 20/20 = 1.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "fractions",
@@ -1673,7 +1677,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "−2/3 ÷ 14/−5 = −2/3 × −5/14 = 10/42 = 5/21."
+    "expRight": "−2/3 ÷ 14/−5 = −2/3 × −5/14 = 10/42 = 5/21.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "fractions",
@@ -1688,7 +1692,7 @@ const EXAM_BANK_L2 = [
     ],
     "answer": 2,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "45 et 49 n’ont aucun diviseur commun autre que 1 : 45/49 est déjà irréductible."
+    "expRight": "45 et 49 n’ont aucun diviseur commun autre que 1 : 45/49 est déjà irréductible.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   }
 ];
 const EXAM_BANK_L2_S2 = [
@@ -1705,7 +1709,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "x + 4 = 8 − x donne 2x = 4, donc x = 2."
+    "expRight": "x + 4 = 8 − x donne 2x = 4, donc x = 2.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "femmes_maths",
@@ -1720,7 +1724,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Effet Matilda : travail et découvertes des femmes attribués à des hommes, ou passés sous silence."
+    "expRight": "Effet Matilda : travail et découvertes des femmes attribués à des hommes, ou passés sous silence.\n\nRaisonnement : 1) rappelle le constat du cours ; 2) relie-le aux huit explications ; 3) écarte toute explication par la capacité, que le cours rejette.\n\nÀ retenir : ce n’est pas une question de capacité, mais d’accès, de reconnaissance et de modèles. L’effet Matilda attribue le travail des femmes à des hommes ou le passe sous silence."
   },
   {
     "natureId": "geometrie",
@@ -1735,7 +1739,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Diagonales se coupant en leur milieu : parallélogramme. En plus égales : rectangle."
+    "expRight": "Diagonales se coupant en leur milieu : parallélogramme. En plus égales : rectangle.\n\nRaisonnement : 1) repère la figure ou la configuration ; 2) cite la propriété du cours ; 3) applique-la aux valeurs données ; 4) conclus.\n\nÀ retenir : parallélogramme, angles opposés égaux et adjacents supplémentaires ; diagonales qui se coupent en leur milieu, plus égales pour le rectangle, plus perpendiculaires pour le losange, les deux pour le carré ; entre parallèles, alternes-internes égaux et co-internes supplémentaires."
   },
   {
     "natureId": "equations",
@@ -1750,7 +1754,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "−x + 4 = 3x − 6 donne 10 = 4x, donc x = 2,5."
+    "expRight": "−x + 4 = 3x − 6 donne 10 = 4x, donc x = 2,5.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "femmes_maths",
@@ -1765,7 +1769,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "L’appropriation de leur travail par des hommes est l’une des huit explications. Ce n’est pas une question de capacité."
+    "expRight": "L’appropriation de leur travail par des hommes est l’une des huit explications. Ce n’est pas une question de capacité.\n\nRaisonnement : 1) rappelle le constat du cours ; 2) relie-le aux huit explications ; 3) écarte toute explication par la capacité, que le cours rejette.\n\nÀ retenir : ce n’est pas une question de capacité, mais d’accès, de reconnaissance et de modèles. L’effet Matilda attribue le travail des femmes à des hommes ou le passe sous silence."
   },
   {
     "natureId": "geometrie",
@@ -1780,7 +1784,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 2,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Égales : rectangle. Perpendiculaires : losange. Les deux : carré."
+    "expRight": "Égales : rectangle. Perpendiculaires : losange. Les deux : carré.\n\nRaisonnement : 1) repère la figure ou la configuration ; 2) cite la propriété du cours ; 3) applique-la aux valeurs données ; 4) conclus.\n\nÀ retenir : parallélogramme, angles opposés égaux et adjacents supplémentaires ; diagonales qui se coupent en leur milieu, plus égales pour le rectangle, plus perpendiculaires pour le losange, les deux pour le carré ; entre parallèles, alternes-internes égaux et co-internes supplémentaires."
   },
   {
     "natureId": "equations",
@@ -1795,7 +1799,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "10 + 3x = 4 + 5x donne 6 = 2x, donc x = 3 heures."
+    "expRight": "10 + 3x = 4 + 5x donne 6 = 2x, donc x = 3 heures.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "fractions",
@@ -1810,7 +1814,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "−5/7 − 2/3 = −15/21 − 14/21 = −29/21."
+    "expRight": "−5/7 − 2/3 = −15/21 − 14/21 = −29/21.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "didactique",
@@ -1825,7 +1829,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "La solution ne saute pas aux yeux, mais elle peut être construite par la réflexion et l’action."
+    "expRight": "La solution ne saute pas aux yeux, mais elle peut être construite par la réflexion et l’action.\n\nRaisonnement : 1) repère de quel auteur ou de quel attendu parle la question ; 2) rappelle la définition du cours ; 3) élimine ce qui la contredit.\n\nÀ retenir : Brun définit le problème, but à atteindre et solution non immédiate mais constructible ; Charnay décrit les fausses représentations ; l’objectif se retrouve dans l’extrait de programme, sans réciter les programmes par cœur."
   },
   {
     "natureId": "geometrie",
@@ -1840,7 +1844,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 2,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "L’angle au centre vaut le double de l’angle inscrit : 2 × 30° = 60°."
+    "expRight": "L’angle au centre vaut le double de l’angle inscrit : 2 × 30° = 60°.\n\nRaisonnement : 1) repère la figure ou la configuration ; 2) cite la propriété du cours ; 3) applique-la aux valeurs données ; 4) conclus.\n\nÀ retenir : parallélogramme, angles opposés égaux et adjacents supplémentaires ; diagonales qui se coupent en leur milieu, plus égales pour le rectangle, plus perpendiculaires pour le losange, les deux pour le carré ; entre parallèles, alternes-internes égaux et co-internes supplémentaires."
   },
   {
     "natureId": "produit_nul",
@@ -1855,7 +1859,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "4x² = 36 donne x² = 9, donc x = 3 ou x = −3."
+    "expRight": "4x² = 36 donne x² = 9, donc x = 3 ou x = −3.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   },
   {
     "natureId": "equations",
@@ -1870,7 +1874,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "5 ≤ 3x − 7 donne 12 ≤ 3x, donc x ≥ 4."
+    "expRight": "5 ≤ 3x − 7 donne 12 ≤ 3x, donc x ≥ 4.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "equations",
@@ -1885,7 +1889,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "4 + 5x ≤ 30 donne 5x ≤ 26, donc x ≤ 5,2 : au maximum 5 cahiers."
+    "expRight": "4 + 5x ≤ 30 donne 5x ≤ 26, donc x ≤ 5,2 : au maximum 5 cahiers.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "equations",
@@ -1900,7 +1904,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "180 + 6x ≤ 420 donne 6x ≤ 240, donc x ≤ 40 élèves."
+    "expRight": "180 + 6x ≤ 420 donne 6x ≤ 240, donc x ≤ 40 élèves.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "produit_nul",
@@ -1915,7 +1919,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "3x + 1 = 4 ou 3x + 1 = −4, donc x = 1 ou x = −5/3."
+    "expRight": "3x + 1 = 4 ou 3x + 1 = −4, donc x = 1 ou x = −5/3.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   },
   {
     "natureId": "fractions",
@@ -1930,7 +1934,7 @@ const EXAM_BANK_L2_S2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "−7/6 − 5/4 = −14/12 − 15/12 = −29/12."
+    "expRight": "−7/6 − 5/4 = −14/12 − 15/12 = −29/12.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   }
 ];
 const PHRASES_SHEETS = [
@@ -2204,7 +2208,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "x − 4 = 0 ou −2x + 7 = 0, donc x = 4 ou x = 3,5."
+    "expRight": "x − 4 = 0 ou −2x + 7 = 0, donc x = 4 ou x = 3,5.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   },
   {
     "natureId": "fractions",
@@ -2219,7 +2223,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 2,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "14/−21 = −14/21 = −2/3."
+    "expRight": "14/−21 = −14/21 = −2/3.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "didactique",
@@ -2234,7 +2238,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Charnay : croire qu’il faut utiliser tous les nombres de l’énoncé est une fausse représentation."
+    "expRight": "Charnay : croire qu’il faut utiliser tous les nombres de l’énoncé est une fausse représentation.\n\nRaisonnement : 1) repère de quel auteur ou de quel attendu parle la question ; 2) rappelle la définition du cours ; 3) élimine ce qui la contredit.\n\nÀ retenir : Brun définit le problème, but à atteindre et solution non immédiate mais constructible ; Charnay décrit les fausses représentations ; l’objectif se retrouve dans l’extrait de programme, sans réciter les programmes par cœur."
   },
   {
     "natureId": "produit_nul",
@@ -2249,7 +2253,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 2,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "(3x − 5)(3x + 5) = 0, donc x = 5/3 ou x = −5/3."
+    "expRight": "(3x − 5)(3x + 5) = 0, donc x = 5/3 ou x = −5/3.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   },
   {
     "natureId": "fractions",
@@ -2264,7 +2268,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "1/2 + 2/3 = 3/6 + 4/6 = 7/6."
+    "expRight": "1/2 + 2/3 = 3/6 + 4/6 = 7/6.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "didactique",
@@ -2279,7 +2283,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Cycle 1 : manipuler, découvrir les nombres, explorer formes et grandeurs."
+    "expRight": "Cycle 1 : manipuler, découvrir les nombres, explorer formes et grandeurs.\n\nRaisonnement : 1) repère de quel auteur ou de quel attendu parle la question ; 2) rappelle la définition du cours ; 3) élimine ce qui la contredit.\n\nÀ retenir : Brun définit le problème, but à atteindre et solution non immédiate mais constructible ; Charnay décrit les fausses représentations ; l’objectif se retrouve dans l’extrait de programme, sans réciter les programmes par cœur."
   },
   {
     "natureId": "produit_nul",
@@ -2294,7 +2298,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 2,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "x − 6 = 0 ou 2x + 7 = 0, donc x = 6 ou x = −3,5."
+    "expRight": "x − 6 = 0 ou 2x + 7 = 0, donc x = 6 ou x = −3,5.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   },
   {
     "natureId": "equations",
@@ -2309,7 +2313,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "6x + 4(x + 5) = 74 donne 10x + 20 = 74, donc x = 5,40 : enfant 5,40 €, adulte 10,40 €."
+    "expRight": "6x + 4(x + 5) = 74 donne 10x + 20 = 74, donc x = 5,40 : enfant 5,40 €, adulte 10,40 €.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "fractions",
@@ -2324,7 +2328,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "2/7 × 4/3 = 8/21."
+    "expRight": "2/7 × 4/3 = 8/21.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "didactique",
@@ -2339,7 +2343,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Charnay : croire qu’un problème est forcément numérique est une fausse représentation."
+    "expRight": "Charnay : croire qu’un problème est forcément numérique est une fausse représentation.\n\nRaisonnement : 1) repère de quel auteur ou de quel attendu parle la question ; 2) rappelle la définition du cours ; 3) élimine ce qui la contredit.\n\nÀ retenir : Brun définit le problème, but à atteindre et solution non immédiate mais constructible ; Charnay décrit les fausses représentations ; l’objectif se retrouve dans l’extrait de programme, sans réciter les programmes par cœur."
   },
   {
     "natureId": "geometrie",
@@ -2354,7 +2358,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 2,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "La somme des angles d’un quadrilatère vaut 360°."
+    "expRight": "La somme des angles d’un quadrilatère vaut 360°.\n\nRaisonnement : 1) repère la figure ou la configuration ; 2) cite la propriété du cours ; 3) applique-la aux valeurs données ; 4) conclus.\n\nÀ retenir : parallélogramme, angles opposés égaux et adjacents supplémentaires ; diagonales qui se coupent en leur milieu, plus égales pour le rectangle, plus perpendiculaires pour le losange, les deux pour le carré ; entre parallèles, alternes-internes égaux et co-internes supplémentaires."
   },
   {
     "natureId": "produit_nul",
@@ -2369,7 +2373,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "(5 − (2x + 1))(5 + (2x + 1)) = (4 − 2x)(6 + 2x) = 0, donc x = 2 ou x = −3."
+    "expRight": "(5 − (2x + 1))(5 + (2x + 1)) = (4 − 2x)(6 + 2x) = 0, donc x = 2 ou x = −3.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   },
   {
     "natureId": "produit_nul",
@@ -2384,7 +2388,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "x² − 8x = 0 donne x(x − 8) = 0, donc x = 0 ou x = 8."
+    "expRight": "x² − 8x = 0 donne x(x − 8) = 0, donc x = 0 ou x = 8.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   },
   {
     "natureId": "produit_nul",
@@ -2399,7 +2403,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "9x² = 25 donne x² = 25/9, donc x = 5/3 ou x = −5/3."
+    "expRight": "9x² = 25 donne x² = 25/9, donc x = 5/3 ou x = −5/3.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   },
   {
     "natureId": "fractions",
@@ -2414,7 +2418,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "4/5 = 8/10, donc la carotte contient plus d’eau que le pain (3/10)."
+    "expRight": "4/5 = 8/10, donc la carotte contient plus d’eau que le pain (3/10).\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "equations",
@@ -2429,7 +2433,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "6x + 9 ≥ 2x − 3 donne 4x ≥ −12, donc x ≥ −3."
+    "expRight": "6x + 9 ≥ 2x − 3 donne 4x ≥ −12, donc x ≥ −3.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "equations",
@@ -2444,7 +2448,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "x + 5 ≤ 3x − 7 donne 12 ≤ 2x, donc x ≥ 6."
+    "expRight": "x + 5 ≤ 3x − 7 donne 12 ≤ 2x, donc x ≥ 6.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "equations",
@@ -2459,7 +2463,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "x + 8 > 20 donne x > 12."
+    "expRight": "x + 8 > 20 donne x > 12.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "equations",
@@ -2474,7 +2478,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "3x + 4 = 19 donne 3x = 15, donc x = 5."
+    "expRight": "3x + 4 = 19 donne 3x = 15, donc x = 5.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "equations",
@@ -2489,7 +2493,7 @@ const PHRASES_EXAM_BANK_L2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "5x = 2x + 15 donne 3x = 15, donc x = 5."
+    "expRight": "5x = 2x + 15 donne 3x = 15, donc x = 5.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   }
 ];
 const PHRASES_EXAM_BANK_L2_S2 = [
@@ -2506,7 +2510,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Angles opposés égaux : 110°. Angles adjacents supplémentaires : 180 − 110 = 70°."
+    "expRight": "Angles opposés égaux : 110°. Angles adjacents supplémentaires : 180 − 110 = 70°.\n\nRaisonnement : 1) repère la figure ou la configuration ; 2) cite la propriété du cours ; 3) applique-la aux valeurs données ; 4) conclus.\n\nÀ retenir : parallélogramme, angles opposés égaux et adjacents supplémentaires ; diagonales qui se coupent en leur milieu, plus égales pour le rectangle, plus perpendiculaires pour le losange, les deux pour le carré ; entre parallèles, alternes-internes égaux et co-internes supplémentaires."
   },
   {
     "natureId": "equations",
@@ -2521,7 +2525,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 2,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "5 + 4x = 3x − 7 donne x = −12."
+    "expRight": "5 + 4x = 3x − 7 donne x = −12.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "femmes_maths",
@@ -2536,7 +2540,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Sans modèles visibles, les filles se projettent moins : c’est un cercle vicieux."
+    "expRight": "Sans modèles visibles, les filles se projettent moins : c’est un cercle vicieux.\n\nRaisonnement : 1) rappelle le constat du cours ; 2) relie-le aux huit explications ; 3) écarte toute explication par la capacité, que le cours rejette.\n\nÀ retenir : ce n’est pas une question de capacité, mais d’accès, de reconnaissance et de modèles. L’effet Matilda attribue le travail des femmes à des hommes ou le passe sous silence."
   },
   {
     "natureId": "geometrie",
@@ -2551,7 +2555,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Diagonales se coupant en leur milieu : parallélogramme. En plus perpendiculaires : losange."
+    "expRight": "Diagonales se coupant en leur milieu : parallélogramme. En plus perpendiculaires : losange.\n\nRaisonnement : 1) repère la figure ou la configuration ; 2) cite la propriété du cours ; 3) applique-la aux valeurs données ; 4) conclus.\n\nÀ retenir : parallélogramme, angles opposés égaux et adjacents supplémentaires ; diagonales qui se coupent en leur milieu, plus égales pour le rectangle, plus perpendiculaires pour le losange, les deux pour le carré ; entre parallèles, alternes-internes égaux et co-internes supplémentaires."
   },
   {
     "natureId": "equations",
@@ -2566,7 +2570,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Si la sœur a x ans, x + (x + 5) = 29, donc x = 12 et Paul a 17 ans."
+    "expRight": "Si la sœur a x ans, x + (x + 5) = 29, donc x = 12 et Paul a 17 ans.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "femmes_maths",
@@ -2581,7 +2585,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Les femmes sont très peu présentes dans les listes de mathématiciens célèbres, et le cours en cherche les explications."
+    "expRight": "Les femmes sont très peu présentes dans les listes de mathématiciens célèbres, et le cours en cherche les explications.\n\nRaisonnement : 1) rappelle le constat du cours ; 2) relie-le aux huit explications ; 3) écarte toute explication par la capacité, que le cours rejette.\n\nÀ retenir : ce n’est pas une question de capacité, mais d’accès, de reconnaissance et de modèles. L’effet Matilda attribue le travail des femmes à des hommes ou le passe sous silence."
   },
   {
     "natureId": "geometrie",
@@ -2596,7 +2600,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Entre parallèles, les angles alternes-internes sont égaux."
+    "expRight": "Entre parallèles, les angles alternes-internes sont égaux.\n\nRaisonnement : 1) repère la figure ou la configuration ; 2) cite la propriété du cours ; 3) applique-la aux valeurs données ; 4) conclus.\n\nÀ retenir : parallélogramme, angles opposés égaux et adjacents supplémentaires ; diagonales qui se coupent en leur milieu, plus égales pour le rectangle, plus perpendiculaires pour le losange, les deux pour le carré ; entre parallèles, alternes-internes égaux et co-internes supplémentaires."
   },
   {
     "natureId": "produit_nul",
@@ -2611,7 +2615,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "3x = 0 ou x − 4 = 0, donc x = 0 ou x = 4."
+    "expRight": "3x = 0 ou x − 4 = 0, donc x = 0 ou x = 4.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   },
   {
     "natureId": "equations",
@@ -2626,7 +2630,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "2x + 4 < 7 − x donne 3x < 3, donc x < 1."
+    "expRight": "2x + 4 < 7 − x donne 3x < 3, donc x < 1.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "fractions",
@@ -2641,7 +2645,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "7/11 × 22 = 7 × 2 = 14."
+    "expRight": "7/11 × 22 = 7 × 2 = 14.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "didactique",
@@ -2656,7 +2660,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "L’attendu est d’associer l’activité à l’objectif du programme, à partir de l’extrait fourni."
+    "expRight": "L’attendu est d’associer l’activité à l’objectif du programme, à partir de l’extrait fourni.\n\nRaisonnement : 1) repère de quel auteur ou de quel attendu parle la question ; 2) rappelle la définition du cours ; 3) élimine ce qui la contredit.\n\nÀ retenir : Brun définit le problème, but à atteindre et solution non immédiate mais constructible ; Charnay décrit les fausses représentations ; l’objectif se retrouve dans l’extrait de programme, sans réciter les programmes par cœur."
   },
   {
     "natureId": "geometrie",
@@ -2671,7 +2675,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Un trapèze a deux côtés parallèles."
+    "expRight": "Un trapèze a deux côtés parallèles.\n\nRaisonnement : 1) repère la figure ou la configuration ; 2) cite la propriété du cours ; 3) applique-la aux valeurs données ; 4) conclus.\n\nÀ retenir : parallélogramme, angles opposés égaux et adjacents supplémentaires ; diagonales qui se coupent en leur milieu, plus égales pour le rectangle, plus perpendiculaires pour le losange, les deux pour le carré ; entre parallèles, alternes-internes égaux et co-internes supplémentaires."
   },
   {
     "natureId": "geometrie",
@@ -2686,7 +2690,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 1,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "Non : un trapèze isocèle a aussi des diagonales égales. Il faut en plus qu’elles se coupent en leur milieu."
+    "expRight": "Non : un trapèze isocèle a aussi des diagonales égales. Il faut en plus qu’elles se coupent en leur milieu.\n\nRaisonnement : 1) repère la figure ou la configuration ; 2) cite la propriété du cours ; 3) applique-la aux valeurs données ; 4) conclus.\n\nÀ retenir : parallélogramme, angles opposés égaux et adjacents supplémentaires ; diagonales qui se coupent en leur milieu, plus égales pour le rectangle, plus perpendiculaires pour le losange, les deux pour le carré ; entre parallèles, alternes-internes égaux et co-internes supplémentaires."
   },
   {
     "natureId": "fractions",
@@ -2701,7 +2705,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 2,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "18/20 = 9/10 = 90 %."
+    "expRight": "18/20 = 9/10 = 90 %.\n\nÉtapes de calcul : 1) repère l’opération ; 2) applique la règle des fractions ; 3) calcule numérateur et dénominateur ; 4) simplifie le résultat et vérifie le signe.\n\nÀ retenir : pour additionner ou soustraire, on met au même dénominateur ; pour multiplier, on multiplie numérateurs et dénominateurs ; pour diviser, on multiplie par l’inverse ; on simplifie à la fin et on surveille le signe."
   },
   {
     "natureId": "equations",
@@ -2716,7 +2720,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "x + 5 < 7 donne x < 2."
+    "expRight": "x + 5 < 7 donne x < 2.\n\nÉtapes de calcul : 1) regroupe les termes en x d’un côté et les nombres de l’autre ; 2) divise par le coefficient de x ; 3) vérifie le sens de l’inégalité s’il y en a une ; 4) conclus avec la valeur ou l’intervalle.\n\nÀ retenir : on isole l’inconnue en faisant la même opération des deux côtés. Pour une inéquation, multiplier ou diviser par un nombre négatif inverse le sens de l’inégalité. Dans un problème, on nomme l’inconnue, on traduit, on résout, puis on répond avec l’unité."
   },
   {
     "natureId": "produit_nul",
@@ -2731,7 +2735,7 @@ const PHRASES_EXAM_BANK_L2_S2 = [
     ],
     "answer": 0,
     "hint": "Refais le calcul sur ton ardoise, étape par étape.",
-    "expRight": "2x − 2 = 0 ou x − 3 = 0, donc x = 1 ou x = 3."
+    "expRight": "2x − 2 = 0 ou x − 3 = 0, donc x = 1 ou x = 3.\n\nÉtapes de calcul : 1) mets l’équation sous forme de produit égal à zéro ; 2) écris chaque facteur égal à zéro ; 3) résous chaque petite équation ; 4) donne toutes les solutions.\n\nÀ retenir : un produit est nul si et seulement si l’un de ses facteurs est nul. On factorise d’abord si nécessaire, puis on résout chaque facteur égal à zéro, sans oublier les deux solutions quand elles existent."
   }
 ];;
 
@@ -5554,7 +5558,7 @@ function ExamPlayer({
                       {item.prompt && <div className="text-xs text-stone-500">{item.prompt}</div>}
                       {!isOk && <div className="text-xs text-amber-800">Ta réponse : {userLabel}</div>}
                       <div className="text-xs font-semibold text-emerald-700">Bonne réponse : {correctLabel}</div>
-                      <p className="text-xs text-stone-600">{isOk ? item.expRight : `${item.expWrong} ${item.expRight}`}</p>
+                      <p className="text-xs text-stone-600 whitespace-pre-line">{isOk ? item.expRight : `${item.expWrong} ${item.expRight}`}</p>
                       <div className="text-xs text-stone-500">💡 {item.testTip}</div>
                       <InlineSheetDrawer natureId={item.natureId} />
                     </div>
@@ -5614,7 +5618,7 @@ function ExamPlayer({
                     <div className="space-y-3">
                       <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 sm:p-5 space-y-2 text-sm">
                         <div className="text-xs font-semibold text-emerald-700">Correction : {q.options[q.answer]}</div>
-                        <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">{q.expRight}</p>
+                        <p className="text-xs sm:text-sm text-stone-700 leading-relaxed whitespace-pre-line">{q.expRight}</p>
                       </div>
                       <div className="grid grid-cols-2 gap-2.5">
                         <button
