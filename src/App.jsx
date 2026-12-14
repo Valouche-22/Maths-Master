@@ -3482,20 +3482,26 @@ async function generateAdaptiveExam({ mode, allProgress, evalMeta, apiKey, signa
 
   const avoidList = (evalMeta?.seenSentences || []).slice(-40).join(' | ');
 
-  const naturesSpec = `EXERCICES GÉNÉRAUX DE MATHÉMATIQUES, semestre 1 :
-- Numération, ensembles de nombres, fractions, racines carrées, développement, factorisation, équations, inéquations, équation produit nul.
-- Notation Unicode uniquement : ×, √, ², ≤, ≥, ∈, ℕ, ℤ, ℚ, ℝ. Jamais de LaTeX.
+  const naturesSpec = `ÉVALUATION DE MATHÉMATIQUES, chapitres du partiel uniquement :
+- Fractions, équations, inéquations, équation produit nul, géométrie quadrilatères et angles, didactique des mathématiques, femmes dans les mathématiques.
+- INTERDIT : ensembles de nombres, numération, racines carrées, développement et factorisation isolés.
+- Exercices repris des polycopiés et documents vus en classe, mêmes consignes et mêmes types de valeurs, un peu plus durs mais pas trop. N'invente aucun chapitre.
+- Fractions, équations, inéquations et produit nul : exercice complet à faire sur ardoise, natureId "fractions", "equations" ou "produit_nul". QCM uniquement pour géométrie, didactique et femmes dans les mathématiques, natureId "geometrie", "didactique" ou "femmes_maths".
+- Correction détaillée obligatoire dans "expRight" : calcul étape par étape, puis étapes numérotées, puis rappel de cours "À retenir".
+- Notation Unicode uniquement : ×, ², ≤, ≥. Jamais de LaTeX.
 - "target" EXACTEMENT dans "sentence", "prompt" explicite et court, calcul exact vérifié.`;
 
-  const phrasesSpec = `BILAN TYPE ÉVALUATION DE MATHÉMATIQUES :
-- Exercices mélangés de calcul littéral, ensembles, racines, numération, équations, niveau évaluation de L1.
-- QCM et 3 à 4 questions "axes" de classement.
-- Format EXACT "axes" : {"label":"Nombre","options":["ℕ","ℚ"],"answer":0}
-- Pour "axes", "target": "" et énoncé dans "sentence". Notation Unicode, jamais de LaTeX.`;
+  const phrasesSpec = `BILAN TYPE ÉVALUATION DE MATHÉMATIQUES, chapitres du partiel uniquement :
+- Fractions, équations, inéquations, équation produit nul, géométrie quadrilatères et angles, didactique des mathématiques, femmes dans les mathématiques.
+- INTERDIT : ensembles de nombres, numération, racines carrées, développement et factorisation isolés, questions "axes" de classement.
+- Exercices repris des polycopiés et documents vus en classe, mêmes consignes et mêmes types de valeurs, un peu plus durs mais pas trop.
+- Fractions, équations, inéquations et produit nul en exercice ardoise ; QCM uniquement géométrie, didactique, femmes dans les mathématiques.
+- Correction détaillée obligatoire dans "expRight" : calcul étape par étape, étapes numérotées, rappel de cours "À retenir".
+- Notation Unicode, jamais de LaTeX.`;
 
   const modeRules =
     mode === 'natures'
-      ? `SUJET DEMANDÉ : 20 questions QCM exclusivement sur LES EXERCICES GÉNÉRAUX DE MATHS.\n${naturesSpec}`
+      ? `SUJET DEMANDÉ : 20 exercices exclusivement sur les chapitres du partiel de maths, ardoise pour les calculs, QCM seulement géométrie, didactique et femmes dans les mathématiques.\n${naturesSpec}`
       : mode === 'phrases'
       ? `SUJET DEMANDÉ : 20 questions exclusivement sur LE BILAN TYPE ÉVALUATION DE MATHS (dont 4 questions de type "axes" d'analyse de mot et 16 QCM).\n${phrasesSpec}`
       : `SUJET DEMANDÉ : ÉVALUATION GÉNÉRALE MÉLANGÉE — EXACTEMENT 10 questions sur les phonèmes et la phonologie + EXACTEMENT 10 questions sur le système orthographique (dont 2 à 3 questions de type "axes").\n\n${naturesSpec}\n\n${phrasesSpec}`;
@@ -3668,12 +3674,12 @@ const EVAL_CATALOG = [
   {
     id: 'natures',
     title: 'Exercices généraux',
-    subtitle: 'Numération, ensembles, fractions, racines, calcul littéral, équations.',
+    subtitle: 'Fractions, équations, inéquations, produit nul, géométrie, didactique, femmes dans les mathématiques.',
   },
   {
     id: 'phrases',
     title: 'Bilan type évaluation',
-    subtitle: 'Exercices mélangés repris de l\'évaluation 1 et de son corrigé.',
+    subtitle: 'Exercices mélangés repris des polycopiés vus en classe, chapitres du partiel uniquement.',
   },
   {
     id: 'general',
