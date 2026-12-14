@@ -127,6 +127,14 @@ import {
 // Exercices repris des documents de cours et d’évaluation du semestre 1,
 // adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
 // ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
+// MathsMaître — exercices généraux et bilan type évaluation
+// Exercices repris des documents de cours et d’évaluation du semestre 1,
+// adaptés pour l’ardoise, corrections vérifiées. Hors didactique et géométrie plane.
+// ============================================================================
 
 const NATURES_SHEETS = [
 {
@@ -1383,622 +1391,548 @@ const STEPS_DATA = [
 ];
 const EXAM_BANK_L2 = [
   {
-    "natureId": "numeration",
-    "sentence": "47 en chiffres romains",
-    "target": "47",
-    "prompt": "Écris 47 en chiffres romains.",
-    "options": [
-      "XLVIIII",
-      "XLVII",
-      "XXXXVII",
-      "ILVII"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "47 = 40 + 7 = XLVII.",
-    "expWrong": "Reprends la méthode : 47 = 40 + 7 = XLVII.",
-    "testTip": "40 + 7."
-  },
-  {
-    "natureId": "numeration",
-    "sentence": "CDXLIV",
-    "target": "CDXLIV",
-    "prompt": "Que vaut CDXLIV ?",
-    "options": [
-      "424",
-      "444",
-      "644",
-      "464"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "400 + 40 + 4 = 444.",
-    "expWrong": "Reprends la méthode : 400 + 40 + 4 = 444.",
-    "testTip": "Découper par rangs."
-  },
-  {
-    "natureId": "numeration",
-    "sentence": "305,8",
-    "target": "305,8",
-    "prompt": "Dans 305,8, quel est le nombre de dixièmes ?",
-    "options": [
-      "8",
-      "305",
-      "30",
-      "3 058"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "305 unités = 3 050 dixièmes, plus 8 : 3 058.",
-    "expWrong": "Reprends la méthode : 305 unités = 3 050 dixièmes, plus 8 : 3 058.",
-    "testTip": "Chiffre ≠ nombre de."
-  },
-  {
-    "natureId": "numeration",
-    "sentence": "3 708,42",
-    "target": "3 708,42",
-    "prompt": "Quel est le chiffre des centaines de 3 708,42 ?",
-    "options": [
-      "8",
-      "7",
-      "3",
-      "0"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "3 milliers, 7 centaines, 0 dizaine, 8 unités.",
-    "expWrong": "Reprends la méthode : 3 milliers, 7 centaines, 0 dizaine, 8 unités.",
-    "testTip": "Lire les rangs."
-  },
-  {
-    "natureId": "numeration",
-    "sentence": "MMXXIV",
-    "target": "MMXXIV",
-    "prompt": "Que vaut MMXXIV ?",
-    "options": [
-      "2 204",
-      "2 024",
-      "2 124",
-      "1 024"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "2 000 + 20 + 4 = 2 024.",
-    "expWrong": "Reprends la méthode : 2 000 + 20 + 4 = 2 024.",
-    "testTip": "Milliers, dizaines, unités."
-  },
-  {
-    "natureId": "ensembles",
-    "sentence": "−7",
-    "target": "−7",
-    "prompt": "Quel est le plus petit ensemble de −7 ?",
-    "options": [
-      "ℕ",
-      "𝔻",
-      "ℚ",
-      "ℤ"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Entier négatif : ℤ.",
-    "expWrong": "Reprends la méthode : Entier négatif : ℤ.",
-    "testTip": "Négatif entier."
-  },
-  {
-    "natureId": "ensembles",
-    "sentence": "3/4",
-    "target": "3/4",
-    "prompt": "Quel est le plus petit ensemble de 3/4 ?",
-    "options": [
-      "ℝ",
-      "𝔻",
-      "ℤ",
-      "ℚ"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "3/4 = 0,75, décimal.",
-    "expWrong": "Reprends la méthode : 3/4 = 0,75, décimal.",
-    "testTip": "Écriture finie."
-  },
-  {
-    "natureId": "ensembles",
-    "sentence": "1/3",
-    "target": "1/3",
-    "prompt": "Quel est le plus petit ensemble de 1/3 ?",
-    "options": [
-      "ℕ",
-      "ℚ",
-      "𝔻",
-      "ℤ"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Quotient d’entiers, écriture infinie : ℚ.",
-    "expWrong": "Reprends la méthode : Quotient d’entiers, écriture infinie : ℚ.",
-    "testTip": "Périodique = rationnel."
-  },
-  {
-    "natureId": "ensembles",
-    "sentence": "√81",
-    "target": "√81",
-    "prompt": "Quel est le plus petit ensemble de √81 ?",
-    "options": [
-      "ℤ",
-      "ℕ",
-      "ℚ",
-      "ℝ"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "√81 = 9 ∈ ℕ.",
-    "expWrong": "Reprends la méthode : √81 = 9 ∈ ℕ.",
-    "testTip": "Simplifier d’abord."
-  },
-  {
-    "natureId": "ensembles",
-    "sentence": "√7",
-    "target": "√7",
-    "prompt": "Quel est le plus petit ensemble de √7 ?",
-    "options": [
-      "ℚ",
-      "𝔻",
-      "ℤ",
-      "ℝ"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "√7 est irrationnel : ℝ.",
-    "expWrong": "Reprends la méthode : √7 est irrationnel : ℝ.",
-    "testTip": "Non rationnel."
-  },
-  {
     "natureId": "fractions",
-    "sentence": "18/24",
-    "target": "18/24",
-    "prompt": "Simplifie 18/24.",
+    "sentence": "15/12",
+    "target": "15/12",
+    "prompt": "Simplifier 15/12 en fraction irréductible.",
     "options": [
-      "6/8",
-      "9/12",
-      "2/3",
-      "3/4"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Diviser par 6 : 3/4.",
-    "expWrong": "Reprends la méthode : Diviser par 6 : 3/4.",
-    "testTip": "PGCD."
-  },
-  {
-    "natureId": "fractions",
-    "sentence": "2/3 + 1/6",
-    "target": "2/3 + 1/6",
-    "prompt": "Calcule 2/3 + 1/6.",
-    "options": [
-      "7/6",
-      "5/6",
-      "3/9",
-      "1/2"
+      "3/4",
+      "5/4",
+      "15/12",
+      "4/5"
     ],
     "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "4/6 + 1/6 = 5/6.",
-    "expWrong": "Reprends la méthode : 4/6 + 1/6 = 5/6.",
-    "testTip": "Même dénominateur."
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "15/12 = (5×3)/(4×3) = 5/4."
   },
   {
-    "natureId": "fractions",
-    "sentence": "3/4 × 8/9",
-    "target": "3/4 × 8/9",
-    "prompt": "Calcule 3/4 × 8/9.",
+    "natureId": "didactique",
+    "sentence": "Jean Brun",
+    "target": "Jean Brun",
+    "prompt": "Selon Jean Brun, un problème est…",
     "options": [
-      "1/2",
-      "2/3",
-      "24/13",
-      "11/13"
+      "un exercice de calcul rapide",
+      "une situation avec un but, dont la solution n’est pas immédiate mais constructible",
+      "une question dont on connaît déjà la réponse",
+      "un énoncé avec des nombres"
     ],
     "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "24/36 = 2/3.",
-    "expWrong": "Reprends la méthode : 24/36 = 2/3.",
-    "testTip": "Produit en ligne."
-  },
-  {
-    "natureId": "fractions",
-    "sentence": "3/4 ÷ 2",
-    "target": "3/4 ÷ 2",
-    "prompt": "Calcule 3/4 ÷ 2.",
-    "options": [
-      "1/2",
-      "3/8",
-      "3/2",
-      "8/3"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "3/4 × 1/2 = 3/8.",
-    "expWrong": "Reprends la méthode : 3/4 × 1/2 = 3/8.",
-    "testTip": "Inverse du diviseur."
-  },
-  {
-    "natureId": "fractions",
-    "sentence": "0,7",
-    "target": "0,7",
-    "prompt": "Écris 0,7 en fraction décimale.",
-    "options": [
-      "70/10",
-      "1/7",
-      "7/10",
-      "7/100"
-    ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "7 dixièmes : 7/10.",
-    "expWrong": "Reprends la méthode : 7 dixièmes : 7/10.",
-    "testTip": "Dixième."
-  },
-  {
-    "natureId": "racines",
-    "sentence": "√45",
-    "target": "√45",
-    "prompt": "Simplifie √45.",
-    "options": [
-      "5√3",
-      "√15",
-      "9√5",
-      "3√5"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "√(9 × 5) = 3√5.",
-    "expWrong": "Reprends la méthode : √(9 × 5) = 3√5.",
-    "testTip": "Carré parfait 9."
-  },
-  {
-    "natureId": "racines",
-    "sentence": "(−3√5)²",
-    "target": "(−3√5)²",
-    "prompt": "Calcule (−3√5)².",
-    "options": [
-      "30",
-      "45",
-      "−45",
-      "15"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "9 × 5 = 45.",
-    "expWrong": "Reprends la méthode : 9 × 5 = 45.",
-    "testTip": "Coefficient au carré."
-  },
-  {
-    "natureId": "racines",
-    "sentence": "√3 × √12",
-    "target": "√3 × √12",
-    "prompt": "Calcule √3 × √12.",
-    "options": [
-      "√15",
-      "3√4",
-      "36",
-      "6"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "√36 = 6.",
-    "expWrong": "Reprends la méthode : √36 = 6.",
-    "testTip": "Regrouper sous la racine."
-  },
-  {
-    "natureId": "racines",
-    "sentence": "√37",
-    "target": "√37",
-    "prompt": "Encadre √37 entre deux entiers consécutifs.",
-    "options": [
-      "7 < √37 < 8",
-      "6 < √37 < 8",
-      "6 < √37 < 7",
-      "5 < √37 < 6"
-    ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "36 < 37 < 49.",
-    "expWrong": "Reprends la méthode : 36 < 37 < 49.",
-    "testTip": "Carrés parfaits voisins."
-  },
-  {
-    "natureId": "racines",
-    "sentence": "√(9 + 16)",
-    "target": "√(9 + 16)",
-    "prompt": "Calcule √(9 + 16).",
-    "options": [
-      "√7",
-      "5",
-      "7",
-      "25"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "√25 = 5.",
-    "expWrong": "Reprends la méthode : √25 = 5.",
-    "testTip": "Somme sous la racine d’abord."
-  }
-];
-
-const EXAM_BANK_L2_S2 = [
-  {
-    "natureId": "developpement",
-    "sentence": "3(x + 5) + 2x",
-    "target": "3(x + 5) + 2x",
-    "prompt": "Développe et réduis.",
-    "options": [
-      "5x + 5",
-      "3x + 15",
-      "6x + 15",
-      "5x + 15"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "3x + 15 + 2x = 5x + 15.",
-    "expWrong": "Reprends la méthode : 3x + 15 + 2x = 5x + 15.",
-    "testTip": "Distribuer puis réduire."
-  },
-  {
-    "natureId": "developpement",
-    "sentence": "(x + 4)²",
-    "target": "(x + 4)²",
-    "prompt": "Développe (x + 4)².",
-    "options": [
-      "2x + 8",
-      "x² + 8x + 16",
-      "x² + 16",
-      "x² + 4x + 16"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "x² + 2 × x × 4 + 16.",
-    "expWrong": "Reprends la méthode : x² + 2 × x × 4 + 16.",
-    "testTip": "Double produit."
-  },
-  {
-    "natureId": "developpement",
-    "sentence": "(2x − 1)(3x + 5)",
-    "target": "(2x − 1)(3x + 5)",
-    "prompt": "Développe et réduis.",
-    "options": [
-      "6x² + 7x − 5",
-      "6x² − 5",
-      "6x² + 13x − 5",
-      "5x² + 7x − 5"
-    ],
-    "answer": 0,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "6x² + 10x − 3x − 5 = 6x² + 7x − 5.",
-    "expWrong": "Reprends la méthode : 6x² + 10x − 3x − 5 = 6x² + 7x − 5.",
-    "testTip": "Quatre produits."
-  },
-  {
-    "natureId": "developpement",
-    "sentence": "−3(x + 4) + 5x − 2",
-    "target": "−3(x + 4) + 5x − 2",
-    "prompt": "Développe et réduis.",
-    "options": [
-      "2x + 10",
-      "−8x − 14",
-      "2x − 14",
-      "8x − 14"
-    ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "−3x − 12 + 5x − 2 = 2x − 14.",
-    "expWrong": "Reprends la méthode : −3x − 12 + 5x − 2 = 2x − 14.",
-    "testTip": "Facteur négatif."
-  },
-  {
-    "natureId": "developpement",
-    "sentence": "(x + 6)(x − 6)",
-    "target": "(x + 6)(x − 6)",
-    "prompt": "Développe (x + 6)(x − 6).",
-    "options": [
-      "2x − 36",
-      "x² − 36",
-      "x² − 12x − 36",
-      "x² + 36"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "a² − b² = x² − 36.",
-    "expWrong": "Reprends la méthode : a² − b² = x² − 36.",
-    "testTip": "Produit conjugué."
-  },
-  {
-    "natureId": "factorisation",
-    "sentence": "2x² − 6x",
-    "target": "2x² − 6x",
-    "prompt": "Factorise 2x² − 6x.",
-    "options": [
-      "2x(x − 6)",
-      "2x(x − 3)",
-      "2(x² − 3x)",
-      "x(2x − 6)"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Facteur commun 2x.",
-    "expWrong": "Reprends la méthode : Facteur commun 2x.",
-    "testTip": "Plus grand facteur."
-  },
-  {
-    "natureId": "factorisation",
-    "sentence": "(x + 3)(x − 6) + 4x(x + 3)",
-    "target": "(x + 3)(x − 6) + 4x(x + 3)",
-    "prompt": "Factorise et réduis.",
-    "options": [
-      "(x − 6)(5x + 3)",
-      "(x + 3)(5x + 6)",
-      "(x + 3)(5x − 6)",
-      "(x + 3)(4x − 6)"
-    ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "(x + 3)[(x − 6) + 4x] = (x + 3)(5x − 6).",
-    "expWrong": "Reprends la méthode : (x + 3)[(x − 6) + 4x] = (x + 3)(5x − 6).",
-    "testTip": "Parenthèse commune."
-  },
-  {
-    "natureId": "factorisation",
-    "sentence": "25x² − 49",
-    "target": "25x² − 49",
-    "prompt": "Factorise 25x² − 49.",
-    "options": [
-      "(5x − 7)²",
-      "(25x − 7)(x + 7)",
-      "(5x − 49)(5x + 1)",
-      "(5x − 7)(5x + 7)"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "(5x)² − 7² = (5x − 7)(5x + 7).",
-    "expWrong": "Reprends la méthode : (5x)² − 7² = (5x − 7)(5x + 7).",
-    "testTip": "Différence de carrés."
-  },
-  {
-    "natureId": "factorisation",
-    "sentence": "3x² + 6x",
-    "target": "3x² + 6x",
-    "prompt": "Factorise 3x² + 6x.",
-    "options": [
-      "3x(x + 6)",
-      "3x(x + 2)",
-      "3(x² + 2x)",
-      "x(3x + 6)"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Facteur commun 3x.",
-    "expWrong": "Reprends la méthode : Facteur commun 3x.",
-    "testTip": "Plus grand facteur."
-  },
-  {
-    "natureId": "equations",
-    "sentence": "3x + 4 = 19",
-    "target": "3x + 4 = 19",
-    "prompt": "Résous l’équation.",
-    "options": [
-      "x = 15",
-      "x = 23/3",
-      "x = 3",
-      "x = 5"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "3x = 15, donc x = 5.",
-    "expWrong": "Reprends la méthode : 3x = 15, donc x = 5.",
-    "testTip": "Isoler x."
-  },
-  {
-    "natureId": "equations",
-    "sentence": "2x + 3 = 5x − 6",
-    "target": "2x + 3 = 5x − 6",
-    "prompt": "Résous l’équation.",
-    "options": [
-      "x = −3",
-      "x = 1",
-      "x = 9",
-      "x = 3"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "−3x = −9, donc x = 3.",
-    "expWrong": "Reprends la méthode : −3x = −9, donc x = 3.",
-    "testTip": "Regrouper les x."
-  },
-  {
-    "natureId": "equations",
-    "sentence": "x + 5 < 7",
-    "target": "x + 5 < 7",
-    "prompt": "Résous l’inéquation.",
-    "options": [
-      "x > 2",
-      "x < 12",
-      "x ≤ 2",
-      "x < 2"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Soustraire 5 : x < 2.",
-    "expWrong": "Reprends la méthode : Soustraire 5 : x < 2.",
-    "testTip": "Pas d’inversion."
-  },
-  {
-    "natureId": "equations",
-    "sentence": "−x + 4 ≥ 2x − 1",
-    "target": "−x + 4 ≥ 2x − 1",
-    "prompt": "Résous l’inéquation.",
-    "options": [
-      "x ≥ −5/3",
-      "x ≤ 5/3",
-      "x ≥ 5/3",
-      "x ≤ −5/3"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "−3x ≥ −5, division par −3 : x ≤ 5/3.",
-    "expWrong": "Reprends la méthode : −3x ≥ −5, division par −3 : x ≤ 5/3.",
-    "testTip": "Inversion avec négatif."
-  },
-  {
-    "natureId": "produit_nul",
-    "sentence": "(x − 4)(−2x + 7) = 0",
-    "target": "(x − 4)(−2x + 7) = 0",
-    "prompt": "Résous l’équation.",
-    "options": [
-      "x = 4 seulement",
-      "x = 7/2 seulement",
-      "x = 4 ou x = 7/2",
-      "x = −4 ou x = −7/2"
-    ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Chaque facteur nul : 4 ou 7/2.",
-    "expWrong": "Reprends la méthode : Chaque facteur nul : 4 ou 7/2.",
-    "testTip": "Produit nul."
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Brun : situation initiale avec un but, suite d’actions ou d’opérations, solution non immédiate mais constructible."
   },
   {
     "natureId": "produit_nul",
     "sentence": "4x² − 8x = 0",
     "target": "4x² − 8x = 0",
-    "prompt": "Résous l’équation.",
+    "prompt": "Résoudre 4x² − 8x = 0.",
     "options": [
-      "x = 0 ou x = −2",
-      "x = 4 ou x = 2",
+      "x = 2 seulement",
       "x = 0 ou x = 2",
-      "x = 2 seulement"
+      "x = 0 ou x = −2",
+      "x = 4 ou x = 8"
     ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "4x(x − 2) = 0 : 0 ou 2.",
-    "expWrong": "Reprends la méthode : 4x(x − 2) = 0 : 0 ou 2.",
-    "testTip": "Ne pas diviser par x."
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "4x(x − 2) = 0, donc x = 0 ou x = 2."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "120/140",
+    "target": "120/140",
+    "prompt": "Simplifier 120/140 en fraction irréductible.",
+    "options": [
+      "12/14",
+      "6/7",
+      "5/6",
+      "60/70"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "120/140 = (120÷20)/(140÷20) = 6/7."
+  },
+  {
+    "natureId": "didactique",
+    "sentence": "Objectif du programme",
+    "target": "Objectif du programme",
+    "prompt": "Face à une activité de maths, l’attendu du cours est de savoir…",
+    "options": [
+      "réciter les programmes par cœur",
+      "associer l’activité à l’objectif du programme, extrait fourni",
+      "inventer un objectif",
+      "éviter les programmes"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "On n’apprend pas les programmes par cœur : on retrouve l’objectif dans l’extrait fourni."
   },
   {
     "natureId": "produit_nul",
-    "sentence": "9x² − 25 = 0",
-    "target": "9x² − 25 = 0",
-    "prompt": "Résous l’équation.",
+    "sentence": "(4x − 8)(x + 3) = 0",
+    "target": "(4x − 8)(x + 3) = 0",
+    "prompt": "Résoudre (4x − 8)(x + 3) = 0.",
     "options": [
-      "x = 25/9 ou x = −25/9",
-      "x = 3/5 ou x = −3/5",
-      "x = 5/3 ou x = −5/3",
-      "x = 5/3 seulement"
+      "x = 2 ou x = −3",
+      "x = −2 ou x = 3",
+      "x = 8 ou x = −3",
+      "x = 2 ou x = 3"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "4x − 8 = 0 ou x + 3 = 0, donc x = 2 ou x = −3."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "3/5 − 2/7",
+    "target": "3/5 − 2/7",
+    "prompt": "Calculer 3/5 − 2/7.",
+    "options": [
+      "1/2",
+      "11/35",
+      "1/35",
+      "21/35"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "3/5 − 2/7 = 21/35 − 10/35 = 11/35."
+  },
+  {
+    "natureId": "didactique",
+    "sentence": "Cycle 3",
+    "target": "Cycle 3",
+    "prompt": "Au cycle 3, en mathématiques, apparaissent notamment…",
+    "options": [
+      "les fractions et les décimaux, la proportionnalité",
+      "uniquement le comptage",
+      "aucun calcul",
+      "seulement le jeu libre"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Cycle 3 : fractions et décimaux, proportionnalité, géométrie plus formelle."
+  },
+  {
+    "natureId": "geometrie",
+    "sentence": "Co-internes",
+    "target": "Co-internes",
+    "prompt": "Deux droites parallèles sont coupées par une sécante. Les angles co-internes, du même côté, sont…",
+    "options": [
+      "égaux",
+      "complémentaires",
+      "supplémentaires",
+      "opposés par le sommet"
     ],
     "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "(3x − 5)(3x + 5) = 0 : ±5/3.",
-    "expWrong": "Reprends la méthode : (3x − 5)(3x + 5) = 0 : ±5/3.",
-    "testTip": "Deux signes."
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Les angles co-internes entre parallèles sont supplémentaires : leur somme vaut 180°."
+  },
+  {
+    "natureId": "produit_nul",
+    "sentence": "x² − 7x = 0",
+    "target": "x² − 7x = 0",
+    "prompt": "Résoudre x² − 7x = 0.",
+    "options": [
+      "x = 7 seulement",
+      "x = 0 ou x = −7",
+      "x = 0 ou x = 7",
+      "x = 1 ou x = 7"
+    ],
+    "answer": 2,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "x(x − 7) = 0, donc x = 0 ou x = 7."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "−x + 4 ≥ 2x − 1",
+    "target": "−x + 4 ≥ 2x − 1",
+    "prompt": "Résoudre −x + 4 ≥ 2x − 1.",
+    "options": [
+      "x ≥ 5/3",
+      "x ≤ 5/3",
+      "x ≤ 3/5",
+      "x ≥ −5/3"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "−x + 4 ≥ 2x − 1 donne 5 ≥ 3x, donc x ≤ 5/3."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "9 × (−4/5)",
+    "target": "9 × (−4/5)",
+    "prompt": "Calculer 9 × (−4/5).",
+    "options": [
+      "36/5",
+      "−36/5",
+      "−13/5",
+      "45/4"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "9 × (−4/5) = −36/5."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "−6/7",
+    "target": "−6/7",
+    "prompt": "Quel est l’inverse de −6/7 ?",
+    "options": [
+      "6/7",
+      "−7/6",
+      "7/6",
+      "−6/7"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "L’inverse de −6/7 est −7/6, car leur produit vaut 1."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "−2/7 ÷ 3/4",
+    "target": "−2/7 ÷ 3/4",
+    "prompt": "Calculer −2/7 ÷ 3/4.",
+    "options": [
+      "−8/21",
+      "−6/28 seulement",
+      "8/21",
+      "−21/8"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "−2/7 ÷ 3/4 = −2/7 × 4/3 = −8/21."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "Forfaits téléphoniques",
+    "target": "Forfaits téléphoniques",
+    "prompt": "A : 12 € + 0,10 €/min. B : 20 € + 0,05 €/min. À partir de combien de minutes B devient-il moins cher que A ?",
+    "options": [
+      "Plus de 80 minutes",
+      "Plus de 160 minutes",
+      "Plus de 200 minutes",
+      "Plus de 320 minutes"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "20 + 0,05x < 12 + 0,10x donne 8 < 0,05x, donc x > 160 minutes."
+  },
+  {
+    "natureId": "produit_nul",
+    "sentence": "(2x + 10)(2x − 6) = 0",
+    "target": "(2x + 10)(2x − 6) = 0",
+    "prompt": "Résoudre (2x + 10)(2x − 6) = 0.",
+    "options": [
+      "x = 5 ou x = 3",
+      "x = −5 ou x = 3",
+      "x = −10 ou x = 6",
+      "x = −5 ou x = −3"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "2x + 10 = 0 ou 2x − 6 = 0, donc x = −5 ou x = 3."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "19/20 − 3/4",
+    "target": "19/20 − 3/4",
+    "prompt": "Calculer 19/20 − 3/4.",
+    "options": [
+      "16/16",
+      "1/5",
+      "4/20 seulement",
+      "22/20"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "19/20 − 3/4 = 19/20 − 15/20 = 4/20 = 1/5."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "4/5 × 5/4",
+    "target": "4/5 × 5/4",
+    "prompt": "Calculer 4/5 × 5/4.",
+    "options": [
+      "20/20 seulement",
+      "1",
+      "9/9 seulement",
+      "16/25"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "4/5 × 5/4 = 20/20 = 1."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "−2/3 ÷ 14/−5",
+    "target": "−2/3 ÷ 14/−5",
+    "prompt": "Calculer −2/3 ÷ 14/−5.",
+    "options": [
+      "−5/21",
+      "5/21",
+      "28/15",
+      "−28/15"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "−2/3 ÷ 14/−5 = −2/3 × −5/14 = 10/42 = 5/21."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "45/49",
+    "target": "45/49",
+    "prompt": "Simplifier 45/49 en fraction irréductible.",
+    "options": [
+      "9/10",
+      "5/7",
+      "45/49, déjà irréductible",
+      "15/16"
+    ],
+    "answer": 2,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "45 et 49 n’ont aucun diviseur commun autre que 1 : 45/49 est déjà irréductible."
   }
 ];
-
+const EXAM_BANK_L2_S2 = [
+  {
+    "natureId": "equations",
+    "sentence": "x + 4 = 8 − x",
+    "target": "x + 4 = 8 − x",
+    "prompt": "Résoudre x + 4 = 8 − x.",
+    "options": [
+      "x = 4",
+      "x = 2",
+      "x = −2",
+      "x = 6"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "x + 4 = 8 − x donne 2x = 4, donc x = 2."
+  },
+  {
+    "natureId": "femmes_maths",
+    "sentence": "Effet Matilda",
+    "target": "Effet Matilda",
+    "prompt": "L’effet Matilda, c’est…",
+    "options": [
+      "la réussite des femmes en maths",
+      "le travail des femmes attribué à des hommes ou passé sous silence",
+      "une méthode de calcul",
+      "un théorème de géométrie"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Effet Matilda : travail et découvertes des femmes attribués à des hommes, ou passés sous silence."
+  },
+  {
+    "natureId": "geometrie",
+    "sentence": "Diagonales égales et milieu",
+    "target": "Diagonales égales et milieu",
+    "prompt": "Un quadrilatère dont les diagonales ont même longueur et se coupent en leur milieu est…",
+    "options": [
+      "un losange",
+      "un rectangle",
+      "un trapèze quelconque",
+      "un parallélogramme quelconque seulement"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Diagonales se coupant en leur milieu : parallélogramme. En plus égales : rectangle."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "−x + 4 = 3x − 6",
+    "target": "−x + 4 = 3x − 6",
+    "prompt": "Résoudre −x + 4 = 3x − 6.",
+    "options": [
+      "x = 2,5",
+      "x = −2,5",
+      "x = 5",
+      "x = 1"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "−x + 4 = 3x − 6 donne 10 = 4x, donc x = 2,5."
+  },
+  {
+    "natureId": "femmes_maths",
+    "sentence": "Huit explications",
+    "target": "Huit explications",
+    "prompt": "Laquelle fait partie des huit explications du cours ?",
+    "options": [
+      "Les femmes sont moins douées",
+      "L’appropriation de leur travail par des hommes",
+      "Les mathématiques sont trop difficiles",
+      "Le hasard"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "L’appropriation de leur travail par des hommes est l’une des huit explications. Ce n’est pas une question de capacité."
+  },
+  {
+    "natureId": "geometrie",
+    "sentence": "Diagonales égales, perpendiculaires, milieu",
+    "target": "Diagonales égales, perpendiculaires, milieu",
+    "prompt": "Un quadrilatère dont les diagonales sont égales, perpendiculaires et se coupent en leur milieu est…",
+    "options": [
+      "un rectangle seulement",
+      "un losange seulement",
+      "un carré",
+      "un trapèze isocèle"
+    ],
+    "answer": 2,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Égales : rectangle. Perpendiculaires : losange. Les deux : carré."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "Location de vélos",
+    "target": "Location de vélos",
+    "prompt": "Formule A : 10 € + 3 € par heure. Formule B : 4 € + 5 € par heure. Pour combien d’heures les coûts sont-ils identiques ?",
+    "options": [
+      "2 heures",
+      "3 heures",
+      "4 heures",
+      "6 heures"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "10 + 3x = 4 + 5x donne 6 = 2x, donc x = 3 heures."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "−5/7 − 2/3",
+    "target": "−5/7 − 2/3",
+    "prompt": "Calculer −5/7 − 2/3.",
+    "options": [
+      "−29/21",
+      "−3/10",
+      "29/21",
+      "−1/21"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "−5/7 − 2/3 = −15/21 − 14/21 = −29/21."
+  },
+  {
+    "natureId": "didactique",
+    "sentence": "Solution constructible",
+    "target": "Solution constructible",
+    "prompt": "Dire que la solution d’un problème est « constructible », c’est dire qu’elle…",
+    "options": [
+      "saute aux yeux",
+      "peut être construite par la réflexion et l’action",
+      "est donnée par le maître",
+      "n’existe pas"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "La solution ne saute pas aux yeux, mais elle peut être construite par la réflexion et l’action."
+  },
+  {
+    "natureId": "geometrie",
+    "sentence": "Angle inscrit 30°",
+    "target": "Angle inscrit 30°",
+    "prompt": "Un angle inscrit vaut 30°. L’angle au centre qui intercepte le même arc vaut…",
+    "options": [
+      "15°",
+      "30°",
+      "60°",
+      "150°"
+    ],
+    "answer": 2,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "L’angle au centre vaut le double de l’angle inscrit : 2 × 30° = 60°."
+  },
+  {
+    "natureId": "produit_nul",
+    "sentence": "4x² − 36 = 0",
+    "target": "4x² − 36 = 0",
+    "prompt": "Résoudre 4x² − 36 = 0.",
+    "options": [
+      "x = 3 seulement",
+      "x = 3 ou x = −3",
+      "x = 9 ou x = −9",
+      "x = 6 ou x = −6"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "4x² = 36 donne x² = 9, donc x = 3 ou x = −3."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "5 ≤ 3x − 7",
+    "target": "5 ≤ 3x − 7",
+    "prompt": "Résoudre 5 ≤ 3x − 7.",
+    "options": [
+      "x ≤ 4",
+      "x ≥ 4",
+      "x ≥ −4",
+      "x ≥ 2/3"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "5 ≤ 3x − 7 donne 12 ≤ 3x, donc x ≥ 4."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "Léa et les cahiers",
+    "target": "Léa et les cahiers",
+    "prompt": "Léa a 30 €. Elle achète un stylo à 4 € et des cahiers à 5 €. Combien de cahiers peut-elle acheter au maximum ?",
+    "options": [
+      "4 cahiers",
+      "5 cahiers",
+      "6 cahiers",
+      "7 cahiers"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "4 + 5x ≤ 30 donne 5x ≤ 26, donc x ≤ 5,2 : au maximum 5 cahiers."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "Sortie en bus",
+    "target": "Sortie en bus",
+    "prompt": "Transport 180 €, entrée 6 € par élève, budget 420 €. Nombre maximal d’élèves ?",
+    "options": [
+      "30 élèves",
+      "40 élèves",
+      "60 élèves",
+      "70 élèves"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "180 + 6x ≤ 420 donne 6x ≤ 240, donc x ≤ 40 élèves."
+  },
+  {
+    "natureId": "produit_nul",
+    "sentence": "(3x + 1)² = 16",
+    "target": "(3x + 1)² = 16",
+    "prompt": "Résoudre (3x + 1)² = 16.",
+    "options": [
+      "x = 1 seulement",
+      "x = 1 ou x = −5/3",
+      "x = 5 ou x = −5",
+      "x = 1 ou x = 5/3"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "3x + 1 = 4 ou 3x + 1 = −4, donc x = 1 ou x = −5/3."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "−7/6 − 5/4",
+    "target": "−7/6 − 5/4",
+    "prompt": "Calculer −7/6 − 5/4.",
+    "options": [
+      "−29/12",
+      "−2/10",
+      "29/12",
+      "−1/12"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "−7/6 − 5/4 = −14/12 − 15/12 = −29/12."
+  }
+];
 const PHRASES_SHEETS = [
   {
     "id": "bilan_litteral",
@@ -2258,621 +2192,548 @@ const PHRASES_PITFALLS_MEMO = [
 const PHRASES_STEPS_DATA = [];
 const PHRASES_EXAM_BANK_L2 = [
   {
-    "natureId": "bilan_litteral",
-    "sentence": "2 adultes et 5 enfants, prix a et e",
-    "target": "2 adultes",
-    "prompt": "Prix total pour 2 adultes et 5 enfants ?",
+    "natureId": "produit_nul",
+    "sentence": "(x − 4)(−2x + 7) = 0",
+    "target": "(x − 4)(−2x + 7) = 0",
+    "prompt": "Résoudre (x − 4)(−2x + 7) = 0.",
     "options": [
-      "2a × 5e",
-      "2a + 5e",
-      "7ae",
-      "5a + 2e"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "2a + 5e.",
-    "expWrong": "Reprends la méthode : 2a + 5e.",
-    "testTip": "Traduire."
-  },
-  {
-    "natureId": "bilan_litteral",
-    "sentence": "(3x + 4)²",
-    "target": "(3x + 4)²",
-    "prompt": "Développe (3x + 4)².",
-    "options": [
-      "9x² + 16",
-      "9x² + 12x + 16",
-      "6x² + 24x + 16",
-      "9x² + 24x + 16"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "9x² + 24x + 16.",
-    "expWrong": "Reprends la méthode : 9x² + 24x + 16.",
-    "testTip": "Double produit."
-  },
-  {
-    "natureId": "bilan_litteral",
-    "sentence": "(x − 5)² − (x + 1)(3x − 2)",
-    "target": "(x − 5)² − (x + 1)(3x − 2)",
-    "prompt": "Développe et réduis.",
-    "options": [
-      "4x² − 11x + 27",
-      "−2x² − 11x + 23",
-      "−2x² − 11x + 27",
-      "−2x² − 9x + 23"
-    ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "x² − 10x + 25 − (3x² + x − 2) = −2x² − 11x + 27.",
-    "expWrong": "Reprends la méthode : x² − 10x + 25 − (3x² + x − 2) = −2x² − 11x + 27.",
-    "testTip": "Parenthèse avant le moins."
-  },
-  {
-    "natureId": "bilan_litteral",
-    "sentence": "4(x + 5) + (x + 5)(3x − 2)",
-    "target": "4(x + 5) + (x + 5)(3x − 2)",
-    "prompt": "Factorise et réduis.",
-    "options": [
-      "4(3x + 2)",
-      "(x + 5)(7x − 2)",
-      "(x + 5)(3x + 2)",
-      "(x + 5)(3x − 2)"
-    ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "(x + 5)(4 + 3x − 2) = (x + 5)(3x + 2).",
-    "expWrong": "Reprends la méthode : (x + 5)(4 + 3x − 2) = (x + 5)(3x + 2).",
-    "testTip": "Facteur commun."
-  },
-  {
-    "natureId": "bilan_litteral",
-    "sentence": "(x − 3)² − 36",
-    "target": "(x − 3)² − 36",
-    "prompt": "Factorise.",
-    "options": [
-      "(x − 9)²",
-      "(x − 9)(x + 3)",
-      "(x − 3)(x + 3)",
-      "(x − 39)(x + 33)"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "[(x − 3) − 6][(x − 3) + 6] = (x − 9)(x + 3).",
-    "expWrong": "Reprends la méthode : [(x − 3) − 6][(x − 3) + 6] = (x − 9)(x + 3).",
-    "testTip": "Différence de carrés."
-  },
-  {
-    "natureId": "bilan_nombres",
-    "sentence": "√81",
-    "target": "√81",
-    "prompt": "Plus petit ensemble de √81 ?",
-    "options": [
-      "ℤ",
-      "ℕ",
-      "ℚ",
-      "ℝ"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "√81 = 9 ∈ ℕ.",
-    "expWrong": "Reprends la méthode : √81 = 9 ∈ ℕ.",
-    "testTip": "Simplifier."
-  },
-  {
-    "natureId": "bilan_nombres",
-    "sentence": "1/3",
-    "target": "1/3",
-    "prompt": "Plus petit ensemble de 1/3 ?",
-    "options": [
-      "ℕ",
-      "ℚ",
-      "𝔻",
-      "ℤ"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Rationnel non décimal : ℚ.",
-    "expWrong": "Reprends la méthode : Rationnel non décimal : ℚ.",
-    "testTip": "Écriture infinie."
-  },
-  {
-    "natureId": "bilan_nombres",
-    "sentence": "−56",
-    "target": "−56",
-    "prompt": "−56 appartient-il à ℚ ?",
-    "options": [
-      "Non, pas une fraction",
-      "Oui, car décimal seulement",
-      "Oui, −56 = −56/1",
-      "Non, entier négatif"
-    ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Tout entier relatif est rationnel.",
-    "expWrong": "Reprends la méthode : Tout entier relatif est rationnel.",
-    "testTip": "Quotient par 1."
-  },
-  {
-    "natureId": "bilan_nombres",
-    "sentence": "0,222…",
-    "target": "0,222…",
-    "prompt": "0,222… est-il rationnel ?",
-    "options": [
-      "Non, irrationnel",
-      "Oui, 2/9",
-      "Non, infini",
-      "Oui, décimal"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Écriture périodique : 2/9.",
-    "expWrong": "Reprends la méthode : Écriture périodique : 2/9.",
-    "testTip": "Périodique = rationnel."
-  },
-  {
-    "natureId": "bilan_racines",
-    "sentence": "(−3√2)²",
-    "target": "(−3√2)²",
-    "prompt": "Calcule (−3√2)².",
-    "options": [
-      "12",
-      "18",
-      "−18",
-      "6"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "9 × 2 = 18.",
-    "expWrong": "Reprends la méthode : 9 × 2 = 18.",
-    "testTip": "Coefficient au carré."
-  },
-  {
-    "natureId": "bilan_racines",
-    "sentence": "√3 × √12",
-    "target": "√3 × √12",
-    "prompt": "Calcule √3 × √12.",
-    "options": [
-      "√15",
-      "36",
-      "3√4",
-      "6"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "√36 = 6.",
-    "expWrong": "Reprends la méthode : √36 = 6.",
-    "testTip": "Regrouper."
-  },
-  {
-    "natureId": "bilan_racines",
-    "sentence": "2√3 − 5√3",
-    "target": "2√3 − 5√3",
-    "prompt": "Calcule 2√3 − 5√3.",
-    "options": [
-      "7√3",
-      "−3√3",
-      "3√3",
-      "−3"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "(2 − 5)√3 = −3√3.",
-    "expWrong": "Reprends la méthode : (2 − 5)√3 = −3√3.",
-    "testTip": "Même racine."
-  },
-  {
-    "natureId": "bilan_racines",
-    "sentence": "√37",
-    "target": "√37",
-    "prompt": "Encadre √37.",
-    "options": [
-      "6 < √37 < 8",
-      "6 < √37 < 7",
-      "5 < √37 < 6",
-      "7 < √37 < 8"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "36 < 37 < 49.",
-    "expWrong": "Reprends la méthode : 36 < 37 < 49.",
-    "testTip": "Carrés voisins."
-  },
-  {
-    "natureId": "bilan_racines",
-    "sentence": "√49",
-    "target": "√49",
-    "prompt": "Que vaut √49 ?",
-    "options": [
-      "±7",
-      "−7",
-      "24,5",
-      "7"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Racine positive : 7.",
-    "expWrong": "Reprends la méthode : Racine positive : 7.",
-    "testTip": "√a ≥ 0."
-  },
-  {
-    "natureId": "bilan_numeration",
-    "sentence": "99 en romain",
-    "target": "99",
-    "prompt": "Écris 99 en chiffres romains.",
-    "options": [
-      "IC",
-      "LXXXXIX",
-      "XCXI",
-      "XCIX"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "90 + 9 = XCIX.",
-    "expWrong": "Reprends la méthode : 90 + 9 = XCIX.",
-    "testTip": "Découper."
-  },
-  {
-    "natureId": "bilan_numeration",
-    "sentence": "MMXXIII",
-    "target": "MMXXIII",
-    "prompt": "Que vaut MMXXIII ?",
-    "options": [
-      "2 123",
-      "1 023",
-      "2 203",
-      "2 023"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "2 000 + 20 + 3 = 2 023.",
-    "expWrong": "Reprends la méthode : 2 000 + 20 + 3 = 2 023.",
-    "testTip": "Par rangs."
-  },
-  {
-    "natureId": "bilan_numeration",
-    "sentence": "47 005,008",
-    "target": "47 005,008",
-    "prompt": "Chiffre des dixièmes de 47 005,008 ?",
-    "options": [
-      "8",
-      "7",
-      "0",
-      "5"
-    ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Après la virgule : 0, 0, 8.",
-    "expWrong": "Reprends la méthode : Après la virgule : 0, 0, 8.",
-    "testTip": "Rangs décimaux."
-  },
-  {
-    "natureId": "bilan_numeration",
-    "sentence": "305,8",
-    "target": "305,8",
-    "prompt": "Nombre de dixièmes de 305,8 ?",
-    "options": [
-      "305",
-      "30",
-      "3 058",
-      "8"
-    ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "3 050 + 8 = 3 058.",
-    "expWrong": "Reprends la méthode : 3 050 + 8 = 3 058.",
-    "testTip": "Chiffre ≠ nombre."
-  },
-  {
-    "natureId": "bilan_numeration",
-    "sentence": "3 708,42",
-    "target": "3 708,42",
-    "prompt": "Décomposition correcte de 3 708,42 ?",
-    "options": [
-      "3 000 + 700 + 8 + 4/10 + 2/100",
-      "3 000 + 70 + 8 + 42/10",
-      "37 + 8 + 42/100",
-      "3 708 + 42"
+      "x = 4 ou x = 3,5",
+      "x = −4 ou x = −3,5",
+      "x = 4 ou x = −3,5",
+      "x = 0 ou x = 4"
     ],
     "answer": 0,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Chaque chiffre selon son rang.",
-    "expWrong": "Reprends la méthode : Chaque chiffre selon son rang.",
-    "testTip": "Position."
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "x − 4 = 0 ou −2x + 7 = 0, donc x = 4 ou x = 3,5."
   },
   {
-    "natureId": "bilan_equations",
-    "sentence": "5 + 4x = 3x − 7",
-    "target": "5 + 4x = 3x − 7",
-    "prompt": "Résous l’équation.",
+    "natureId": "fractions",
+    "sentence": "14/−21",
+    "target": "14/−21",
+    "prompt": "Simplifier 14/−21 en fraction irréductible.",
     "options": [
-      "x = 12",
-      "x = −2",
-      "x = 2",
-      "x = −12"
+      "2/3",
+      "−3/2",
+      "−2/3",
+      "7/−10"
     ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "x = −12.",
-    "expWrong": "Reprends la méthode : x = −12.",
-    "testTip": "Regrouper."
-  }
-];
-
-const PHRASES_EXAM_BANK_L2_S2 = [
+    "answer": 2,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "14/−21 = −14/21 = −2/3."
+  },
   {
-    "natureId": "bilan_equations",
+    "natureId": "didactique",
+    "sentence": "Roland Charnay",
+    "target": "Roland Charnay",
+    "prompt": "Laquelle est une fausse représentation selon Roland Charnay ?",
+    "options": [
+      "Un problème peut avoir plusieurs démarches",
+      "Il faut utiliser tous les nombres de l’énoncé",
+      "Un problème peut ne pas être numérique",
+      "On peut chercher par essais"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Charnay : croire qu’il faut utiliser tous les nombres de l’énoncé est une fausse représentation."
+  },
+  {
+    "natureId": "produit_nul",
+    "sentence": "9x² − 25 = 0",
+    "target": "9x² − 25 = 0",
+    "prompt": "Résoudre 9x² − 25 = 0.",
+    "options": [
+      "x = 5/3 seulement",
+      "x = 25/9 ou x = −25/9",
+      "x = 5/3 ou x = −5/3",
+      "x = 3/5 ou x = −3/5"
+    ],
+    "answer": 2,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "(3x − 5)(3x + 5) = 0, donc x = 5/3 ou x = −5/3."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "1/2 + 2/3",
+    "target": "1/2 + 2/3",
+    "prompt": "Calculer 1/2 + 2/3.",
+    "options": [
+      "3/5",
+      "7/6",
+      "3/6",
+      "5/6"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "1/2 + 2/3 = 3/6 + 4/6 = 7/6."
+  },
+  {
+    "natureId": "didactique",
+    "sentence": "Cycle 1",
+    "target": "Cycle 1",
+    "prompt": "Au cycle 1, en mathématiques, on privilégie…",
+    "options": [
+      "les fractions et les décimaux",
+      "manipuler, découvrir les nombres, explorer formes et grandeurs",
+      "la géométrie formelle",
+      "la proportionnalité"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Cycle 1 : manipuler, découvrir les nombres, explorer formes et grandeurs."
+  },
+  {
+    "natureId": "produit_nul",
     "sentence": "(x − 6)(2x + 7) = 0",
     "target": "(x − 6)(2x + 7) = 0",
-    "prompt": "Résous l’équation.",
+    "prompt": "Résoudre (x − 6)(2x + 7) = 0.",
     "options": [
-      "x = −6 ou x = 7/2",
-      "x = 6 seulement",
-      "x = −7/2 seulement",
-      "x = 6 ou x = −7/2"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Chaque facteur nul.",
-    "expWrong": "Reprends la méthode : Chaque facteur nul.",
-    "testTip": "Produit nul."
-  },
-  {
-    "natureId": "bilan_equations",
-    "sentence": "4x² − 36 = 0",
-    "target": "4x² − 36 = 0",
-    "prompt": "Résous l’équation.",
-    "options": [
-      "x = 3 seulement",
-      "x = 6 ou x = −6",
-      "x = 3 ou x = −3",
-      "x = 9 ou x = −9"
+      "x = 6 ou x = 3,5",
+      "x = −6 ou x = −3,5",
+      "x = 6 ou x = −3,5",
+      "x = 6 ou x = −7"
     ],
     "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "x² = 9 : ±3.",
-    "expWrong": "Reprends la méthode : x² = 9 : ±3.",
-    "testTip": "Deux signes."
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "x − 6 = 0 ou 2x + 7 = 0, donc x = 6 ou x = −3,5."
   },
   {
-    "natureId": "bilan_equations",
-    "sentence": "−3x ≥ −5",
-    "target": "−3x ≥ −5",
-    "prompt": "Résous l’inéquation.",
+    "natureId": "equations",
+    "sentence": "Billets de cinéma",
+    "target": "Billets de cinéma",
+    "prompt": "Quatre adultes et six enfants paient 74 €. Le billet adulte coûte 5 € de plus que le billet enfant. Quel est le prix de chaque billet ?",
     "options": [
-      "x ≤ 5/3",
-      "x ≥ 5/3",
-      "x ≤ −5/3",
-      "x ≥ −5/3"
+      "Enfant 4 €, adulte 9 €",
+      "Enfant 5,40 €, adulte 10,40 €",
+      "Enfant 5 €, adulte 10 €",
+      "Enfant 10,40 €, adulte 5,40 €"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "6x + 4(x + 5) = 74 donne 10x + 20 = 74, donc x = 5,40 : enfant 5,40 €, adulte 10,40 €."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "2/7 × 4/3",
+    "target": "2/7 × 4/3",
+    "prompt": "Calculer 2/7 × 4/3.",
+    "options": [
+      "6/10",
+      "8/21",
+      "8/10",
+      "21/8"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "2/7 × 4/3 = 8/21."
+  },
+  {
+    "natureId": "didactique",
+    "sentence": "Fausse représentation",
+    "target": "Fausse représentation",
+    "prompt": "Laquelle est une fausse représentation selon Charnay ?",
+    "options": [
+      "Un problème est forcément numérique",
+      "Un problème peut se résoudre de plusieurs façons",
+      "Un problème peut ne pas avoir de solution",
+      "Un problème peut être géométrique"
     ],
     "answer": 0,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Division par −3 : sens inversé.",
-    "expWrong": "Reprends la méthode : Division par −3 : sens inversé.",
-    "testTip": "Inversion."
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Charnay : croire qu’un problème est forcément numérique est une fausse représentation."
   },
   {
-    "natureId": "bilan_equations",
+    "natureId": "geometrie",
+    "sentence": "Somme des angles d’un quadrilatère",
+    "target": "Somme des angles d’un quadrilatère",
+    "prompt": "Quelle est la somme des angles d’un quadrilatère ?",
+    "options": [
+      "180°",
+      "270°",
+      "360°",
+      "540°"
+    ],
+    "answer": 2,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "La somme des angles d’un quadrilatère vaut 360°."
+  },
+  {
+    "natureId": "produit_nul",
+    "sentence": "25 − (2x + 1)² = 0",
+    "target": "25 − (2x + 1)² = 0",
+    "prompt": "Résoudre 25 − (2x + 1)² = 0.",
+    "options": [
+      "x = 2 ou x = −3",
+      "x = 5 ou x = −5",
+      "x = 2 ou x = 3",
+      "x = −2 ou x = 3"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "(5 − (2x + 1))(5 + (2x + 1)) = (4 − 2x)(6 + 2x) = 0, donc x = 2 ou x = −3."
+  },
+  {
+    "natureId": "produit_nul",
     "sentence": "x² − 8x + 9 = 9",
     "target": "x² − 8x + 9 = 9",
-    "prompt": "Résous l’équation.",
+    "prompt": "Résoudre x² − 8x + 9 = 9.",
     "options": [
       "x = 8 seulement",
+      "x = 0 ou x = 8",
       "x = 0 ou x = −8",
-      "x = 1 ou x = 9",
-      "x = 0 ou x = 8"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "x(x − 8) = 0 : 0 ou 8.",
-    "expWrong": "Reprends la méthode : x(x − 8) = 0 : 0 ou 8.",
-    "testTip": "Ramener à zéro."
-  },
-  {
-    "natureId": "bilan_methode",
-    "sentence": "(3x − 4)(x + 2) + 2(2x − 5)",
-    "target": "(3x − 4)(x + 2) + 2(2x − 5)",
-    "prompt": "Développe et réduis.",
-    "options": [
-      "5x² + 6x − 18",
-      "3x² + 6x − 18",
-      "3x² + 2x − 18",
-      "3x² + 6x − 8"
+      "x = 1 ou x = 9"
     ],
     "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "3x² + 2x − 8 + 4x − 10 = 3x² + 6x − 18.",
-    "expWrong": "Reprends la méthode : 3x² + 2x − 8 + 4x − 10 = 3x² + 6x − 18.",
-    "testTip": "Parties séparées."
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "x² − 8x = 0 donne x(x − 8) = 0, donc x = 0 ou x = 8."
   },
   {
-    "natureId": "bilan_methode",
-    "sentence": "√27 ÷ √3",
-    "target": "√27 ÷ √3",
-    "prompt": "Calcule √27 ÷ √3.",
+    "natureId": "produit_nul",
+    "sentence": "9x² − 20 = 5",
+    "target": "9x² − 20 = 5",
+    "prompt": "Résoudre 9x² − 20 = 5.",
     "options": [
-      "√24",
-      "9",
-      "√9/3",
-      "3"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "√27 = 3√3, divisé par √3 : 3.",
-    "expWrong": "Reprends la méthode : √27 = 3√3, divisé par √3 : 3.",
-    "testTip": "Simplifier d’abord."
-  },
-  {
-    "natureId": "bilan_methode",
-    "sentence": "1/3 + 5/12 + 1/6",
-    "target": "1/3 + 5/12 + 1/6",
-    "prompt": "Calcule la somme.",
-    "options": [
-      "7/12",
-      "1",
-      "5/6",
-      "11/12"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "4/12 + 5/12 + 2/12 = 11/12.",
-    "expWrong": "Reprends la méthode : 4/12 + 5/12 + 2/12 = 11/12.",
-    "testTip": "Douzièmes."
-  },
-  {
-    "natureId": "bilan_methode",
-    "sentence": "(2x + 10)(2x − 6) = 0",
-    "target": "(2x + 10)(2x − 6) = 0",
-    "prompt": "Résous l’équation.",
-    "options": [
-      "x = 3 seulement",
-      "x = −5 ou x = 3",
-      "x = 5 ou x = −3",
-      "x = −5 seulement"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "2x = −10 ou 2x = 6.",
-    "expWrong": "Reprends la méthode : 2x = −10 ou 2x = 6.",
-    "testTip": "Produit nul."
-  },
-  {
-    "natureId": "bilan_methode",
-    "sentence": "3/4 de 60",
-    "target": "3/4 de 60",
-    "prompt": "Calcule 3/4 de 60.",
-    "options": [
-      "40",
-      "45",
-      "80",
-      "15"
-    ],
-    "answer": 1,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "60 ÷ 4 × 3 = 45.",
-    "expWrong": "Reprends la méthode : 60 ÷ 4 × 3 = 45.",
-    "testTip": "Opérateur fraction."
-  },
-  {
-    "natureId": "bilan_litteral",
-    "sentence": "(x + 2)(x + 3)",
-    "target": "(x + 2)(x + 3)",
-    "prompt": "Développe et réduis.",
-    "options": [
-      "x² + 5x + 5",
-      "2x + 5",
-      "x² + 5x + 6",
-      "x² + 6"
-    ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "x² + 3x + 2x + 6 = x² + 5x + 6.",
-    "expWrong": "Reprends la méthode : x² + 3x + 2x + 6 = x² + 5x + 6.",
-    "testTip": "Double distributivité."
-  },
-  {
-    "natureId": "bilan_nombres",
-    "sentence": "18/24",
-    "target": "18/24",
-    "prompt": "Fraction irréductible égale à 18/24 ?",
-    "options": [
-      "9/12",
-      "2/3",
-      "3/4",
-      "6/8"
-    ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "Diviser par 6 : 3/4.",
-    "expWrong": "Reprends la méthode : Diviser par 6 : 3/4.",
-    "testTip": "PGCD."
-  },
-  {
-    "natureId": "bilan_racines",
-    "sentence": "√12",
-    "target": "√12",
-    "prompt": "Simplifie √12.",
-    "options": [
-      "3√2",
-      "√6",
-      "4√3",
-      "2√3"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "√(4 × 3) = 2√3.",
-    "expWrong": "Reprends la méthode : √(4 × 3) = 2√3.",
-    "testTip": "Carré parfait 4."
-  },
-  {
-    "natureId": "bilan_numeration",
-    "sentence": "XLVII",
-    "target": "XLVII",
-    "prompt": "Que vaut XLVII ?",
-    "options": [
-      "67",
-      "57",
-      "42",
-      "47"
-    ],
-    "answer": 3,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "40 + 7 = 47.",
-    "expWrong": "Reprends la méthode : 40 + 7 = 47.",
-    "testTip": "XL = 40."
-  },
-  {
-    "natureId": "bilan_equations",
-    "sentence": "2x + 4 < 7 − x",
-    "target": "2x + 4 < 7 − x",
-    "prompt": "Résous l’inéquation.",
-    "options": [
-      "x < 3",
-      "x ≤ 1",
-      "x < 1",
-      "x > 1"
-    ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "3x < 3, donc x < 1.",
-    "expWrong": "Reprends la méthode : 3x < 3, donc x < 1.",
-    "testTip": "Isoler x."
-  },
-  {
-    "natureId": "bilan_methode",
-    "sentence": "(x + 5)(3x + 2) pour x = 0",
-    "target": "x = 0",
-    "prompt": "Valeur de (x + 5)(3x + 2) pour x = 0 ?",
-    "options": [
-      "10",
-      "5",
-      "2",
-      "15"
+      "x = 5/3 ou x = −5/3",
+      "x = 25/9 seulement",
+      "x = 5/3 seulement",
+      "x = 3/5 ou x = −3/5"
     ],
     "answer": 0,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "5 × 2 = 10.",
-    "expWrong": "Reprends la méthode : 5 × 2 = 10.",
-    "testTip": "Substitution."
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "9x² = 25 donne x² = 25/9, donc x = 5/3 ou x = −5/3."
   },
   {
-    "natureId": "bilan_litteral",
-    "sentence": "(5x + 1)(2x − 3) + (5x + 1)(4 − x)",
-    "target": "(5x + 1)(2x − 3) + (5x + 1)(4 − x)",
-    "prompt": "Factorise et réduis.",
+    "natureId": "fractions",
+    "sentence": "Pain 3/10, carotte 4/5",
+    "target": "Pain 3/10, carotte 4/5",
+    "prompt": "Le pain contient 3/10 d’eau et la carotte 4/5. Lequel contient la plus grande proportion d’eau ?",
     "options": [
-      "(5x + 1)(x − 1)",
-      "(2x − 3)(4 − x)",
-      "(5x + 1)(x + 1)",
-      "(5x + 1)(3x − 7)"
+      "Le pain",
+      "La carotte",
+      "Autant l’un que l’autre",
+      "On ne peut pas comparer"
     ],
-    "answer": 2,
-    "hint": "Applique la méthode de la fiche, étape par étape.",
-    "expRight": "(5x + 1)[(2x − 3) + (4 − x)] = (5x + 1)(x + 1).",
-    "expWrong": "Reprends la méthode : (5x + 1)[(2x − 3) + (4 − x)] = (5x + 1)(x + 1).",
-    "testTip": "Facteur commun."
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "4/5 = 8/10, donc la carotte contient plus d’eau que le pain (3/10)."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "6x + 9 ≥ 2x − 3",
+    "target": "6x + 9 ≥ 2x − 3",
+    "prompt": "Résoudre 6x + 9 ≥ 2x − 3.",
+    "options": [
+      "x ≥ 3",
+      "x ≥ −3",
+      "x ≤ −3",
+      "x ≥ −12"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "6x + 9 ≥ 2x − 3 donne 4x ≥ −12, donc x ≥ −3."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "x + 5 ≤ 3x − 7",
+    "target": "x + 5 ≤ 3x − 7",
+    "prompt": "Résoudre x + 5 ≤ 3x − 7.",
+    "options": [
+      "x ≤ 6",
+      "x ≥ 6",
+      "x ≥ −6",
+      "x ≥ 1"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "x + 5 ≤ 3x − 7 donne 12 ≤ 2x, donc x ≥ 6."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "Nombre pensé",
+    "target": "Nombre pensé",
+    "prompt": "Je pense à un nombre. Si je lui ajoute 8, j’obtiens un résultat strictement supérieur à 20. Quels nombres ai-je pu choisir ?",
+    "options": [
+      "x > 12",
+      "x < 12",
+      "x ≥ 12",
+      "x > 28"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "x + 8 > 20 donne x > 12."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "3x + 4 = 19",
+    "target": "3x + 4 = 19",
+    "prompt": "Résoudre 3x + 4 = 19.",
+    "options": [
+      "x = 5",
+      "x = 15",
+      "x = 23/3",
+      "x = −5"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "3x + 4 = 19 donne 3x = 15, donc x = 5."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "5x = 2x + 15",
+    "target": "5x = 2x + 15",
+    "prompt": "Résoudre 5x = 2x + 15.",
+    "options": [
+      "x = 3",
+      "x = 5",
+      "x = 15/7",
+      "x = −5"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "5x = 2x + 15 donne 3x = 15, donc x = 5."
   }
 ];
+const PHRASES_EXAM_BANK_L2_S2 = [
+  {
+    "natureId": "geometrie",
+    "sentence": "Parallélogramme, angle 110°",
+    "target": "Parallélogramme, angle 110°",
+    "prompt": "Dans un parallélogramme, un angle vaut 110°. Que valent l’angle opposé et les angles adjacents ?",
+    "options": [
+      "Opposé 70°, adjacents 110°",
+      "Opposé 110°, adjacents 70°",
+      "Tous 110°",
+      "Opposé 110°, adjacents 110°"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Angles opposés égaux : 110°. Angles adjacents supplémentaires : 180 − 110 = 70°."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "5 + 4x = 3x − 7",
+    "target": "5 + 4x = 3x − 7",
+    "prompt": "Résoudre 5 + 4x = 3x − 7.",
+    "options": [
+      "x = −2",
+      "x = 12",
+      "x = −12",
+      "x = −1"
+    ],
+    "answer": 2,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "5 + 4x = 3x − 7 donne x = −12."
+  },
+  {
+    "natureId": "femmes_maths",
+    "sentence": "Absence de modèles",
+    "target": "Absence de modèles",
+    "prompt": "Pourquoi l’absence de modèles est-elle un problème, selon le cours ?",
+    "options": [
+      "Les filles se projettent moins, donc moins de vocations",
+      "Les modèles sont interdits",
+      "Cela ne change rien",
+      "Les garçons en profitent"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Sans modèles visibles, les filles se projettent moins : c’est un cercle vicieux."
+  },
+  {
+    "natureId": "geometrie",
+    "sentence": "Diagonales perpendiculaires et milieu",
+    "target": "Diagonales perpendiculaires et milieu",
+    "prompt": "Un quadrilatère dont les diagonales sont perpendiculaires et se coupent en leur milieu est…",
+    "options": [
+      "un rectangle",
+      "un losange",
+      "un carré forcément",
+      "un trapèze"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Diagonales se coupant en leur milieu : parallélogramme. En plus perpendiculaires : losange."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "Paul et sa sœur",
+    "target": "Paul et sa sœur",
+    "prompt": "Paul a 5 ans de plus que sa sœur. Ensemble, ils ont 29 ans. Quel âge a chacun ?",
+    "options": [
+      "Sœur 12 ans, Paul 17 ans",
+      "Sœur 17 ans, Paul 12 ans",
+      "Sœur 14 ans, Paul 15 ans",
+      "Sœur 10 ans, Paul 19 ans"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Si la sœur a x ans, x + (x + 5) = 29, donc x = 12 et Paul a 17 ans."
+  },
+  {
+    "natureId": "femmes_maths",
+    "sentence": "Constat de départ",
+    "target": "Constat de départ",
+    "prompt": "Le constat de départ du cours est que les femmes sont…",
+    "options": [
+      "majoritaires dans les listes de mathématiciens célèbres",
+      "très peu présentes dans les listes de mathématiciens célèbres",
+      "absentes des cours de maths",
+      "toutes reconnues à égalité"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Les femmes sont très peu présentes dans les listes de mathématiciens célèbres, et le cours en cherche les explications."
+  },
+  {
+    "natureId": "geometrie",
+    "sentence": "Alternes-internes",
+    "target": "Alternes-internes",
+    "prompt": "Deux droites parallèles sont coupées par une sécante. Les angles alternes-internes sont…",
+    "options": [
+      "supplémentaires",
+      "égaux",
+      "complémentaires",
+      "opposés par le sommet"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Entre parallèles, les angles alternes-internes sont égaux."
+  },
+  {
+    "natureId": "produit_nul",
+    "sentence": "3x(x − 4) = 0",
+    "target": "3x(x − 4) = 0",
+    "prompt": "Résoudre 3x(x − 4) = 0.",
+    "options": [
+      "x = 4 seulement",
+      "x = 0 ou x = 4",
+      "x = 3 ou x = 4",
+      "x = 0 ou x = −4"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "3x = 0 ou x − 4 = 0, donc x = 0 ou x = 4."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "2x + 4 < 7 − x",
+    "target": "2x + 4 < 7 − x",
+    "prompt": "Résoudre 2x + 4 < 7 − x.",
+    "options": [
+      "x < 1",
+      "x > 1",
+      "x < 3",
+      "x ≤ 1"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "2x + 4 < 7 − x donne 3x < 3, donc x < 1."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "7/11 × 22",
+    "target": "7/11 × 22",
+    "prompt": "Calculer 7/11 × 22.",
+    "options": [
+      "14",
+      "7/2",
+      "154/11 seulement",
+      "11/7"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "7/11 × 22 = 7 × 2 = 14."
+  },
+  {
+    "natureId": "didactique",
+    "sentence": "Associer activité et objectif",
+    "target": "Associer activité et objectif",
+    "prompt": "On te donne une activité et un extrait de programme. Que dois-tu faire ?",
+    "options": [
+      "Choisir l’objectif qui correspond à l’activité",
+      "Réciter tout le programme",
+      "Changer l’activité",
+      "Ignorer l’extrait"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "L’attendu est d’associer l’activité à l’objectif du programme, à partir de l’extrait fourni."
+  },
+  {
+    "natureId": "geometrie",
+    "sentence": "Trapèze",
+    "target": "Trapèze",
+    "prompt": "Un trapèze est un quadrilatère qui a…",
+    "options": [
+      "quatre côtés égaux",
+      "deux côtés parallèles",
+      "quatre angles droits",
+      "des diagonales perpendiculaires"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Un trapèze a deux côtés parallèles."
+  },
+  {
+    "natureId": "geometrie",
+    "sentence": "Diagonales égales",
+    "target": "Diagonales égales",
+    "prompt": "Un quadrilatère a des diagonales de même longueur. Peut-on conclure que c’est un rectangle ?",
+    "options": [
+      "Oui, toujours",
+      "Non, pas sans autre information",
+      "Oui, si c’est un trapèze",
+      "Non, c’est forcément un losange"
+    ],
+    "answer": 1,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "Non : un trapèze isocèle a aussi des diagonales égales. Il faut en plus qu’elles se coupent en leur milieu."
+  },
+  {
+    "natureId": "fractions",
+    "sentence": "18/20",
+    "target": "18/20",
+    "prompt": "La laitue contient 18/20 d’eau. Quelle proportion cela représente-t-il ?",
+    "options": [
+      "18 %",
+      "80 %",
+      "90 %",
+      "20 %"
+    ],
+    "answer": 2,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "18/20 = 9/10 = 90 %."
+  },
+  {
+    "natureId": "equations",
+    "sentence": "x + 5 < 7",
+    "target": "x + 5 < 7",
+    "prompt": "Résoudre x + 5 < 7.",
+    "options": [
+      "x < 2",
+      "x > 2",
+      "x < 12",
+      "x ≤ 2"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "x + 5 < 7 donne x < 2."
+  },
+  {
+    "natureId": "produit_nul",
+    "sentence": "2x² − 8x + 6 = 10",
+    "target": "2x² − 8x + 6 = 10",
+    "prompt": "Résoudre 2x² − 8x + 6 = 10, équivalente à (2x − 2)(x − 3) = 0.",
+    "options": [
+      "x = 1 ou x = 3",
+      "x = −1 ou x = −3",
+      "x = 2 ou x = 3",
+      "x = 1 ou x = −3"
+    ],
+    "answer": 0,
+    "hint": "Refais le calcul sur ton ardoise, étape par étape.",
+    "expRight": "2x − 2 = 0 ou x − 3 = 0, donc x = 1 ou x = 3."
+  }
+];;
 
 const ALL_SHEETS = [...NATURES_SHEETS, ...PHRASES_SHEETS];
 const NATURES_SHEET_IDS = new Set(NATURES_SHEETS.map((s) => s.id));
@@ -5438,8 +5299,10 @@ function ExamIntroView({ evaluations, onStart }) {
 
 
 
+const EXAM_ARDOISE_NATURES = new Set(['fractions', 'equations', 'produit_nul']);
 function isExamAnswerCorrect(item, ans) {
   if (!item) return false;
+  if (EXAM_ARDOISE_NATURES.has(item.natureId)) return ans === true;
   if (item.type === 'axes') {
     if (!ans || typeof ans !== 'object') return false;
     return item.axes.every((ax, idx) => ans[idx] === ax.answer);
@@ -5467,6 +5330,7 @@ function ExamPlayer({
   const [showHint, setShowHint] = useState(false);
   const [correctionMode, setCorrectionMode] = useState(null); // 'immediate' | 'end'
   const [feedback, setFeedback] = useState(null);
+  const [showCorrection, setShowCorrection] = useState(false);
 
   useEffect(() => {
     setIndex(0);
@@ -5476,6 +5340,7 @@ function ExamPlayer({
     setShowHint(false);
     setCorrectionMode(null);
     setFeedback(null);
+    setShowCorrection(false);
   }, [initialQuestions]);
 
   const q = initialQuestions[index];
@@ -5523,7 +5388,8 @@ function ExamPlayer({
       );
       const updated = { ...answers, [index]: recordedAns };
       setAnswers(updated);
-      if (correctionMode === 'immediate') {
+      setShowCorrection(false);
+      if (correctionMode === 'immediate' && !EXAM_ARDOISE_NATURES.has(q.natureId)) {
         setFeedback({ isRight, chosenStr, correctStr });
         return;
       }
@@ -5545,6 +5411,7 @@ function ExamPlayer({
 
   const continueAfterFeedback = useCallback(() => {
     setFeedback(null);
+    setShowCorrection(false);
     setDraftAxes({});
     setShowHint(false);
     if (index + 1 >= initialQuestions.length) {
@@ -5603,6 +5470,7 @@ function ExamPlayer({
         }
         return;
       }
+      if (EXAM_ARDOISE_NATURES.has(q.natureId)) return;
       if (['1', '2', '3', '4'].includes(e.key)) {
         const idx = Number(e.key) - 1;
         if (idx < q.options.length) handlePick(idx);
@@ -5669,7 +5537,9 @@ function ExamPlayer({
                 {initialQuestions.map((item, i) => {
                   const isOk = isExamAnswerCorrect(item, answers[i]);
                   const isAxes = item.type === 'axes';
-                  const userLabel = isAxes
+                  const userLabel = EXAM_ARDOISE_NATURES.has(item.natureId)
+                    ? (answers[i] ? "J'avais bon" : "Je m'étais trompé")
+                    : isAxes
                     ? formatAxesSummary(item.axes, answers[i])
                     : item.options[answers[i]];
                   const correctLabel = isAxes
@@ -5729,7 +5599,43 @@ function ExamPlayer({
                 {getQuestionPrompt(q)}
               </p>
 
-              {q.type === 'axes' ? (
+              {EXAM_ARDOISE_NATURES.has(q.natureId) ? (
+                <div className="space-y-4">
+                  <p className="text-center text-sm text-stone-500">Fais l'exercice sur ton ardoise, puis affiche la correction et vérifie toi-même si tu avais bon.</p>
+                  {!showCorrection ? (
+                    <button
+                      type="button"
+                      onClick={() => setShowCorrection(true)}
+                      className="w-full py-3.5 rounded-2xl bg-[#1C1917] hover:bg-stone-800 text-white font-semibold text-sm transition active:scale-[0.98]"
+                    >
+                      Afficher la correction
+                    </button>
+                  ) : (
+                    <div className="space-y-3">
+                      <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 sm:p-5 space-y-2 text-sm">
+                        <div className="text-xs font-semibold text-emerald-700">Correction : {q.options[q.answer]}</div>
+                        <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">{q.expRight}</p>
+                      </div>
+                      <div className="grid grid-cols-2 gap-2.5">
+                        <button
+                          type="button"
+                          onClick={() => advanceWithAnswer(true, true, "J'avais bon", q.options[q.answer])}
+                          className="py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition active:scale-[0.98]"
+                        >
+                          J'avais bon
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => advanceWithAnswer(false, false, "Je m'étais trompé", q.options[q.answer])}
+                          className="py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-600 text-white font-semibold text-sm transition active:scale-[0.98]"
+                        >
+                          Je m'étais trompé
+                        </button>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              ) : q.type === 'axes' ? (
                 <div className="space-y-4">
                   <div className="space-y-2.5">
                     {q.axes.map((ax, axIdx) => {
